@@ -85,7 +85,7 @@
     "fit_sha256": "12b882ca4423344bdfe3551699e4474c70c485e6e8c26ab97c509038cb9c5ec7",
     "observations_sha256": "5e13b15dd67014b1652425479a0162200fb28e96e00815e3577b7fed08142bba",
     "base_commit": "557a77598b679d73769b4b3fdbe6994cf6642ebd",
-    "validation_report": "../results/validation.json",
+    "validation_report": "../validation-summary.json",
     "acquired_model": "Qwen3-4B BF16",
     "acquisition": "2026-11-28, eager synchronous MRv1",
     "communication_runtime": {
