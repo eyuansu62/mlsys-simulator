@@ -1,0 +1,89 @@
+{
+  "devices": [
+    {
+      "architecture": "gfx1100",
+      "index": 0,
+      "memory_bytes": 51522830336,
+      "name": "AMD Radeon Pro W7900D"
+    },
+    {
+      "architecture": "gfx1100",
+      "index": 1,
+      "memory_bytes": 51522830336,
+      "name": "AMD Radeon Pro W7900D"
+    },
+    {
+      "architecture": "gfx1100",
+      "index": 2,
+      "memory_bytes": 51522830336,
+      "name": "AMD Radeon Pro W7900D"
+    },
+    {
+      "architecture": "gfx1100",
+      "index": 3,
+      "memory_bytes": 51522830336,
+      "name": "AMD Radeon Pro W7900D"
+    },
+    {
+      "architecture": "gfx1100",
+      "index": 4,
+      "memory_bytes": 51522830336,
+      "name": "AMD Radeon Pro W7900D"
+    },
+    {
+      "architecture": "gfx1100",
+      "index": 5,
+      "memory_bytes": 51522830336,
+      "name": "AMD Radeon Pro W7900D"
+    },
+    {
+      "architecture": "gfx1100",
+      "index": 6,
+      "memory_bytes": 51522830336,
+      "name": "AMD Radeon Pro W7900D"
+    },
+    {
+      "architecture": "gfx1100",
+      "index": 7,
+      "memory_bytes": 51522830336,
+      "name": "AMD Radeon Pro W7900D"
+    }
+  ],
+  "issues": [],
+  "kind": "rocm_inventory",
+  "platform": {
+    "machine": "x86_64",
+    "python": "3.14.8",
+    "system": "Linux"
+  },
+  "rccl_library": null,
+  "schema_version": 1,
+  "source": {
+    "kind": "measured",
+    "reference": "local ROCm inventory probe"
+  },
+  "status": "READY",
+  "tools": {
+    "amd_smi_version": {
+      "argv": [
+        "/opt/python/lib/python3.14/site-packages/_rocm_sdk_devel/bin/amd-smi",
+        "version",
+        "--json"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "[\n    {\n        \"tool\": \"AMDSMI Tool\",\n        \"version\": \"27.1.0+7da43026\",\n        \"amdsmi_library_version\": \"27.1.0\",\n        \"rocm_version\": \"10.1.0\",\n        \"amdgpu_version\": \"6.16.13\",\n        \"amd_hsmp_driver_version\": \"N/A\",\n        \"nic_driver_version\": \"N/A\"\n    }\n]\n"
+    }
+  },
+  "torch": {
+    "cuda_available": true,
+    "hip_version": "7.16.26385",
+    "pytorch_collective_build_version": "2.30.7",
+    "version": "2.13.0+rocm10.1.0"
+  },
+  "versions": {
+    "driver_version": "6.16.13",
+    "rccl_version": null,
+    "rocm_version": "10.1.0"
+  }
+}

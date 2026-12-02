@@ -1,0 +1,1318 @@
+{
+  "metrics": [
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.477743121195049,
+      "mae_ms": 0.018404938500000002
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.671805612465602,
+      "mae_ms": 0.010239990263157892
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 6.647804885909642,
+      "mae_ms": 0.012036613249999998
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 8.329251982656917,
+      "mae_ms": 0.030529857236842105
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 4.635959236536966,
+      "mae_ms": 0.05705999249999999
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 3.720207668433636,
+      "mae_ms": 0.00930364447368419
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 9.110362217927502,
+      "mae_ms": 0.034605745
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 7.649423077390153,
+      "mae_ms": 0.026521344210526307
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 4.770369543020058,
+      "mae_ms": 0.012453659000000002
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 4.118706421887012,
+      "mae_ms": 0.01628228250000001
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 5.6259223068380875,
+      "mae_ms": 0.011056433499999995
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.4517478990828865,
+      "mae_ms": 0.015481177500000009
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 1600,
+      "mape_percent": 10.973997546884288,
+      "mae_ms": 0.023889775037499998
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 1580,
+      "mape_percent": 10.881804172844898,
+      "mae_ms": 0.023915296917721516
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 1600,
+      "mape_percent": 9.876103138334644,
+      "mae_ms": 0.034713032224999996
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 1580,
+      "mape_percent": 9.80902973827357,
+      "mae_ms": 0.029002217791139238
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 8.761530055575227,
+      "mae_ms": 0.015825047249999995
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 7.6981429712328495,
+      "mae_ms": 0.014066218815789478
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 8.044383030168392,
+      "mae_ms": 0.0879405965
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 8.371214005197082,
+      "mae_ms": 0.08323749644736841
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 1600,
+      "mape_percent": 34.578885012818795,
+      "mae_ms": 0.1179922146375
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 1580,
+      "mape_percent": 35.47850984083898,
+      "mae_ms": 0.11616670482911393
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 1600,
+      "mape_percent": 19.788785521834928,
+      "mae_ms": 0.091049585925
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 1580,
+      "mape_percent": 19.73397524186729,
+      "mae_ms": 0.10246125480379747
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 8.523314616741004,
+      "mae_ms": 0.044420356999999994
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 8.907458223156462,
+      "mae_ms": 0.04574681026315788
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 3.5729509137030493,
+      "mae_ms": 0.006826365500000002
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 4.370924740441658,
+      "mae_ms": 0.03690288697368421
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.679610814573905,
+      "mae_ms": 0.052893875
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 7.082389911783178,
+      "mae_ms": 0.013231563947368429
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 5.695443834206005,
+      "mae_ms": 0.04425463699999999
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.537424183999259,
+      "mae_ms": 0.021223015263157893
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.640099768228129,
+      "mae_ms": 0.01330301625
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 6.613755887489802,
+      "mae_ms": 0.026275107236842118
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 5.758743033912012,
+      "mae_ms": 0.011794602500000006
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 4.992313309810422,
+      "mae_ms": 0.009626985789473689
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 8.299795583993015,
+      "mae_ms": 0.04167273125
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 6.866706793357892,
+      "mae_ms": 0.034892015789473686
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 3.901609662495931,
+      "mae_ms": 0.006670711749999993
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.2462981480659066,
+      "mae_ms": 0.025246024342105277
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 3.3362514240710834,
+      "mae_ms": 0.03972312425
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu6",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 3.043286757642423,
+      "mae_ms": 0.009618626184210518
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 9.097018009068583,
+      "mae_ms": 0.03114798525
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 8.345703812318334,
+      "mae_ms": 0.031062286710526313
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 5.898622327297027,
+      "mae_ms": 0.01116673075
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.424228201857893,
+      "mae_ms": 0.03052244473684211
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 4.043318224334569,
+      "mae_ms": 0.027655186749999998
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu0",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 3.229284389295205,
+      "mae_ms": 0.008639779473684208
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 9.293853395638603,
+      "mae_ms": 0.03185944075000001
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 9.787987691657657,
+      "mae_ms": 0.05247884657894737
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.338224724629032,
+      "mae_ms": 0.012102217999999998
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 7.234021539527777,
+      "mae_ms": 0.0207108152631579
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 6.37975483748404,
+      "mae_ms": 0.013018416000000001
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu3"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 6.495987819738062,
+      "mae_ms": 0.015382805263157882
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 10.795770782409551,
+      "mae_ms": 0.04281436875
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 10.69974664676556,
+      "mae_ms": 0.0454721577631579
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 6.703806677213912,
+      "mae_ms": 0.013063974750000004
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.518069011692024,
+      "mae_ms": 0.010125831973684201
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 6.808523304712692,
+      "mae_ms": 0.015100423749999984
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.9344889083611605,
+      "mae_ms": 0.038937552894736834
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 9.238003484028503,
+      "mae_ms": 0.04041797900000001
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 8.738270257988882,
+      "mae_ms": 0.041002686315789474
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 2.9237407054644464,
+      "mae_ms": 0.006238138000000008
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 3.106623374400661,
+      "mae_ms": 0.020337540789473686
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.035215119129267,
+      "mae_ms": 0.025354266249999997
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 6.031586455147367,
+      "mae_ms": 0.014463907236842105
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.33571628101914,
+      "mae_ms": 0.029583748749999996
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 6.755399256113674,
+      "mae_ms": 0.02628428276315789
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 3.6631237793334663,
+      "mae_ms": 0.008796531499999996
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 3.55941758175306,
+      "mae_ms": 0.021921588157894734
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 4.154546387631407,
+      "mae_ms": 0.02149227950000001
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 4.1355524900255345,
+      "mae_ms": 0.025646546315789477
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 9.405171300804781,
+      "mae_ms": 0.03421633350000001
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 8.520587160027203,
+      "mae_ms": 0.04154898644736842
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 4.91774799591699,
+      "mae_ms": 0.008325043250000004
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.424627239876905,
+      "mae_ms": 0.029018570789473678
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 4.730400881127844,
+      "mae_ms": 0.014227549500000006
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu2",
+        "wx-w7900d-gpu4"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 3.302801958902794,
+      "mae_ms": 0.0074853598684210465
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.474573148102848,
+      "mae_ms": 0.015595155750000004
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 7.235244606099824,
+      "mae_ms": 0.0334216302631579
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.237804732127728,
+      "mae_ms": 0.015133353750000004
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.830270993041094,
+      "mae_ms": 0.027372166447368427
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 6.510131011525041,
+      "mae_ms": 0.030962485000000012
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu3",
+        "wx-w7900d-gpu5"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 4.919444631079744,
+      "mae_ms": 0.012914525394736854
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 8.763931817790052,
+      "mae_ms": 0.03722049825
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 6.698955593415642,
+      "mae_ms": 0.018580583026315784
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 3.2567261482999266,
+      "mae_ms": 0.009142207999999992
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 3.93335247787458,
+      "mae_ms": 0.028705541578947374
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 3.8482918155686,
+      "mae_ms": 0.011019084499999996
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu4",
+        "wx-w7900d-gpu6"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 3.1865957808252676,
+      "mae_ms": 0.023939321578947376
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 4.372015762939698,
+      "mae_ms": 0.009161624000000005
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 4.128271189106644,
+      "mae_ms": 0.018884755921052637
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 5.1057075378507735,
+      "mae_ms": 0.009580153249999997
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 4.147155321317482,
+      "mae_ms": 0.018868754210526317
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.822196193536583,
+      "mae_ms": 0.013306314999999994
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu5",
+        "wx-w7900d-gpu7"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 8.181971553058126,
+      "mae_ms": 0.014562307368421038
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "allgather",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 7.1781309700459435,
+      "mae_ms": 0.027555274999999997
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "allgather",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 6.798024684619262,
+      "mae_ms": 0.027855915526315785
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "allreduce",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 5.411403928234788,
+      "mae_ms": 0.010138653499999999
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "allreduce",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.510243201057661,
+      "mae_ms": 0.025713852631578934
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "p2p",
+      "unseen_size": false,
+      "n": 400,
+      "mape_percent": 5.562731131955912,
+      "mae_ms": 0.05178847075000002
+    },
+    {
+      "group": [
+        "wx-w7900d-gpu1",
+        "wx-w7900d-gpu2"
+      ],
+      "operation": "p2p",
+      "unseen_size": true,
+      "n": 380,
+      "mape_percent": 5.21853362905963,
+      "mae_ms": 0.011634096315789497
+    }
+  ],
+  "validation_sources": [
+    {
+      "path": "/work/communication-study/0-1-validation.json",
+      "sha256": "98a0457412a2e1820c70d32a77f89ce339e8394ca750f8357dbb800fb034e5c3"
+    },
+    {
+      "path": "/work/communication-extension/0-1-validation.json",
+      "sha256": "c199a8eb5d4d6ac7e38c59f848789302f82949ec94667ccdbf2d39ef575fd258"
+    },
+    {
+      "path": "/work/communication-study/0-4-validation.json",
+      "sha256": "0140b55a1a27c9ea26e21c1ab0a14f5fbe5074205e88796d17f3f9cbb37fef7a"
+    },
+    {
+      "path": "/work/communication-extension/0-4-validation.json",
+      "sha256": "7eea0a5b8cc03e28dbe2fd77fede95f9e814402f1d44c34b42f7b092da0d3024"
+    },
+    {
+      "path": "/work/communication-refinement/0-1-2-3-validation.json",
+      "sha256": "83ff278234db411ac90e0a3e6037a4aff775e423b497b575886241f2dd30aff8"
+    },
+    {
+      "path": "/work/communication-extension/0-1-2-3-validation.json",
+      "sha256": "5ca2826cea6ad620a98a289daf1e8908fabae1d0e3dc43e738872cc80a54021c"
+    },
+    {
+      "path": "/work/communication-study/4-5-6-7-validation.json",
+      "sha256": "42435a30b12018c650d11031cc812d7347a1a22a1e2e329528c7fc9041e7d649"
+    },
+    {
+      "path": "/work/communication-extension/4-5-6-7-validation.json",
+      "sha256": "6b5a50768ae219c2ce00b9dfc3fe13c470eb9ee338d6ebd658f7daed3ec34545"
+    },
+    {
+      "path": "/work/communication-refinement/0-1-2-3-4-5-6-7-validation.json",
+      "sha256": "760aae4372aa42ea3ab1bda69da49cfa7d1cc0965aedc66785bf9dbc4880f75c"
+    },
+    {
+      "path": "/work/communication-extension/0-1-2-3-4-5-6-7-validation.json",
+      "sha256": "f553a09e71f520ae98507f8eb0a59cc6a9c15eb1f3359c30ccb8c73aeb253001"
+    },
+    {
+      "path": "/work/communication-study/2-3-validation.json",
+      "sha256": "a1ba2909211501bd3d0684239405c358add878f06b3ae1addee4c0585e5815c2"
+    },
+    {
+      "path": "/work/communication-extension/2-3-validation.json",
+      "sha256": "ad4eabbbb2edd5ca49d9a72609a9aeb26f173d95c6c3458a8b34cebc42e7fb01"
+    },
+    {
+      "path": "/work/communication-study/4-5-validation.json",
+      "sha256": "1258ee14daaa366e84f6d114a2467967e895fc003c4871cd4e92330f507ddb59"
+    },
+    {
+      "path": "/work/communication-extension/4-5-validation.json",
+      "sha256": "78f2de23ab5a08cbb58b21e487731ccae7ecc817edd111def3d7274215c93185"
+    },
+    {
+      "path": "/work/communication-study/6-7-validation.json",
+      "sha256": "136a985ae5c1338d150863892c154f752ebe365149580cf4ff31730f903da1c4"
+    },
+    {
+      "path": "/work/communication-extension/6-7-validation.json",
+      "sha256": "adb0623eb778785f411f7200b6f1b1e5f8bb767ad04d64472f19f3a1a00d8019"
+    },
+    {
+      "path": "/work/communication-study/0-2-validation.json",
+      "sha256": "8229f172f9377a82dc8394bd1fbc3a326b3cc0ed06036310f6771bb8cc30942c"
+    },
+    {
+      "path": "/work/communication-extension/0-2-validation.json",
+      "sha256": "c02f79ef5c81e531494bb3aee3c9a4a42090a1c0ad82269fb94b6d643b214895"
+    },
+    {
+      "path": "/work/communication-study/1-3-validation.json",
+      "sha256": "0488246ac05757c733a6c98b40e0c7098e20b56ff7a64b5042ff4f8bb3fe7d44"
+    },
+    {
+      "path": "/work/communication-extension/1-3-validation.json",
+      "sha256": "d6ee8559cc1f2ab7dd9c14d0a6afe6dc5fe08cc994aaac2ab7a3e94cd624ddcd"
+    },
+    {
+      "path": "/work/communication-study/1-5-validation.json",
+      "sha256": "e3529b668b3328d3ff16b465c4be0ab40c2aad763bfd06e61a9dabe58deac177"
+    },
+    {
+      "path": "/work/communication-extension/1-5-validation.json",
+      "sha256": "aea7be0a606c57a578d662d1e60e0707740fbf4c870322eb5e15b41dd8be4254"
+    },
+    {
+      "path": "/work/communication-study/2-6-validation.json",
+      "sha256": "a393195d01207233a8b9224365bb4d042a963c760c37c4bb95900ff8507e1cf5"
+    },
+    {
+      "path": "/work/communication-extension/2-6-validation.json",
+      "sha256": "2c1686c61a10779d5df92768aceffe28729ef83cf9d5a9ab8d6fb4639ef2a7c2"
+    },
+    {
+      "path": "/work/communication-study/3-7-validation.json",
+      "sha256": "59cabb541b8563a15eda0f0c76b9082cd697ca2e53d130d71c2057d89f89284c"
+    },
+    {
+      "path": "/work/communication-extension/3-7-validation.json",
+      "sha256": "993968eb1d1001ca9c38002fd9762b5f572f484d3f1538837b564b152a2ca935"
+    },
+    {
+      "path": "/work/communication-study/2-4-validation.json",
+      "sha256": "f87c74c0cd14e1ebcaa20eaddfea8defc25bf1e2a387a3f4aa2d66e2dcc8a295"
+    },
+    {
+      "path": "/work/communication-extension/2-4-validation.json",
+      "sha256": "d7fb40979078140253bb4f23dc7b45c3ff6112add94037b131a23ae39ac39111"
+    },
+    {
+      "path": "/work/communication-study/3-5-validation.json",
+      "sha256": "460ccf0dc1bb50f117fee4cd4758648be39c0471daac46c7a181fd3877890629"
+    },
+    {
+      "path": "/work/communication-extension/3-5-validation.json",
+      "sha256": "07b4bde46a6db0718567406765209b9be52115d2ea436c63dcc0f4162e7e9261"
+    },
+    {
+      "path": "/work/communication-study/4-6-validation.json",
+      "sha256": "d889447d45aadc4a8f87bd73f43a8c1dc7fdbb4eb90166c5319fc9837898c432"
+    },
+    {
+      "path": "/work/communication-extension/4-6-validation.json",
+      "sha256": "dd074111643fa5c47cf140b6b71b53a63ba6683cc1c24af6804038c75d68a40b"
+    },
+    {
+      "path": "/work/communication-study/5-7-validation.json",
+      "sha256": "2bc7b6c5767945d276f85c90abe8663c73274f7e226727ffd2ad09844b20b81b"
+    },
+    {
+      "path": "/work/communication-extension/5-7-validation.json",
+      "sha256": "00a59f4de3c8215e1582d82505ba61de3fd44f834ec97d25afdd1f8f8cb129e5"
+    },
+    {
+      "path": "/work/communication-study/1-2-validation.json",
+      "sha256": "f77a6b030f4cde7121f84b14935d8ba71bc77aa707815700bf574075528cd86c"
+    },
+    {
+      "path": "/work/communication-extension/1-2-validation.json",
+      "sha256": "b164516ba961c257a95a29007a1fddc1f84e558e222c3ce5a32dd5ab9d42f692"
+    }
+  ],
+  "profile_sha256": "14c0e89c7f46d2de9e915201815fc0e7221db3311c60372598453738961e6381",
+  "byte_domain": [
+    256,
+    67108864
+  ],
+  "composition_policy": "Predeclared small-message replication for groups 0-3/0-7; separate >=16MiB domain; no validation-driven knot selection"
+}

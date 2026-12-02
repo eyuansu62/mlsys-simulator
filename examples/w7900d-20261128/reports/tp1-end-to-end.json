@@ -1,0 +1,7443 @@
+{
+  "layout": "tp1",
+  "metrics": {
+    "ttft_ms": {
+      "n": 208,
+      "mape_percent": 1.8871241552265372,
+      "mae": 2.1217042980771033,
+      "p95_ape_percent": 4.574737745406784,
+      "observed_mean": 287.4786516346156,
+      "predicted_mean": 285.3569473365385
+    },
+    "tpot_ms": {
+      "n": 208,
+      "mape_percent": 6.584292017528374,
+      "mae": 1.2914340549450258,
+      "p95_ape_percent": 7.385010124691481,
+      "observed_mean": 19.541277451236237,
+      "predicted_mean": 18.24984339629121
+    },
+    "end_to_end_ms": {
+      "n": 208,
+      "mape_percent": 3.722093316589719,
+      "mae": 11.161742682692287,
+      "p95_ape_percent": 6.023779657951506,
+      "observed_mean": 424.2675937932692,
+      "predicted_mean": 413.10585111057696
+    },
+    "batch_wall_ms": {
+      "n": 48,
+      "mape_percent": 4.38753242049203,
+      "mae": 10.557501166666665,
+      "p95_ape_percent": 6.394344984853249,
+      "observed_mean": 331.11301820833336,
+      "predicted_mean": 320.5555170416667
+    },
+    "output_tokens_per_s": {
+      "n": 48,
+      "mape_percent": 4.631083714401784,
+      "mae": 6.410319169889659,
+      "p95_ape_percent": 6.831152438192493,
+      "observed_mean": 124.33606024490558,
+      "predicted_mean": 130.74637941479523
+    }
+  },
+  "cohorts": [
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "status": "predicted"
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "status": "predicted"
+    }
+  ],
+  "rows": [
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "2-97331037",
+      "metric": "ttft_ms",
+      "predicted": 24.2524975,
+      "observed": 25.236366999999973,
+      "ape_percent": 3.89861781610631
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "2-97331037",
+      "metric": "tpot_ms",
+      "predicted": 13.947088107142855,
+      "observed": 14.827957999999983,
+      "ape_percent": 5.940601483070889
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "2-97331037",
+      "metric": "end_to_end_ms",
+      "predicted": 121.88211424999999,
+      "observed": 129.03207299999985,
+      "ape_percent": 5.541225978753265
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 121.88211424999999,
+      "observed": 129.271762,
+      "ape_percent": 5.7163665410548115
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 65.63719417921077,
+      "observed": 61.88513157266318,
+      "ape_percent": 6.062946803533995
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "3-905c0f1d",
+      "metric": "ttft_ms",
+      "predicted": 24.2524975,
+      "observed": 29.956256000000167,
+      "ape_percent": 19.040291617217232
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "3-905c0f1d",
+      "metric": "tpot_ms",
+      "predicted": 13.947088107142855,
+      "observed": 14.85811185714283,
+      "ape_percent": 6.131490722100152
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "3-905c0f1d",
+      "metric": "end_to_end_ms",
+      "predicted": 121.88211424999999,
+      "observed": 133.96303899999998,
+      "ape_percent": 9.018102933600959
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 121.88211424999999,
+      "observed": 134.229858,
+      "ape_percent": 9.198954639436495
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 65.63719417921077,
+      "observed": 59.59925846006631,
+      "ape_percent": 10.130890677423604
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "4-a07be8d8",
+      "metric": "ttft_ms",
+      "predicted": 24.2524975,
+      "observed": 25.407652999999982,
+      "ape_percent": 4.546486446426131
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "4-a07be8d8",
+      "metric": "tpot_ms",
+      "predicted": 13.947088107142855,
+      "observed": 14.864049285714307,
+      "ape_percent": 6.168986397621367
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "4-a07be8d8",
+      "metric": "end_to_end_ms",
+      "predicted": 121.88211424999999,
+      "observed": 129.45599800000014,
+      "ape_percent": 5.850546801238319
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 121.88211424999999,
+      "observed": 129.782369,
+      "ape_percent": 6.087309709996126
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 65.63719417921077,
+      "observed": 61.64165488457065,
+      "ape_percent": 6.481881938637293
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "5-86261126",
+      "metric": "ttft_ms",
+      "predicted": 24.2524975,
+      "observed": 25.321840000000066,
+      "ape_percent": 4.223004726355045
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "5-86261126",
+      "metric": "tpot_ms",
+      "predicted": 13.947088107142855,
+      "observed": 14.856211857142853,
+      "ape_percent": 6.119485631614035
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "5-86261126",
+      "metric": "end_to_end_ms",
+      "predicted": 121.88211424999999,
+      "observed": 129.31532300000003,
+      "ape_percent": 5.748126809380546
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 121.88211424999999,
+      "observed": 129.582522,
+      "ape_percent": 5.942474055258797
+    },
+    {
+      "batch": 1,
+      "input_tokens": 32,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 65.63719417921077,
+      "observed": 61.736720944511326,
+      "ape_percent": 6.317914484323142
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "8-b621896e",
+      "metric": "ttft_ms",
+      "predicted": 30.969984,
+      "observed": 32.33101399999987,
+      "ape_percent": 4.209673102117595
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "8-b621896e",
+      "metric": "tpot_ms",
+      "predicted": 13.90106475,
+      "observed": 14.858422571428589,
+      "ape_percent": 6.443199584789721
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "8-b621896e",
+      "metric": "end_to_end_ms",
+      "predicted": 128.27743725,
+      "observed": 136.339972,
+      "ape_percent": 5.913551713212907
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 128.27743725,
+      "observed": 136.803298,
+      "ape_percent": 6.232204102272461
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 62.364825580423734,
+      "observed": 58.4781223622255,
+      "ape_percent": 6.646422732459153
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "9-a5619332",
+      "metric": "ttft_ms",
+      "predicted": 30.969984,
+      "observed": 31.986022999999932,
+      "ape_percent": 3.1765093147089085
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "9-a5619332",
+      "metric": "tpot_ms",
+      "predicted": 13.90106475,
+      "observed": 14.8718087142857,
+      "ape_percent": 6.527410235939994
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "9-a5619332",
+      "metric": "end_to_end_ms",
+      "predicted": 128.27743725,
+      "observed": 136.08868399999983,
+      "ape_percent": 5.739820917071877
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 128.27743725,
+      "observed": 136.332031,
+      "ape_percent": 5.908071412799542
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 62.364825580423734,
+      "observed": 58.68026714866443,
+      "ape_percent": 6.279041679249015
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "10-8ee73e20",
+      "metric": "ttft_ms",
+      "predicted": 30.969984,
+      "observed": 32.03269399999999,
+      "ape_percent": 3.3175792207798454
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "10-8ee73e20",
+      "metric": "tpot_ms",
+      "predicted": 13.90106475,
+      "observed": 15.506964285714275,
+      "ape_percent": 10.3559891293082
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "10-8ee73e20",
+      "metric": "end_to_end_ms",
+      "predicted": 128.27743725,
+      "observed": 140.58144399999992,
+      "ape_percent": 8.752226751917512
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 128.27743725,
+      "observed": 140.823883,
+      "ape_percent": 8.9093167172503
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 62.364825580423734,
+      "observed": 56.80854574930305,
+      "ape_percent": 9.780711260662486
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "11-9794859f",
+      "metric": "ttft_ms",
+      "predicted": 30.969984,
+      "observed": 32.09554600000001,
+      "ape_percent": 3.506910273469136
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "11-9794859f",
+      "metric": "tpot_ms",
+      "predicted": 13.90106475,
+      "observed": 14.849507857142855,
+      "ape_percent": 6.387033942587122
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "11-9794859f",
+      "metric": "end_to_end_ms",
+      "predicted": 128.27743725,
+      "observed": 136.042101,
+      "ape_percent": 5.707544718086948
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 128.27743725,
+      "observed": 136.29327,
+      "ape_percent": 5.881312224734218
+    },
+    {
+      "batch": 1,
+      "input_tokens": 128,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 62.364825580423734,
+      "observed": 58.6969554696281,
+      "ape_percent": 6.248825141694989
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "14-a76c3921",
+      "metric": "ttft_ms",
+      "predicted": 65.97512474999999,
+      "observed": 66.95386099999996,
+      "ape_percent": 1.4618070345487162
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "14-a76c3921",
+      "metric": "tpot_ms",
+      "predicted": 14.019266107142856,
+      "observed": 15.009516857142833,
+      "ape_percent": 6.597485844647485
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "14-a76c3921",
+      "metric": "end_to_end_ms",
+      "predicted": 164.1099875,
+      "observed": 172.0204789999998,
+      "ape_percent": 4.598575440543807
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 164.1099875,
+      "observed": 172.265137,
+      "ape_percent": 4.734068449381038
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 48.74779482875776,
+      "observed": 46.440040854000536,
+      "ape_percent": 4.969319432798101
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "15-be41efd2",
+      "metric": "ttft_ms",
+      "predicted": 65.97512474999999,
+      "observed": 66.91884000000027,
+      "ape_percent": 1.4102385068245014
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "15-be41efd2",
+      "metric": "tpot_ms",
+      "predicted": 14.019266107142856,
+      "observed": 15.01534985714287,
+      "ape_percent": 6.63376983871056
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "15-be41efd2",
+      "metric": "end_to_end_ms",
+      "predicted": 164.1099875,
+      "observed": 172.02628900000036,
+      "ape_percent": 4.601797519447946
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 164.1099875,
+      "observed": 172.260737,
+      "ape_percent": 4.7316351026641765
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 48.74779482875776,
+      "observed": 46.44122705686554,
+      "ape_percent": 4.966638304082519
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "16-95b83a2d",
+      "metric": "ttft_ms",
+      "predicted": 65.97512474999999,
+      "observed": 66.97179199999982,
+      "ape_percent": 1.4881896097387295
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "16-95b83a2d",
+      "metric": "tpot_ms",
+      "predicted": 14.019266107142856,
+      "observed": 15.022044428571462,
+      "ape_percent": 6.675378482580923
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "16-95b83a2d",
+      "metric": "end_to_end_ms",
+      "predicted": 164.1099875,
+      "observed": 172.12610300000006,
+      "ape_percent": 4.657117868984733
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 164.1099875,
+      "observed": 172.36096,
+      "ape_percent": 4.787030949467917
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 48.74779482875776,
+      "observed": 46.414222803122,
+      "ape_percent": 5.027708932096554
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "17-b9ae2b73",
+      "metric": "ttft_ms",
+      "predicted": 65.97512474999999,
+      "observed": 67.07671500000015,
+      "ape_percent": 1.642284136902284
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "17-b9ae2b73",
+      "metric": "tpot_ms",
+      "predicted": 14.019266107142856,
+      "observed": 14.984806,
+      "ape_percent": 6.443459413869918
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "17-b9ae2b73",
+      "metric": "end_to_end_ms",
+      "predicted": 164.1099875,
+      "observed": 171.97035700000015,
+      "ape_percent": 4.570770007763695
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 164.1099875,
+      "observed": 172.203765,
+      "ape_percent": 4.700116457964793
+    },
+    {
+      "batch": 1,
+      "input_tokens": 512,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 48.74779482875776,
+      "observed": 46.45659170111641,
+      "ape_percent": 4.931922561995207
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "20-bd785ec5",
+      "metric": "ttft_ms",
+      "predicted": 127.87412625,
+      "observed": 128.95189100000016,
+      "ape_percent": 0.8357882475722322
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "20-bd785ec5",
+      "metric": "tpot_ms",
+      "predicted": 14.249313499999998,
+      "observed": 15.232209142857105,
+      "ape_percent": 6.452745190398203
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "20-bd785ec5",
+      "metric": "end_to_end_ms",
+      "predicted": 227.61932074999999,
+      "observed": 235.5773549999999,
+      "ape_percent": 3.3780981410543114
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 227.61932074999999,
+      "observed": 235.824882,
+      "ape_percent": 3.4795146213621413
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 35.14640134080094,
+      "observed": 33.923477167265155,
+      "ape_percent": 3.6049493614878076
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "21-a53596f1",
+      "metric": "ttft_ms",
+      "predicted": 127.87412625,
+      "observed": 128.6055290000004,
+      "ape_percent": 0.5687179670170964
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "21-a53596f1",
+      "metric": "tpot_ms",
+      "predicted": 14.249313499999998,
+      "observed": 15.275590571428568,
+      "ape_percent": 6.718411747354086
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "21-a53596f1",
+      "metric": "end_to_end_ms",
+      "predicted": 227.61932074999999,
+      "observed": 235.53466300000036,
+      "ape_percent": 3.3605848706864716
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 227.61932074999999,
+      "observed": 235.798532,
+      "ape_percent": 3.468728656037608
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 35.14640134080094,
+      "observed": 33.927268045926596,
+      "ape_percent": 3.5933730155461756
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "22-bb553a70",
+      "metric": "ttft_ms",
+      "predicted": 127.87412625,
+      "observed": 128.6150090000001,
+      "ape_percent": 0.5760468826776634
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "22-bb553a70",
+      "metric": "tpot_ms",
+      "predicted": 14.249313499999998,
+      "observed": 15.249946857142797,
+      "ape_percent": 6.561553076325122
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "22-bb553a70",
+      "metric": "end_to_end_ms",
+      "predicted": 227.61932074999999,
+      "observed": 235.36463699999968,
+      "ape_percent": 3.290773137682404
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 227.61932074999999,
+      "observed": 235.691178,
+      "ape_percent": 3.424760026444444
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 35.14640134080094,
+      "observed": 33.94272143694746,
+      "ape_percent": 3.5462091809269296
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "23-8ec54b24",
+      "metric": "ttft_ms",
+      "predicted": 127.87412625,
+      "observed": 132.9474339999997,
+      "ape_percent": 3.816025324715715
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "23-8ec54b24",
+      "metric": "tpot_ms",
+      "predicted": 14.249313499999998,
+      "observed": 15.242941428571482,
+      "ape_percent": 6.518610159513052
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "23-8ec54b24",
+      "metric": "end_to_end_ms",
+      "predicted": 227.61932074999999,
+      "observed": 239.64802400000008,
+      "ape_percent": 5.019320856156981
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 227.61932074999999,
+      "observed": 239.890272,
+      "ape_percent": 5.1152350396267945
+    },
+    {
+      "batch": 1,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 35.14640134080094,
+      "observed": 33.348580304248436,
+      "ape_percent": 5.390997218323782
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "32-b9eae01a",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.73622599999999,
+      "ape_percent": 4.462011399852444
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "32-b9eae01a",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.517916857142804,
+      "ape_percent": 6.245328124997275
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "32-b9eae01a",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.36164399999961,
+      "ape_percent": 5.842531433304013
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "33-9930a37c",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.63702300000023,
+      "ape_percent": 4.180248799069445
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "33-9930a37c",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.517916857142804,
+      "ape_percent": 6.245328124997275
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "33-9930a37c",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.26244099999985,
+      "ape_percent": 5.77995237261319
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "34-b7277b48",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.56774000000041,
+      "ape_percent": 3.9824791600518594
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "34-b7277b48",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.517916857142804,
+      "ape_percent": 6.245328124997275
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "34-b7277b48",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.19315800000004,
+      "ape_percent": 5.736198036641893
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "35-a4c7ab00",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.505528000000595,
+      "ape_percent": 3.8041968776035056
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "35-a4c7ab00",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.517916857142804,
+      "ape_percent": 6.245328124997275
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "35-a4c7ab00",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.13094600000022,
+      "ape_percent": 5.696874611122101
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 140.635143,
+      "observed": 149.622003,
+      "ape_percent": 6.0063759472595795
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 227.5391436122051,
+      "observed": 213.87228721968117,
+      "ape_percent": 6.3901950880087
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "36-b91e4fb4",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.70738500000061,
+      "ape_percent": 4.3802663718961945
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "36-b91e4fb4",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.594731000000007,
+      "ape_percent": 6.679302303845764
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "36-b91e4fb4",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.87050200000067,
+      "ape_percent": 6.162225972927367
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "37-9b7ad4e5",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.6033010000001,
+      "ape_percent": 4.0840905778872525
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "37-9b7ad4e5",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.594731000000007,
+      "ape_percent": 6.679302303845764
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "37-9b7ad4e5",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.76641800000016,
+      "ape_percent": 6.0970110135104845
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "38-9cba91b6",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.53341900000032,
+      "ape_percent": 3.8842065284196194
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "38-9cba91b6",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.594731000000007,
+      "ape_percent": 6.679302303845764
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "38-9cba91b6",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.69653600000038,
+      "ape_percent": 6.0531748042589015
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "39-925bd8b0",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.4703669999999,
+      "ape_percent": 3.7031420958123826
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "39-925bd8b0",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.594731000000007,
+      "ape_percent": 6.679302303845764
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "39-925bd8b0",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.63348399999995,
+      "ape_percent": 6.013587841074366
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 140.635143,
+      "observed": 150.189312,
+      "ape_percent": 6.361417382350084
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 227.5391436122051,
+      "observed": 213.06442897880777,
+      "ape_percent": 6.793585725582114
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "40-a7ec6384",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.84777000000031,
+      "ape_percent": 4.776853098447226
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "40-a7ec6384",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.535925999999954,
+      "ape_percent": 6.347435577541638
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "40-a7ec6384",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.59925199999998,
+      "ape_percent": 5.992081430995377
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "41-94312151",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.72423600000002,
+      "ape_percent": 4.428044715379213
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "41-94312151",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.535925999999954,
+      "ape_percent": 6.347435577541638
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "41-94312151",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.4757179999997,
+      "ape_percent": 5.914388716968536
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "42-a3302b8c",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.64946299999974,
+      "ape_percent": 4.215672773142764
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "42-a3302b8c",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.535925999999954,
+      "ape_percent": 6.347435577541638
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "42-a3302b8c",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.4009449999994,
+      "ape_percent": 5.867300236955962
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "43-ad39ac08",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.573091000000204,
+      "ape_percent": 3.9977827778806296
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "43-ad39ac08",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.535925999999954,
+      "ape_percent": 6.347435577541638
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "43-ad39ac08",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.32457299999987,
+      "ape_percent": 5.819156100985389
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 140.635143,
+      "observed": 150.242144,
+      "ape_percent": 6.394344984853249
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 227.5391436122051,
+      "observed": 212.98950579406002,
+      "ape_percent": 6.831152438192493
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "44-a74b350c",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.97647400000005,
+      "ape_percent": 5.13756150800123
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "44-a74b350c",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.475368285714207,
+      "ape_percent": 6.003201376516806
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "44-a74b350c",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.3040519999995,
+      "ape_percent": 5.806211475090797
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "45-9f983d38",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.87663100000009,
+      "ape_percent": 4.857977908134018
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "45-9f983d38",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.475368285714207,
+      "ape_percent": 6.003201376516806
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "45-9f983d38",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.20420899999954,
+      "ape_percent": 5.7431798053361645
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "46-8a6fd4cd",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.80826900000011,
+      "ape_percent": 4.665596011437616
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "46-8a6fd4cd",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.475368285714207,
+      "ape_percent": 6.003201376516806
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "46-8a6fd4cd",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.13584699999956,
+      "ape_percent": 5.699973662267519
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "47-a098de18",
+      "metric": "ttft_ms",
+      "predicted": 32.230911750000004,
+      "observed": 33.74444600000061,
+      "ape_percent": 4.485284037558584
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "47-a098de18",
+      "metric": "tpot_ms",
+      "predicted": 15.486318749999999,
+      "observed": 16.475368285714207,
+      "ape_percent": 6.003201376516806
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "47-a098de18",
+      "metric": "end_to_end_ms",
+      "predicted": 140.635143,
+      "observed": 149.07202400000006,
+      "ape_percent": 5.6596004894922824
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 140.635143,
+      "observed": 149.561971,
+      "ape_percent": 5.96864827356414
+    },
+    {
+      "batch": 4,
+      "input_tokens": 32,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 227.5391436122051,
+      "observed": 213.95813244531257,
+      "ape_percent": 6.347508744667049
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "56-ab1b1079",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.635056999999506,
+      "ape_percent": 2.683533121075509
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "56-ab1b1079",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.772673142857197,
+      "ape_percent": 6.291736042552238
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "56-ab1b1079",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 180.04376899999988,
+      "ape_percent": 5.036485739198171
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "57-ad77d13f",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.510362999999415,
+      "ape_percent": 2.4894088360988
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "57-ad77d13f",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.772673142857197,
+      "ape_percent": 6.291736042552238
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "57-ad77d13f",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.9190749999998,
+      "ape_percent": 4.970670702925641
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "58-a95bb733",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.42833999999948,
+      "ape_percent": 2.361292163141767
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "58-a95bb733",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.772673142857197,
+      "ape_percent": 6.291736042552238
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "58-a95bb733",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.83705199999986,
+      "ape_percent": 4.927328184850291
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "59-84297eb0",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.347726999999395,
+      "ape_percent": 2.235049402842566
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "59-84297eb0",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.772673142857197,
+      "ape_percent": 6.291736042552238
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "59-84297eb0",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.75643899999977,
+      "ape_percent": 4.884692197312494
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 170.97589025,
+      "observed": 180.315927,
+      "ape_percent": 5.179817948083974
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 187.1608912415065,
+      "observed": 177.466297805185,
+      "ape_percent": 5.462780007370082
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "60-b43b6ea0",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.3479269999998,
+      "ape_percent": 2.235363013753142
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "60-b43b6ea0",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.805042714285783,
+      "ape_percent": 6.472235217424361
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "60-b43b6ea0",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.9832260000003,
+      "ape_percent": 5.004541784355104
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "61-b6d6bbb6",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.22156300000006,
+      "ape_percent": 2.0368155971910635
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "61-b6d6bbb6",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.805042714285783,
+      "ape_percent": 6.472235217424361
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "61-b6d6bbb6",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.85686200000055,
+      "ape_percent": 4.937799787700359
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "62-92b16f8a",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.14100099999996,
+      "ape_percent": 1.90981233147494
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "62-92b16f8a",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.805042714285783,
+      "ape_percent": 6.472235217424361
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "62-92b16f8a",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.77630000000045,
+      "ape_percent": 4.895200173771756
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "63-8272ddb8",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.06844799999999,
+      "ape_percent": 1.795152828696465
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "63-8272ddb8",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.805042714285783,
+      "ape_percent": 6.472235217424361
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "63-8272ddb8",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.70374700000048,
+      "ape_percent": 4.856802874566918
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 170.97589025,
+      "observed": 180.262506,
+      "ape_percent": 5.151717878592018
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 187.1608912415065,
+      "observed": 177.51889014568565,
+      "ape_percent": 5.431535251210669
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "64-bcf7abae",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.60161599999992,
+      "ape_percent": 2.631547882086508
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "64-bcf7abae",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.7665257142857,
+      "ape_percent": 6.257378008630714
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "64-bcf7abae",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.9672959999998,
+      "ape_percent": 4.996133158548886
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "65-af9cd505",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.49158200000056,
+      "ape_percent": 2.4601033464004054
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "65-af9cd505",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.7665257142857,
+      "ape_percent": 6.257378008630714
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "65-af9cd505",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.85726200000045,
+      "ape_percent": 4.938011204685432
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "66-87fca2a1",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.41455000000042,
+      "ape_percent": 2.339719664726274
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "66-87fca2a1",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.7665257142857,
+      "ape_percent": 6.257378008630714
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "66-87fca2a1",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.7802300000003,
+      "ape_percent": 4.897279166902998
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "67-9f05e606",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.343886999999995,
+      "ape_percent": 2.229027683179267
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "67-9f05e606",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.7665257142857,
+      "ape_percent": 6.257378008630714
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "67-9f05e606",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.70956699999988,
+      "ape_percent": 4.859884142951551
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 170.97589025,
+      "observed": 180.232965,
+      "ape_percent": 5.136171815183762
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 187.1608912415065,
+      "observed": 177.5479862965135,
+      "ape_percent": 5.414257376560161
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "68-92c254d0",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.59279500000048,
+      "ape_percent": 2.617826061291033
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "68-92c254d0",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.772356714285706,
+      "ape_percent": 6.289968135238671
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "68-92c254d0",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.99929200000042,
+      "ape_percent": 5.013020690103831
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "69-8ef68d5f",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.4831520000007,
+      "ape_percent": 2.4469436176982367
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "69-8ef68d5f",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.772356714285706,
+      "ape_percent": 6.289968135238671
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "69-8ef68d5f",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.88964900000065,
+      "ape_percent": 4.955125989489602
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "70-a05e0ef0",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.404819000000316,
+      "ape_percent": 2.324491158287493
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "70-a05e0ef0",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.772356714285706,
+      "ape_percent": 6.289968135238671
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "70-a05e0ef0",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.81131600000026,
+      "ape_percent": 4.913720641475232
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "71-a0189085",
+      "metric": "ttft_ms",
+      "predicted": 60.954224499999995,
+      "observed": 62.321406000000025,
+      "ape_percent": 2.193759075332846
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "71-a0189085",
+      "metric": "tpot_ms",
+      "predicted": 15.717380821428572,
+      "observed": 16.772356714285706,
+      "ape_percent": 6.289968135238671
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "71-a0189085",
+      "metric": "end_to_end_ms",
+      "predicted": 170.97589025,
+      "observed": 179.72790299999997,
+      "ape_percent": 4.869590421916834
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 170.97589025,
+      "observed": 180.253371,
+      "ape_percent": 5.146911094383913
+    },
+    {
+      "batch": 4,
+      "input_tokens": 128,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 187.1608912415065,
+      "observed": 177.5278865658496,
+      "ape_percent": 5.426192392643496
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "80-acfcdc67",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.57586100000026,
+      "ape_percent": 0.932597950512133
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "80-acfcdc67",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.169311714285737,
+      "ape_percent": 6.110845678130426
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "80-acfcdc67",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.7610430000004,
+      "ape_percent": 2.769729635057373
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "81-83d73387",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.36509400000068,
+      "ape_percent": 0.8369776352628353
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "81-83d73387",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.169311714285737,
+      "ape_percent": 6.110845678130426
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "81-83d73387",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.55027600000085,
+      "ape_percent": 2.709198204877807
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "82-b6e698f5",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.2464600000003,
+      "ape_percent": 0.7830747861845214
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "82-b6e698f5",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.169311714285737,
+      "ape_percent": 6.110845678130426
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "82-b6e698f5",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.43164200000047,
+      "ape_percent": 2.675093837709326
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "83-a7e261af",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.13735600000018,
+      "ape_percent": 0.733450257827537
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "83-a7e261af",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.169311714285737,
+      "ape_percent": 6.110845678130426
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "83-a7e261af",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.32253800000035,
+      "ape_percent": 2.6437079991402683
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 329.37827799999997,
+      "observed": 339.202457,
+      "ape_percent": 2.8962582072334504
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 97.1527333080538,
+      "observed": 94.33893929606766,
+      "ape_percent": 2.9826432573674486
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "84-84f5dc03",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.4912860000004,
+      "ape_percent": 0.894250308911811
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "84-84f5dc03",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.216034714285602,
+      "ape_percent": 6.365653653960537
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "84-84f5dc03",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 339.0035289999996,
+      "ape_percent": 2.8392775226831524
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "85-ad484d1f",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.33274100000017,
+      "ape_percent": 0.8222834522102939
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "85-ad484d1f",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.216034714285602,
+      "ape_percent": 6.365653653960537
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "85-ad484d1f",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.8449839999994,
+      "ape_percent": 2.7938161835086914
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "86-aee3b434",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.21425699999963,
+      "ape_percent": 0.7684328343402552
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "86-aee3b434",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.216034714285602,
+      "ape_percent": 6.365653653960537
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "86-aee3b434",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.72649999999885,
+      "ape_percent": 2.7598141863712806
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "87-8983b12f",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.10443399999986,
+      "ape_percent": 0.7184663655209543
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "87-8983b12f",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.216034714285602,
+      "ape_percent": 6.365653653960537
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "87-8983b12f",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.6166769999991,
+      "ape_percent": 2.7282764339451395
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 329.37827799999997,
+      "observed": 339.288428,
+      "ape_percent": 2.920862953805204
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 97.1527333080538,
+      "observed": 94.31503511224969,
+      "ape_percent": 3.008744249977538
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "88-8ae289d9",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.44681499999933,
+      "ape_percent": 0.8740745430412115
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "88-8ae289d9",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.145853714285945,
+      "ape_percent": 5.982391777918516
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "88-8ae289d9",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.46779100000094,
+      "ape_percent": 2.6854883216940877
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "89-922649d3",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.30134999999973,
+      "ape_percent": 0.8080220300972594
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "89-922649d3",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.145853714285945,
+      "ape_percent": 5.982391777918516
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "89-922649d3",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.32232600000134,
+      "ape_percent": 2.6436469936073146
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "90-a5c37f54",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.1858059999995,
+      "ape_percent": 0.7554932331388677
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "90-a5c37f54",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.145853714285945,
+      "ape_percent": 5.982391777918516
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "90-a5c37f54",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.2067820000011,
+      "ape_percent": 2.610386446952184
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "91-8a571617",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.07544199999938,
+      "ape_percent": 0.7052674000767957
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "91-8a571617",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.145853714285945,
+      "ape_percent": 5.982391777918516
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "91-8a571617",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.096418000001,
+      "ape_percent": 2.5785957897965672
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.745221,
+      "ape_percent": 2.7651882356740463
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 97.1527333080538,
+      "observed": 94.4662773559837,
+      "ape_percent": 2.8438253599710888
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "92-a8ee728f",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.7035730000007,
+      "ape_percent": 0.9904483819295778
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "92-a8ee728f",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.14663142857145,
+      "ape_percent": 5.986656104547796
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "92-a8ee728f",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.72999300000083,
+      "ape_percent": 2.7608169318507447
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "93-984719ec",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.5449580000004,
+      "ape_percent": 0.9185894830849378
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "93-984719ec",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.14663142857145,
+      "ape_percent": 5.986656104547796
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "93-984719ec",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.57137800000055,
+      "ape_percent": 2.7152620089464765
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "94-87f70061",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.43000399999983,
+      "ape_percent": 0.8664455273277474
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "94-87f70061",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.14663142857145,
+      "ape_percent": 5.986656104547796
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "94-87f70061",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.45642399999997,
+      "ape_percent": 2.682220030783048
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "95-b48f5c7e",
+      "metric": "ttft_ms",
+      "predicted": 216.537427,
+      "observed": 218.32005000000026,
+      "ape_percent": 0.8165182263380091
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "95-b48f5c7e",
+      "metric": "tpot_ms",
+      "predicted": 16.120121571428566,
+      "observed": 17.14663142857145,
+      "ape_percent": 5.986656104547796
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "95-b48f5c7e",
+      "metric": "end_to_end_ms",
+      "predicted": 329.37827799999997,
+      "observed": 338.3464700000004,
+      "ape_percent": 2.6505942266814344
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 329.37827799999997,
+      "observed": 339.020873,
+      "ape_percent": 2.844248177014171
+    },
+    {
+      "batch": 4,
+      "input_tokens": 512,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 97.1527333080538,
+      "observed": 94.38946846202003,
+      "ape_percent": 2.927513938851803
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "104-a37ede0b",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.62166400000024,
+      "ape_percent": 0.34295192112427886
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "104-a37ede0b",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.90057257142845,
+      "ape_percent": 6.1818962327200175
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "104-a37ede0b",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.9256719999994,
+      "ape_percent": 1.6312245962354388
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "105-aee8f6b3",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.384806,
+      "ape_percent": 0.28959437182841224
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "105-aee8f6b3",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.90057257142845,
+      "ape_percent": 6.1818962327200175
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "105-aee8f6b3",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.6888139999992,
+      "ape_percent": 1.590181984808176
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "106-b9214122",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.2223809999996,
+      "ape_percent": 0.25297147952346666
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "106-b9214122",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.90057257142845,
+      "ape_percent": 6.1818962327200175
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "106-b9214122",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.5263889999987,
+      "ape_percent": 1.5620172774025423
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "107-95487be6",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.06865599999946,
+      "ape_percent": 0.21828543754513094
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "107-95487be6",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.90057257142845,
+      "ape_percent": 6.1818962327200175
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "107-95487be6",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.3726639999986,
+      "ape_percent": 1.5353463081186867
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 558.66152875,
+      "observed": 568.313474,
+      "ape_percent": 1.6983488323910545
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 57.27976306440807,
+      "observed": 56.30695287720734,
+      "ape_percent": 1.7276910532207517
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "108-8eb9e283",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.848516,
+      "ape_percent": 0.39400188483414317
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "108-8eb9e283",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.888682714285615,
+      "ape_percent": 6.119539273908624
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "108-8eb9e283",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 568.0692949999993,
+      "ape_percent": 1.656094834345753
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "109-a8aa162b",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.65481999999975,
+      "ape_percent": 0.3504164938268966
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "109-a8aa162b",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.888682714285615,
+      "ape_percent": 6.119539273908624
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "109-a8aa162b",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.875598999999,
+      "ape_percent": 1.6225508308905292
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "110-8c793577",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.4931150000011,
+      "ape_percent": 0.31400047885516513
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "110-8c793577",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.888682714285615,
+      "ape_percent": 6.119539273908624
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "110-8c793577",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.7138940000004,
+      "ape_percent": 1.5945294532461147
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "111-a1457073",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.32340900000054,
+      "ape_percent": 0.2757540015252846
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "111-a1457073",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.888682714285615,
+      "ape_percent": 6.119539273908624
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "111-a1457073",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.5441879999998,
+      "ape_percent": 1.5651044337713929
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 558.66152875,
+      "observed": 568.347434,
+      "ape_percent": 1.7042225706608924
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 57.27976306440807,
+      "observed": 56.30358841384335,
+      "ape_percent": 1.7337698680759583
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "112-82a9eab1",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.7792150000005,
+      "ape_percent": 0.37841218450158937
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "112-82a9eab1",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.83467957142836,
+      "ape_percent": 5.835270643693478
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "112-82a9eab1",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.621971999999,
+      "ape_percent": 1.578593446343726
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "113-a91c1738",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.5762990000003,
+      "ape_percent": 0.3327368644294039
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "113-a91c1738",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.83467957142836,
+      "ape_percent": 5.835270643693478
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "113-a91c1738",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.4190559999988,
+      "ape_percent": 1.543396746618752
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "114-8f0f26fe",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.4133930000007,
+      "ape_percent": 0.29603726304929834
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "114-8f0f26fe",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.83467957142836,
+      "ape_percent": 5.835270643693478
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "114-8f0f26fe",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.2561499999993,
+      "ape_percent": 1.5151217399757166
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "115-b7201757",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.2626880000007,
+      "ape_percent": 0.26206223844972426
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "115-b7201757",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.83467957142836,
+      "ape_percent": 5.835270643693478
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "115-b7201757",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.1054449999992,
+      "ape_percent": 1.4889499518029217
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 558.66152875,
+      "observed": 567.896021,
+      "ape_percent": 1.626088563490748
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 57.27976306440807,
+      "observed": 56.34834338802314,
+      "ape_percent": 1.6529672753128488
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "116-966af2e2",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.8191139999999,
+      "ape_percent": 0.38738831404642443
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "116-966af2e2",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.9232915714287,
+      "ape_percent": 6.300817106769166
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "116-966af2e2",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 568.2821550000008,
+      "ape_percent": 1.692931260528631
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "117-81be8f8c",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.6142069999987,
+      "ape_percent": 0.34127293613933474
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "117-81be8f8c",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.9232915714287,
+      "ape_percent": 6.300817106769166
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "117-81be8f8c",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 568.0772479999996,
+      "ape_percent": 1.65747163491392
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "118-a8c83649",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.45475199999964,
+      "ape_percent": 0.3053572131144518
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "118-a8c83649",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.9232915714287,
+      "ape_percent": 6.300817106769166
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "118-a8c83649",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.9177930000005,
+      "ape_percent": 1.6298598783293479
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "119-9958e7f6",
+      "metric": "ttft_ms",
+      "predicted": 441.1036845,
+      "observed": 442.3007669999988,
+      "ape_percent": 0.27064897674003613
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "119-9958e7f6",
+      "metric": "tpot_ms",
+      "predicted": 16.793977750000003,
+      "observed": 17.9232915714287,
+      "ape_percent": 6.300817106769166
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "119-9958e7f6",
+      "metric": "end_to_end_ms",
+      "predicted": 558.66152875,
+      "observed": 567.7638079999997,
+      "ape_percent": 1.6031806046361627
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 558.66152875,
+      "observed": 568.550193,
+      "ape_percent": 1.7392772655342381
+    },
+    {
+      "batch": 4,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 57.27976306440807,
+      "observed": 56.28350916767695,
+      "ape_percent": 1.770063578948387
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "136-878adfd9",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.392604999999094,
+      "ape_percent": 3.93081516617268
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "136-878adfd9",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.081354857142806,
+      "ape_percent": 6.282135370209502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "136-878adfd9",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.96208899999874,
+      "ape_percent": 5.73837576856064
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "137-b2a7c61b",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.295530999999755,
+      "ape_percent": 3.7202788019400117
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "137-b2a7c61b",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.081354857142806,
+      "ape_percent": 6.282135370209502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "137-b2a7c61b",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.8650149999994,
+      "ape_percent": 5.690684151042039
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "138-87de3a65",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.225619000000734,
+      "ape_percent": 3.568079510658086
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "138-87de3a65",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.081354857142806,
+      "ape_percent": 6.282135370209502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "138-87de3a65",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.79510300000038,
+      "ape_percent": 5.656307085171176
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "139-85c49f90",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.16332700000021,
+      "ape_percent": 3.4320631006812587
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "139-85c49f90",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.081354857142806,
+      "ape_percent": 6.282135370209502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "139-85c49f90",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.73281099999986,
+      "ape_percent": 5.625655798683231
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "140-93284dd5",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.09934500000054,
+      "ape_percent": 3.291956490511421
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "140-93284dd5",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.081354857142806,
+      "ape_percent": 6.282135370209502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "140-93284dd5",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.6688290000002,
+      "ape_percent": 5.594152192582223
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "141-bb25ae55",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.036362999999255,
+      "ape_percent": 3.153642025340015
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "141-bb25ae55",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.081354857142806,
+      "ape_percent": 6.282135370209502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "141-bb25ae55",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.6058469999989,
+      "ape_percent": 5.563120419805852
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "142-95e7994f",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 43.98131099999955,
+      "ape_percent": 3.0324181332374702
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "142-95e7994f",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.081354857142806,
+      "ape_percent": 6.282135370209502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "142-95e7994f",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.5507949999992,
+      "ape_percent": 5.535979111963089
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "143-b9bb44d2",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 43.92529900000045,
+      "ape_percent": 2.90876847531633
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "143-b9bb44d2",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.081354857142806,
+      "ape_percent": 6.282135370209502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "request_id": "143-b9bb44d2",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.4947830000001,
+      "ape_percent": 5.508348496366132
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 180.946583,
+      "observed": 192.251068,
+      "ape_percent": 5.880063563548058
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 353.69554339691507,
+      "observed": 332.8980206237398,
+      "ape_percent": 6.247415570151981
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "144-9ed48143",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.99495299999944,
+      "ape_percent": 5.216894548149594
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "144-9ed48143",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 20.948194428571565,
+      "ape_percent": 5.686403310272946
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "144-9ed48143",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.6323140000004,
+      "ape_percent": 5.576163423043766
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "145-9114a140",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.88459899999907,
+      "ape_percent": 4.983859274311706
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "145-9114a140",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 20.948194428571565,
+      "ape_percent": 5.686403310272946
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "145-9114a140",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.52196000000004,
+      "ape_percent": 5.521756878427951
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "146-8d0a3a9b",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.814196999999695,
+      "ape_percent": 4.834591256872708
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "146-8d0a3a9b",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 20.948194428571565,
+      "ape_percent": 5.686403310272946
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "146-8d0a3a9b",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.45155800000066,
+      "ape_percent": 5.487014631659784
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "147-8ba3982b",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.75219499999912,
+      "ape_percent": 4.702744189417218
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "147-8ba3982b",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 20.948194428571565,
+      "ape_percent": 5.686403310272946
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "147-8ba3982b",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.38955600000008,
+      "ape_percent": 5.456396481739095
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "148-86ce4748",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.69216299999971,
+      "ape_percent": 4.574737745406784
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "148-86ce4748",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 20.948194428571565,
+      "ape_percent": 5.686403310272946
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "148-86ce4748",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.32952400000067,
+      "ape_percent": 5.4267322590530425
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "149-bc468cdf",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.63720099999955,
+      "ape_percent": 4.457240161630144
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "149-bc468cdf",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 20.948194428571565,
+      "ape_percent": 5.686403310272946
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "149-bc468cdf",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.27456200000051,
+      "ape_percent": 5.399556999116528
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "150-b1527260",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.58490899999924,
+      "ape_percent": 4.345181572534504
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "150-b1527260",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 20.948194428571565,
+      "ape_percent": 5.686403310272946
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "150-b1527260",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.2222700000002,
+      "ape_percent": 5.3736873848428806
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "151-90f22fc1",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.527906999999686,
+      "ape_percent": 4.2227299163189995
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "151-90f22fc1",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 20.948194428571565,
+      "ape_percent": 5.686403310272946
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "request_id": "151-90f22fc1",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 191.16526800000065,
+      "ape_percent": 5.345471542456453
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 180.946583,
+      "observed": 191.928313,
+      "ape_percent": 5.721787384230276
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 353.69554339691507,
+      "observed": 333.4578364162457,
+      "ape_percent": 6.069045249669056
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "152-9ae2fb07",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.74234399999841,
+      "ape_percent": 4.68176242621193
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "152-9ae2fb07",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.132773428571454,
+      "ape_percent": 6.510162170993362
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "152-9ae2fb07",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.6717579999986,
+      "ape_percent": 6.085570153981089
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "153-a81e2fc7",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.63358099999823,
+      "ape_percent": 4.449491180190788
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "153-a81e2fc7",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.132773428571454,
+      "ape_percent": 6.510162170993362
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "153-a81e2fc7",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.5629949999984,
+      "ape_percent": 6.032525615837301
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "154-b0dc95e0",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.56344799999897,
+      "ape_percent": 4.299115835917852
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "154-b0dc95e0",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.132773428571454,
+      "ape_percent": 6.510162170993362
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "154-b0dc95e0",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.49286199999915,
+      "ape_percent": 5.998289432674754
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "155-b7aef231",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.5004059999992,
+      "ape_percent": 4.163540103430152
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "155-b7aef231",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.132773428571454,
+      "ape_percent": 6.510162170993362
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "155-b7aef231",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.42981999999938,
+      "ape_percent": 5.967493499707796
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "156-910251f3",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.44374399999833,
+      "ape_percent": 4.041356754278852
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "156-910251f3",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.132773428571454,
+      "ape_percent": 6.510162170993362
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "156-910251f3",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.3731579999985,
+      "ape_percent": 5.939796964812833
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "157-8381e2bb",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.38654199999837,
+      "ape_percent": 3.9176925519416166
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "157-8381e2bb",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.132773428571454,
+      "ape_percent": 6.510162170993362
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "157-8381e2bb",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.31595599999855,
+      "ape_percent": 5.911819922003056
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "158-97f71120",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.324539999999615,
+      "ape_percent": 3.7832908136206984
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "158-97f71120",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.132773428571454,
+      "ape_percent": 6.510162170993362
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "158-97f71120",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.2539539999998,
+      "ape_percent": 5.8814764350697315
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "159-b1a2fd0a",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.2720989999998,
+      "ape_percent": 3.6693206030276717
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "159-b1a2fd0a",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.132773428571454,
+      "ape_percent": 6.510162170993362
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "request_id": "159-b1a2fd0a",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.20151299999998,
+      "ape_percent": 5.85579677512735
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 180.946583,
+      "observed": 192.973658,
+      "ape_percent": 6.232495732655902
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 353.69554339691507,
+      "observed": 331.65148374810826,
+      "ape_percent": 6.646754418125695
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "160-8e8f83fd",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.58838900000046,
+      "ape_percent": 4.352647165611755
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "160-8e8f83fd",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.17193899999984,
+      "ape_percent": 6.68310726219734
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "160-8e8f83fd",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.79196199999933,
+      "ape_percent": 6.144124929855408
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "161-9ac69951",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.47599600000103,
+      "ape_percent": 4.110941663905609
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "161-9ac69951",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.17193899999984,
+      "ape_percent": 6.68310726219734
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "161-9ac69951",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.6795689999999,
+      "ape_percent": 6.089377332995748
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "162-af0dde5e",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.40322300000116,
+      "ape_percent": 3.9537878815713863
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "162-af0dde5e",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.17193899999984,
+      "ape_percent": 6.68310726219734
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "162-af0dde5e",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.60679600000003,
+      "ape_percent": 6.053894899949441
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "163-8be1b9c9",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.34150100000079,
+      "ape_percent": 3.820094520482655
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "163-8be1b9c9",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.17193899999984,
+      "ape_percent": 6.68310726219734
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "163-8be1b9c9",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.54507399999966,
+      "ape_percent": 6.023779657951506
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "164-b0e5c668",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.28512899999987,
+      "ape_percent": 3.697663949448757
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "164-b0e5c668",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.17193899999984,
+      "ape_percent": 6.68310726219734
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "164-b0e5c668",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.48870199999874,
+      "ape_percent": 5.996257899852641
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "165-b0ceeb84",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.23114800000076,
+      "ape_percent": 3.5801337329086116
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "165-b0ceeb84",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.17193899999984,
+      "ape_percent": 6.68310726219734
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "165-b0ceeb84",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.43472099999963,
+      "ape_percent": 5.969888355022815
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "166-9b2f5c66",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.17875600000116,
+      "ape_percent": 3.4657885115667812
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "166-9b2f5c66",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.17193899999984,
+      "ape_percent": 6.68310726219734
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "166-9b2f5c66",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.38232900000003,
+      "ape_percent": 5.944280880392097
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "167-82bdcc85",
+      "metric": "ttft_ms",
+      "predicted": 42.64761375,
+      "observed": 44.128294000000096,
+      "ape_percent": 3.355398806036089
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "167-82bdcc85",
+      "metric": "tpot_ms",
+      "predicted": 19.75699560714286,
+      "observed": 21.17193899999984,
+      "ape_percent": 6.68310726219734
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "request_id": "167-82bdcc85",
+      "metric": "end_to_end_ms",
+      "predicted": 180.946583,
+      "observed": 192.33186699999897,
+      "ape_percent": 5.9196035361103325
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 180.946583,
+      "observed": 193.083282,
+      "ape_percent": 6.285732702637608
+    },
+    {
+      "batch": 8,
+      "input_tokens": 32,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 353.69554339691507,
+      "observed": 331.4631869578434,
+      "ape_percent": 6.7073380435153025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "184-96094758",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 113.01155800000015,
+      "ape_percent": 1.813295282594152
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "184-96094758",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.29832628571421,
+      "ape_percent": 6.690461505345087
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "184-96094758",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.0998419999996,
+      "ape_percent": 4.587537103513283
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "185-85b3af3a",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.90149400000155,
+      "ape_percent": 1.7175762528009846
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "185-85b3af3a",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.29832628571421,
+      "ape_percent": 6.690461505345087
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "185-85b3af3a",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.989778000001,
+      "ape_percent": 4.547453565154372
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "186-bec25896",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.82110100000136,
+      "ape_percent": 1.6475430868214511
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "186-bec25896",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.29832628571421,
+      "ape_percent": 6.690461505345087
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "186-bec25896",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.90938500000084,
+      "ape_percent": 4.5181544372687705
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "187-a82ee496",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.75053900000057,
+      "ape_percent": 1.5859917529978012
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "187-a82ee496",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.29832628571421,
+      "ape_percent": 6.690461505345087
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "187-a82ee496",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.83882300000005,
+      "ape_percent": 4.492423379095349
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "188-b119e3ee",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.6760170000016,
+      "ape_percent": 1.5209024028614497
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "188-b119e3ee",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.29832628571421,
+      "ape_percent": 6.690461505345087
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "188-b119e3ee",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.76430100000107,
+      "ape_percent": 4.465233209933033
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "189-918d61dd",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.61199500000112,
+      "ape_percent": 1.4649152161819938
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "189-918d61dd",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.29832628571421,
+      "ape_percent": 6.690461505345087
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "189-918d61dd",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.7002790000006,
+      "ape_percent": 4.441861714637534
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "190-82870712",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.5509630000015,
+      "ape_percent": 1.4114834806002394
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "190-82870712",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.29832628571421,
+      "ape_percent": 6.690461505345087
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "190-82870712",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.639247000001,
+      "ape_percent": 4.4195710821629834
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "191-9278ea5b",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.47907000000123,
+      "ape_percent": 1.3484688751438105
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "191-9278ea5b",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.29832628571421,
+      "ape_percent": 6.690461505345087
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "request_id": "191-9278ea5b",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.5673540000007,
+      "ape_percent": 4.393300358117596
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.385491,
+      "ape_percent": 4.691408984957956
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 255.92228715012862,
+      "observed": 243.91592597625757,
+      "ape_percent": 4.922335893327333
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "192-b6dca557",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 113.06704000000173,
+      "ape_percent": 1.861475501615413
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "192-b6dca557",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.357242571428547,
+      "ape_percent": 6.947866056116933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "192-b6dca557",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.56773800000155,
+      "ape_percent": 4.757562218097612
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "193-a59a9a6a",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.95602600000166,
+      "ape_percent": 1.7650242493495958
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "193-a59a9a6a",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.357242571428547,
+      "ape_percent": 6.947866056116933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "193-a59a9a6a",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.4567240000015,
+      "ape_percent": 4.717276551848396
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "194-a967f63c",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.87527300000147,
+      "ape_percent": 1.694745181259896
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "194-a967f63c",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.357242571428547,
+      "ape_percent": 6.947866056116933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "194-a967f63c",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.3759710000013,
+      "ape_percent": 4.687950826107199
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "195-825517ae",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.80359100000169,
+      "ape_percent": 1.6322762721283115
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "195-825517ae",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.357242571428547,
+      "ape_percent": 6.947866056116933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "195-825517ae",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.3042890000015,
+      "ape_percent": 4.661904136840665
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "196-b2bd1395",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.73629900000014,
+      "ape_percent": 1.5735608368695417
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "196-b2bd1395",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.357242571428547,
+      "ape_percent": 6.947866056116933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "196-b2bd1395",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.236997,
+      "ape_percent": 4.637439659210261
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "197-bbc1a9fb",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.67003700000168,
+      "ape_percent": 1.5156755917295615
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "197-bbc1a9fb",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.357242571428547,
+      "ape_percent": 6.947866056116933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "197-bbc1a9fb",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.1707350000015,
+      "ape_percent": 4.613337373449211
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "198-b180891e",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.6065550000003,
+      "ape_percent": 1.4601550060742918
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "198-b180891e",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.357242571428547,
+      "ape_percent": 6.947866056116933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "198-b180891e",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.1072530000001,
+      "ape_percent": 4.590234860841553
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "199-9a65c835",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.54372300000068,
+      "ape_percent": 1.4051412267574257
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "199-9a65c835",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.357242571428547,
+      "ape_percent": 6.947866056116933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "request_id": "199-9a65c835",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.0444210000005,
+      "ape_percent": 4.567357875556731
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.857617,
+      "ape_percent": 4.862595440785744
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 255.92228715012862,
+      "observed": 243.47782168321186,
+      "ape_percent": 5.111128964800835
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "200-b5ffa211",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.95696599999974,
+      "ape_percent": 1.7658417365775827
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "200-b5ffa211",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.255400428571583,
+      "ape_percent": 6.50202036386078
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "200-b5ffa211",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.7447690000008,
+      "ape_percent": 4.458104184691777
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "201-875aa774",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.82740199999898,
+      "ape_percent": 1.6530357137878675
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "201-875aa774",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.255400428571583,
+      "ape_percent": 6.50202036386078
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "201-875aa774",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.61520500000006,
+      "ape_percent": 4.410787400525938
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "202-a79cf180",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.7471289999994,
+      "ape_percent": 1.5830152535408863
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "202-a79cf180",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.255400428571583,
+      "ape_percent": 6.50202036386078
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "202-a79cf180",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.5349320000005,
+      "ape_percent": 4.3814481730495975
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "203-8bb5c015",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.67577700000038,
+      "ape_percent": 1.520692641862484
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "203-8bb5c015",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.255400428571583,
+      "ape_percent": 6.50202036386078
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "203-8bb5c015",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.46358000000146,
+      "ape_percent": 4.355354386259624
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "204-808f8da4",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.60956400000032,
+      "ape_percent": 1.462788054130394
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "204-808f8da4",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.255400428571583,
+      "ape_percent": 6.50202036386078
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "204-808f8da4",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.3973670000014,
+      "ape_percent": 4.331127214453304
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "205-97e2af93",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.54660200000035,
+      "ape_percent": 1.4076633339852853
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "205-97e2af93",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.255400428571583,
+      "ape_percent": 6.50202036386078
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "205-97e2af93",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.3344050000014,
+      "ape_percent": 4.3080781881748065
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "206-a47d6a21",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.48390999999901,
+      "ape_percent": 1.3527136903393862
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "206-a47d6a21",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.255400428571583,
+      "ape_percent": 6.50202036386078
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "206-a47d6a21",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.2717130000001,
+      "ape_percent": 4.285116965570679
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "207-9fb728ad",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.42009800000051,
+      "ape_percent": 1.2967194264503377
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "207-9fb728ad",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.255400428571583,
+      "ape_percent": 6.50202036386078
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "request_id": "207-9fb728ad",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.2079010000016,
+      "ape_percent": 4.261734219135111
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.026439,
+      "ape_percent": 4.5608086518322795
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 255.92228715012862,
+      "observed": 244.2501613358185,
+      "ape_percent": 4.778758691693218
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "208-9ee688d6",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 113.104104,
+      "ape_percent": 1.8936353096435945
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "208-9ee688d6",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.327931999999887,
+      "ape_percent": 6.819986277685933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "208-9ee688d6",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.3996279999992,
+      "ape_percent": 4.696543815221908
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "209-8d176b91",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.99068100000113,
+      "ape_percent": 1.7951535755423211
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "209-8d176b91",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.327931999999887,
+      "ape_percent": 6.819986277685933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "209-8d176b91",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.28620500000034,
+      "ape_percent": 4.655330805522299
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "210-8faf76fd",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.90863800000079,
+      "ape_percent": 1.723794817187313
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "210-8faf76fd",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.327931999999887,
+      "ape_percent": 6.819986277685933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "210-8faf76fd",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.204162,
+      "ape_percent": 4.625497706630623
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "211-a82be35c",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.83543600000121,
+      "ape_percent": 1.6600381195861165
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "211-a82be35c",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.327931999999887,
+      "ape_percent": 6.819986277685933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "211-a82be35c",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.1309600000004,
+      "ape_percent": 4.598863674859483
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "212-86edc1f3",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.76627300000109,
+      "ape_percent": 1.5997232168886895
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "212-86edc1f3",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.327931999999887,
+      "ape_percent": 6.819986277685933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "212-86edc1f3",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.0617970000003,
+      "ape_percent": 4.573685534179685
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "213-a8d00ae1",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.70169100000021,
+      "ape_percent": 1.543336426070318
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "213-a8d00ae1",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.327931999999887,
+      "ape_percent": 6.819986277685933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "213-a8d00ae1",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.9972149999994,
+      "ape_percent": 4.550163061847618
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "214-8d022897",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.63095900000008,
+      "ape_percent": 1.4815058531110268
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "214-8d022897",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.327931999999887,
+      "ape_percent": 6.819986277685933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "214-8d022897",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.9264829999993,
+      "ape_percent": 4.524387287710559
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "215-a31cce7a",
+      "metric": "ttft_ms",
+      "predicted": 110.96232475,
+      "observed": 112.5687969999999,
+      "ape_percent": 1.4271026188544167
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "215-a31cce7a",
+      "metric": "tpot_ms",
+      "predicted": 19.873369964285708,
+      "observed": 21.327931999999887,
+      "ape_percent": 6.819986277685933
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "request_id": "215-a31cce7a",
+      "metric": "end_to_end_ms",
+      "predicted": 250.07591449999995,
+      "observed": 261.8643209999991,
+      "ape_percent": 4.501723050693567
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 250.07591449999995,
+      "observed": 262.695468,
+      "ape_percent": 4.803871797285841
+    },
+    {
+      "batch": 8,
+      "input_tokens": 128,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 255.92228715012862,
+      "observed": 243.6281085747547,
+      "ape_percent": 5.046289053958484
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "232-87e80b49",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.2423719999988,
+      "ape_percent": 0.5816059592333972
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "232-87e80b49",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.368367857142793,
+      "ape_percent": 7.166203114316031
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "232-87e80b49",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.8209469999983,
+      "ape_percent": 2.3192175711880165
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "233-a263456b",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.0937869999998,
+      "ape_percent": 0.5461892674991515
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "233-a263456b",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.368367857142793,
+      "ape_percent": 7.166203114316031
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "233-a263456b",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.6723619999993,
+      "ape_percent": 2.2936050655668447
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "234-bde6a00c",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.974952999999,
+      "ape_percent": 0.5178458524819324
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "234-bde6a00c",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.368367857142793,
+      "ape_percent": 7.166203114316031
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "234-bde6a00c",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.5535279999986,
+      "ape_percent": 2.2731112531344997
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "235-9b75262d",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.8602789999986,
+      "ape_percent": 0.4904793291659748
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "235-9b75262d",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.368367857142793,
+      "ape_percent": 7.166203114316031
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "235-9b75262d",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.4388539999982,
+      "ape_percent": 2.253326711235481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "236-a496e7ce",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.74436499999865,
+      "ape_percent": 0.46280157861249915
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "236-a496e7ce",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.368367857142793,
+      "ape_percent": 7.166203114316031
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "236-a496e7ce",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.3229399999982,
+      "ape_percent": 2.233320091182987
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "237-8cd53f35",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.6354519999986,
+      "ape_percent": 0.4367814815717136
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "237-8cd53f35",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.368367857142793,
+      "ape_percent": 7.166203114316031
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "237-8cd53f35",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.2140269999982,
+      "ape_percent": 2.214514371258793
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "238-9b6ca32c",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.5354779999998,
+      "ape_percent": 0.41288499799764056
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "238-9b6ca32c",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.368367857142793,
+      "ape_percent": 7.166203114316031
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "238-9b6ca32c",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.1140529999993,
+      "ape_percent": 2.1972457553529905
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "239-9e8695e9",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.4375049999999,
+      "ape_percent": 0.38945567594826774
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "239-9e8695e9",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.368367857142793,
+      "ape_percent": 7.166203114316031
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "request_id": "239-9e8695e9",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.0160799999994,
+      "ape_percent": 2.1803168560157102
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.122167,
+      "ape_percent": 2.3710995236058063
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 115.59124807800652,
+      "observed": 112.8504645454989,
+      "ape_percent": 2.4286860878650574
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "240-8499604a",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.85917100000006,
+      "ape_percent": 0.7283567553911691
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "240-8499604a",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.38700028571423,
+      "ape_percent": 7.24708023903572
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "240-8499604a",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.5681729999997,
+      "ape_percent": 2.4478181936391987
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "241-b361956d",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.7073560000026,
+      "ape_percent": 0.6922766521742983
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "241-b361956d",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.38700028571423,
+      "ape_percent": 7.24708023903572
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "241-b361956d",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.4163580000022,
+      "ape_percent": 2.4217176340203608
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "242-8b8f1757",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.58121200000096,
+      "ape_percent": 0.6622775212408097
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "242-8b8f1757",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.38700028571423,
+      "ape_percent": 7.24708023903572
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "242-8b8f1757",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.2902140000006,
+      "ape_percent": 2.4000198952842293
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "243-9677b5a8",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.4721580000005,
+      "ape_percent": 0.6363280638227531
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "243-9677b5a8",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.38700028571423,
+      "ape_percent": 7.24708023903572
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "243-9677b5a8",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.1811600000001,
+      "ape_percent": 2.3812539894660856
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "244-a9a6fc14",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.36814500000037,
+      "ape_percent": 0.6115654801590914
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "244-a9a6fc14",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.38700028571423,
+      "ape_percent": 7.24708023903572
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "244-a9a6fc14",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.077147,
+      "ape_percent": 2.363348809046594
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "245-92d0ed34",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.2660109999997,
+      "ape_percent": 0.5872382210396923
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "245-92d0ed34",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.38700028571423,
+      "ape_percent": 7.24708023903572
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "245-92d0ed34",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.9750129999993,
+      "ape_percent": 2.3457606940430122
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "246-8177f958",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.166838000001,
+      "ape_percent": 0.5636048424350018
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "246-8177f958",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.38700028571423,
+      "ape_percent": 7.24708023903572
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "246-8177f958",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.8758400000006,
+      "ape_percent": 2.3286764170440795
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "247-8c7619c0",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.05989500000214,
+      "ape_percent": 0.538107242366737
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "247-8c7619c0",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.38700028571423,
+      "ape_percent": 7.24708023903572
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "request_id": "247-8c7619c0",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.7688970000017,
+      "ape_percent": 2.310246922389186
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.853362,
+      "ape_percent": 2.496811139774476
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 115.59124807800652,
+      "observed": 112.70515291939049,
+      "ape_percent": 2.560748185737556
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "248-9db55553",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.5078790000007,
+      "ape_percent": 0.6448293877588493
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "248-9db55553",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.304849428571156,
+      "ape_percent": 6.8894277765561025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "248-9db55553",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.6418249999988,
+      "ape_percent": 2.2883395520616134
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "249-8c63d0cb",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.35956400000214,
+      "ape_percent": 0.6095220331412129
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "249-8c63d0cb",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.304849428571156,
+      "ape_percent": 6.8894277765561025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "249-8c63d0cb",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.4935100000002,
+      "ape_percent": 2.2627574321195967
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "250-be495cf3",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.24349000000075,
+      "ape_percent": 0.58187234988393
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "250-be495cf3",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.304849428571156,
+      "ape_percent": 6.8894277765561025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "250-be495cf3",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.3774359999989,
+      "ape_percent": 2.2427270566617015
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "251-82207387",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.11533600000257,
+      "ape_percent": 0.5513272472922296
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "251-82207387",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.304849428571156,
+      "ape_percent": 6.8894277765561025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "251-82207387",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.2492820000007,
+      "ape_percent": 2.220602550803869
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "252-92fa55ed",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.0067820000004,
+      "ape_percent": 0.5254390562886241
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "252-92fa55ed",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.304849428571156,
+      "ape_percent": 6.8894277765561025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "252-92fa55ed",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.1407279999985,
+      "ape_percent": 2.201853953174423
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "253-bc3818c0",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.89991900000314,
+      "ape_percent": 0.4999409702459307
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "253-bc3818c0",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.304849428571156,
+      "ape_percent": 6.8894277765561025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "253-bc3818c0",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.0338650000012,
+      "ape_percent": 2.1833903877820364
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "254-930f2c53",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.79784500000096,
+      "ape_percent": 0.4755733561916411
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "254-930f2c53",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.304849428571156,
+      "ape_percent": 6.8894277765561025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "254-930f2c53",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 565.9317909999991,
+      "ape_percent": 2.165747744678125
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "255-959d2e66",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.6982220000027,
+      "ape_percent": 0.4517793454858275
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "255-959d2e66",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.304849428571156,
+      "ape_percent": 6.8894277765561025
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "request_id": "255-959d2e66",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 565.8321680000008,
+      "ape_percent": 2.148522598665818
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.953045,
+      "ape_percent": 2.3419768386639337
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 115.59124807800652,
+      "observed": 112.88412782049703,
+      "ape_percent": 2.3981407393377934
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "256-ad203dfb",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.3057399999998,
+      "ape_percent": 0.596702671762858
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "256-ad203dfb",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.418851571428345,
+      "ape_percent": 7.385010124691481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "256-ad203dfb",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.2377009999982,
+      "ape_percent": 2.390984410254877
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "257-80e873d3",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.1367250000003,
+      "ape_percent": 0.5564265529486219
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "257-80e873d3",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.418851571428345,
+      "ape_percent": 7.385010124691481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "257-80e873d3",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.0686859999987,
+      "ape_percent": 2.3618920124957614
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "258-9e969c18",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 417.02039100000184,
+      "ape_percent": 0.5286852987488097
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "258-9e969c18",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.418851571428345,
+      "ape_percent": 7.385010124691481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "258-9e969c18",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.9523520000002,
+      "ape_percent": 2.3418574688266176
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "259-9febea78",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.9031869999999,
+      "ape_percent": 0.500720926366981
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "259-9febea78",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.418851571428345,
+      "ape_percent": 7.385010124691481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "259-9febea78",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.8351479999983,
+      "ape_percent": 2.3216647814504037
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "260-9443f4cc",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.7961940000023,
+      "ape_percent": 0.4751791231573132
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "260-9443f4cc",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.418851571428345,
+      "ape_percent": 7.385010124691481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "260-9443f4cc",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.7281550000007,
+      "ape_percent": 2.303224021047731
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "261-a878600e",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.68127000000095,
+      "ape_percent": 0.44772938798063155
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "261-a878600e",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.418851571428345,
+      "ape_percent": 7.385010124691481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "261-a878600e",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.6132309999994,
+      "ape_percent": 2.283408556691347
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "262-986d18b2",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.57778600000165,
+      "ape_percent": 0.42299915147218675
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "262-986d18b2",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.418851571428345,
+      "ape_percent": 7.385010124691481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "262-986d18b2",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.5097470000001,
+      "ape_percent": 2.2655587247998388
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "263-a920363a",
+      "metric": "ttft_ms",
+      "predicted": 414.8156655,
+      "observed": 416.47833300000275,
+      "ape_percent": 0.3992206480529481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "263-a920363a",
+      "metric": "tpot_ms",
+      "predicted": 19.83706721428572,
+      "observed": 21.418851571428345,
+      "ape_percent": 7.385010124691481
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "request_id": "263-a920363a",
+      "metric": "end_to_end_ms",
+      "predicted": 553.6751360000001,
+      "observed": 566.4102940000012,
+      "ape_percent": 2.2483980490653064
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 553.6751360000001,
+      "observed": 567.712626,
+      "ape_percent": 2.4726400923836303
+    },
+    {
+      "batch": 8,
+      "input_tokens": 512,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 115.59124807800652,
+      "observed": 112.7330925347431,
+      "ape_percent": 2.535329670285209
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "280-a9d99da8",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.3268309999985,
+      "ape_percent": 0.506528535941082
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "280-a9d99da8",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.40152042857153,
+      "ape_percent": 6.160600352006053
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "280-a9d99da8",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1034.1374739999992,
+      "ape_percent": 1.3256073872823466
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "281-9e2d5ad1",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.1175440000006,
+      "ape_percent": 0.4829765882352629
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "281-9e2d5ad1",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.40152042857153,
+      "ape_percent": 6.160600352006053
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "281-9e2d5ad1",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.9281870000013,
+      "ape_percent": 1.3056337876975947
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "282-8416dea7",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.949908999999,
+      "ape_percent": 0.4641038715236744
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "282-8416dea7",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.40152042857153,
+      "ape_percent": 6.160600352006053
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "282-8416dea7",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.7605519999997,
+      "ape_percent": 1.2896294721448784
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "283-b8d83052",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.7935539999999,
+      "ape_percent": 0.4464946289933934
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "283-b8d83052",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.40152042857153,
+      "ape_percent": 6.160600352006053
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "283-b8d83052",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.6041970000006,
+      "ape_percent": 1.2746973927003513
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "284-8c8b751e",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.6420790000011,
+      "ape_percent": 0.42942904601095466
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "284-8c8b751e",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.40152042857153,
+      "ape_percent": 6.160600352006053
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "284-8c8b751e",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.4527220000018,
+      "ape_percent": 1.2602270498448243
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "285-a5435bea",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.492753999999,
+      "ape_percent": 0.412599960044374
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "285-a5435bea",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.40152042857153,
+      "ape_percent": 6.160600352006053
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "285-a5435bea",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.3033969999997,
+      "ape_percent": 1.2459579429795995
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "286-a64b0434",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.3392789999998,
+      "ape_percent": 0.39529723550307266
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "286-a64b0434",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.40152042857153,
+      "ape_percent": 6.160600352006053
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "286-a64b0434",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.1499220000005,
+      "ape_percent": 1.23128797467986
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "287-83a6bb0d",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.1946940000016,
+      "ape_percent": 0.3789912657697171
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "287-83a6bb0d",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.40152042857153,
+      "ape_percent": 6.160600352006053
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "request_id": "287-83a6bb0d",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.0053370000023,
+      "ape_percent": 1.2174637728906663
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "metric": "batch_wall_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1034.471775,
+      "ape_percent": 1.3574951090376364
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 0,
+      "metric": "output_tokens_per_s",
+      "predicted": 62.71872719712603,
+      "observed": 61.86732354297438,
+      "ape_percent": 1.376176639612093
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "288-9477decb",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.4233659999991,
+      "ape_percent": 0.5173882696806825
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "288-9477decb",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.698504714285914,
+      "ape_percent": 7.44496659950963
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "288-9477decb",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.3128990000005,
+      "ape_percent": 1.5327443830263765
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "289-ba27d88d",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.2074189999985,
+      "ape_percent": 0.49309196646748066
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "289-ba27d88d",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.698504714285914,
+      "ape_percent": 7.44496659950963
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "289-ba27d88d",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.0969519999999,
+      "ape_percent": 1.5122214885156537
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "290-8e01954a",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.0443840000007,
+      "ape_percent": 0.4747409548614567
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "290-8e01954a",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.698504714285914,
+      "ape_percent": 7.44496659950963
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "290-8e01954a",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1035.933917000002,
+      "ape_percent": 1.4967215085401941
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "291-8e69bd27",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.8801590000003,
+      "ape_percent": 0.4562491542476453
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "291-8e69bd27",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.698504714285914,
+      "ape_percent": 7.44496659950963
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "291-8e69bd27",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1035.7696920000017,
+      "ape_percent": 1.4811034604014546
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "292-afe975d6",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.7279339999986,
+      "ape_percent": 0.43910242063239047
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "292-afe975d6",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.698504714285914,
+      "ape_percent": 7.44496659950963
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "292-afe975d6",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1035.617467,
+      "ape_percent": 1.4666222069427375
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "293-93fc2186",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.5643779999991,
+      "ape_percent": 0.42067277071678133
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "293-93fc2186",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.698504714285914,
+      "ape_percent": 7.44496659950963
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "293-93fc2186",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1035.4539110000005,
+      "ape_percent": 1.4510582837520765
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "294-959fea5d",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.4154740000013,
+      "ape_percent": 0.4038881879491767
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "294-959fea5d",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.698504714285914,
+      "ape_percent": 7.44496659950963
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "294-959fea5d",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1035.3050070000027,
+      "ape_percent": 1.4368843625231753
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "295-a618cc66",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.2718390000009,
+      "ape_percent": 0.3876921689111922
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "295-a618cc66",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.698504714285914,
+      "ape_percent": 7.44496659950963
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "request_id": "295-a618cc66",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1035.1613720000023,
+      "ape_percent": 1.4232081246944088
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "metric": "batch_wall_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.790095,
+      "ape_percent": 1.5780652061495541
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 1,
+      "metric": "output_tokens_per_s",
+      "predicted": 62.71872719712603,
+      "observed": 61.72898478548833,
+      "ape_percent": 1.6033673890427809
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "296-8a96d1e9",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.4473990000006,
+      "ape_percent": 0.5200915006592214
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "296-8a96d1e9",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.454359999999724,
+      "ape_percent": 6.391715783110924
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "296-8a96d1e9",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1034.6279189999987,
+      "ape_percent": 1.372382040852168
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "297-ae49d08c",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.1943610000017,
+      "ape_percent": 0.491622423952738
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "297-ae49d08c",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.454359999999724,
+      "ape_percent": 6.391715783110924
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "297-ae49d08c",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1034.3748809999997,
+      "ape_percent": 1.3482548741436016
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "298-8bb64597",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.0220260000024,
+      "ape_percent": 0.4722238391379545
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "298-8bb64597",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.454359999999724,
+      "ape_percent": 6.391715783110924
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "298-8bb64597",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1034.2025460000004,
+      "ape_percent": 1.3318159777572502
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "299-8aae6e37",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.8532500000001,
+      "ape_percent": 0.453218534864253
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "299-8aae6e37",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.454359999999724,
+      "ape_percent": 6.391715783110924
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "299-8aae6e37",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1034.0337699999982,
+      "ape_percent": 1.3157112605711176
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "300-9f2d311b",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.6980650000005,
+      "ape_percent": 0.43573726168569377
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "300-9f2d311b",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.454359999999724,
+      "ape_percent": 6.391715783110924
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "300-9f2d311b",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.8785849999986,
+      "ape_percent": 1.3008987655932953
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "301-96bd0a45",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.5462800000023,
+      "ape_percent": 0.4186330511178493
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "301-96bd0a45",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.454359999999724,
+      "ape_percent": 6.391715783110924
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "301-96bd0a45",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.7268000000004,
+      "ape_percent": 1.286406500247474
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "302-a9e679cc",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.3978750000024,
+      "ape_percent": 0.4019040401248808
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "302-a9e679cc",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.454359999999724,
+      "ape_percent": 6.391715783110924
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "302-a9e679cc",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.5783950000005,
+      "ape_percent": 1.2722328382261021
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "303-af28674b",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 883.2491809999992,
+      "ape_percent": 0.3851368133902856
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "303-af28674b",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.454359999999724,
+      "ape_percent": 6.391715783110924
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "request_id": "303-af28674b",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1033.4297009999973,
+      "ape_percent": 1.258027492089389
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "metric": "batch_wall_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1035.394575,
+      "ape_percent": 1.4454106783396923
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 2,
+      "metric": "output_tokens_per_s",
+      "predicted": 62.71872719712603,
+      "observed": 61.81218401690003,
+      "ape_percent": 1.4666092043894532
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "304-83cc03ca",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 885.3617720000002,
+      "ape_percent": 0.6228311323566122
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "304-83cc03ca",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.66811728571442,
+      "ape_percent": 7.3151671605780395
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "304-83cc03ca",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1037.0385930000011,
+      "ape_percent": 1.6016493370754383
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "305-9f204b7c",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 885.1158939999987,
+      "ape_percent": 0.5952249627096445
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "305-9f204b7c",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.66811728571442,
+      "ape_percent": 7.3151671605780395
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "305-9f204b7c",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.7927149999996,
+      "ape_percent": 1.5783139207338508
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "306-8b5d7985",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.9478579999995,
+      "ape_percent": 0.5763497480548184
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "306-8b5d7985",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.66811728571442,
+      "ape_percent": 7.3151671605780395
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "306-8b5d7985",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.6246790000005,
+      "ape_percent": 1.5623598471168856
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "307-a7961b4f",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.7904930000004,
+      "ape_percent": 0.5586666887932293
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "307-a7961b4f",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.66811728571442,
+      "ape_percent": 7.3151671605780395
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "307-a7961b4f",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.4673140000014,
+      "ape_percent": 1.5474142342322987
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "308-a2d21f20",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.6309679999977,
+      "ape_percent": 0.5407344896383557
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "308-a2d21f20",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.66811728571442,
+      "ape_percent": 7.3151671605780395
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "308-a2d21f20",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.3077889999986,
+      "ape_percent": 1.532258844191555
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "309-824b8486",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.4812529999981,
+      "ape_percent": 0.523899148148263
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "309-824b8486",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.66811728571442,
+      "ape_percent": 7.3151671605780395
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "309-824b8486",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.158073999999,
+      "ape_percent": 1.5180311908662394
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "310-bd1f42db",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.3376179999977,
+      "ape_percent": 0.5077421404002431
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "310-bd1f42db",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.66811728571442,
+      "ape_percent": 7.3151671605780395
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "310-bd1f42db",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1036.0144389999987,
+      "ape_percent": 1.5043774645691532
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "311-91e36ed5",
+      "metric": "ttft_ms",
+      "predicted": 879.84746325,
+      "observed": 884.1806829999987,
+      "ape_percent": 0.4900830603193187
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "311-91e36ed5",
+      "metric": "tpot_ms",
+      "predicted": 20.083058285714305,
+      "observed": 21.66811728571442,
+      "ape_percent": 7.3151671605780395
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "request_id": "311-91e36ed5",
+      "metric": "end_to_end_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1035.8575039999996,
+      "ape_percent": 1.4894551316586744
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "metric": "batch_wall_ms",
+      "predicted": 1020.4288712500002,
+      "observed": 1037.467137,
+      "ape_percent": 1.6422945019028525
+    },
+    {
+      "batch": 8,
+      "input_tokens": 1024,
+      "iteration": 3,
+      "metric": "output_tokens_per_s",
+      "predicted": 62.71872719712603,
+      "observed": 61.68870098870418,
+      "ape_percent": 1.6697161585724747
+    }
+  ],
+  "coverage_percent": 100.0,
+  "scope": "Fresh runtime exact-shape homogeneous offline cohorts; server TTFT/TPOT, separate generate wall throughput; no loaded-server SLA claim"
+}

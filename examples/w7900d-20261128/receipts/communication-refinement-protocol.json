@@ -1,0 +1,47 @@
+{
+  "groups": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  ],
+  "training_sizes": [
+    256,
+    1024,
+    4096,
+    5120,
+    10240,
+    20480,
+    40960,
+    81920,
+    163840,
+    327680,
+    655360,
+    1310720,
+    2621440,
+    5242880,
+    10485760,
+    16777216
+  ],
+  "iterations": 100,
+  "warmup": 20,
+  "fitting": "Mean of every retained training sample; piecewise linear in bytes",
+  "validation": "Fresh worker processes after frozen profile, same and unseen midpoint sizes",
+  "targets": {
+    "mape_percent": 15,
+    "coverage_percent": 100
+  },
+  "started": 1795800780.4848008
+}

@@ -1,2 +1,10 @@
 * text=auto eol=lf
 *.md whitespace=-blank-at-eol
+
+# Frozen measurement artifacts must retain the bytes recorded in their manifest.
+examples/w7900d-20261128/** -text
+examples/w7900d-20261128/measurements.csv whitespace=cr-at-eol
+examples/w7900d-20261128/profiles/** linguist-generated=true
+examples/w7900d-20261128/reports/** linguist-generated=true
+examples/w7900d-20261128/receipts/** linguist-generated=true
+examples/w7900d-20261128/communication-profile.json linguist-generated=true

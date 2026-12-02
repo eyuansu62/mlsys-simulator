@@ -26,7 +26,7 @@ packages are external evidence with their own timing and model-coverage limits.
 | KV preemption/recovery | Implemented | Safe request boundary, recompute or explicit CPU swap, output history preserved |
 | Warmup and initial state | Implemented | Isolated successful warmup; measurement starts with empty KV only |
 | Arrival window and drain | Implemented | Half-open admission, NOT_ADMITTED outcomes, optional bounded drain |
-| TP | Implemented | TP 1/2/4 in each stage, GQA replication and atomic all-stage/rank reservation |
+| TP | Implemented | TP 1/2/4/8 in each stage, GQA replication and atomic all-stage/rank reservation; optional [placement communication profiles](placement-communication.md) |
 | C04 communication analysis | Implemented | Ring AllReduce, logits AllGather, legacy PP P2P or explicit native two-tensor/sliced P2P plus receiver AllGather; no shared-link contention/overlap |
 | C04 communication calibration | Implemented | Per-primitive/rank alpha-beta fit and explicit Infra patch; no automatic double addition to stage profiles |
 | Native PP primitive collection/calibration | Implemented adapter/model | Independent directed P2P and receiver AllGather; preallocated service, actual stack/placement identity, default affine or guarded size-lookup Profiles and explicit local-replica selection; opt-in v3 P2P Simple-only threshold policy, unchanged host completion timing |

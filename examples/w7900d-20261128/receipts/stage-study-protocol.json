@@ -1,0 +1,148 @@
+{
+  "layouts": [
+    [
+      "tp1",
+      1,
+      1,
+      [
+        0
+      ]
+    ],
+    [
+      "tp2-local",
+      2,
+      1,
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      "tp2-cross",
+      2,
+      1,
+      [
+        0,
+        4
+      ]
+    ],
+    [
+      "tp4",
+      4,
+      1,
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    [
+      "tp8",
+      8,
+      1,
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    [
+      "pp2-local",
+      1,
+      2,
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      "pp2-cross",
+      1,
+      2,
+      [
+        0,
+        4
+      ]
+    ],
+    [
+      "pp4",
+      1,
+      4,
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    [
+      "tp2-pp2",
+      2,
+      2,
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    [
+      "tp4-pp2",
+      4,
+      2,
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    [
+      "tp2-pp4",
+      2,
+      4,
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ]
+  ],
+  "model": "Qwen3-4B BF16",
+  "lengths": [
+    32,
+    128,
+    512,
+    1024
+  ],
+  "batches": [
+    1,
+    4,
+    8
+  ],
+  "formal_repeats": 4,
+  "warmup_repeats": 2,
+  "output_tokens": 8,
+  "execution": "eager synchronous MRv1; no cache/chunk/custom-AllReduce; native mixed-capable scheduling, homogeneous submitted batches",
+  "validation": "New process after profile freeze, exact-shape independent repeats, no unseen-shape claim",
+  "targets": {
+    "coverage_percent": 100,
+    "stage_mape_percent": 15
+  },
+  "started": 1795799487.6142743
+}

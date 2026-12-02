@@ -134,6 +134,9 @@ def estimate_pipeline_transfer(experiment: Experiment, query_tokens,
     if communication_model is None and experiment.calibration.native_pp_communication_profile_path:
         from .pp_communication import PPCommunicationModel
         communication_model = PPCommunicationModel(experiment)
+    if communication_model is None and experiment.calibration.placement_communication_profile_path:
+        from .placement_communication import PlacementCommunicationModel
+        communication_model = PlacementCommunicationModel(experiment)
     if communication_model is not None and descriptor is None:
         _fail("Communication Profiles are confined to native PP boundaries")
     bandwidth = infra.link_bandwidth_gbps * 1e6

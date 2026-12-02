@@ -1,0 +1,60 @@
+{
+  "summaries": [
+    {
+      "layout": "tp1",
+      "status": "complete",
+      "report": "/work/stage-study/tp1-validation-report.json"
+    },
+    {
+      "layout": "tp2-local",
+      "status": "complete",
+      "report": "/work/stage-study/tp2-local-validation-report.json"
+    },
+    {
+      "layout": "tp2-cross",
+      "status": "complete",
+      "report": "/work/stage-study/tp2-cross-validation-report.json"
+    },
+    {
+      "layout": "tp4",
+      "status": "complete",
+      "report": "/work/stage-study/tp4-validation-report.json"
+    },
+    {
+      "layout": "tp8",
+      "status": "failed",
+      "error": "CalledProcessError(1, ['timeout', '--kill-after=30', '900', '/opt/python/bin/python', '/work/stage_session.py', '--model', '/work/models/Qwen3-4B', '--tp', '8', '--pp', '1', '--out', '/work/stage-study/tp8-train', '--cohort', 'train'])"
+    },
+    {
+      "layout": "pp2-local",
+      "status": "complete",
+      "report": "/work/stage-study/pp2-local-validation-report.json"
+    },
+    {
+      "layout": "pp2-cross",
+      "status": "complete",
+      "report": "/work/stage-study/pp2-cross-validation-report.json"
+    },
+    {
+      "layout": "pp4",
+      "status": "complete",
+      "report": "/work/stage-study/pp4-validation-report.json"
+    },
+    {
+      "layout": "tp2-pp2",
+      "status": "complete",
+      "report": "/work/stage-study/tp2-pp2-validation-report.json"
+    },
+    {
+      "layout": "tp4-pp2",
+      "status": "complete",
+      "report": "/work/stage-study/tp4-pp2-validation-report.json"
+    },
+    {
+      "layout": "tp2-pp4",
+      "status": "complete",
+      "report": "/work/stage-study/tp2-pp4-validation-report.json"
+    }
+  ],
+  "completed": 1795800666.3643427
+}

@@ -7,6 +7,8 @@ from .schema import CalibrationSpec, Experiment, StrategySpec
 
 
 def _omit_default_costs(value: dict) -> dict:
+    if value.get("placement_communication_profile_path") is None:
+        value.pop("placement_communication_profile_path", None)
     if value.get("analytical_costs", ()) in ((), []):
         value.pop("analytical_costs", None)
     for name in ("prefill_execution_mode", "decode_execution_mode",

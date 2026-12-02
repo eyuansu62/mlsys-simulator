@@ -1,0 +1,2047 @@
+{
+  "layouts": [
+    {
+      "layout": "tp1",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 384,
+        "predicted_count": 384,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.17692672005208307,
+        "bias_ms": -0.06957288020833305,
+        "max_absolute_error_ms": 3.9004657499999986,
+        "mape_percent": 0.7605835741032669,
+        "relative_error_count": 384,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 0.2330097257191425,
+        "decode": 0.8359512667295704
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 1.8871241552265372,
+          "mae": 2.1217042980771033,
+          "p95_ape_percent": 4.574737745406784,
+          "observed_mean": 287.4786516346156,
+          "predicted_mean": 285.3569473365385
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 6.584292017528374,
+          "mae": 1.2914340549450258,
+          "p95_ape_percent": 7.385010124691481,
+          "observed_mean": 19.541277451236237,
+          "predicted_mean": 18.24984339629121
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 3.722093316589719,
+          "mae": 11.161742682692287,
+          "p95_ape_percent": 6.023779657951506,
+          "observed_mean": 424.2675937932692,
+          "predicted_mean": 413.10585111057696
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 4.38753242049203,
+          "mae": 10.557501166666665,
+          "p95_ape_percent": 6.394344984853249,
+          "observed_mean": 331.11301820833336,
+          "predicted_mean": 320.5555170416667
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 4.631083714401784,
+          "mae": 6.410319169889659,
+          "p95_ape_percent": 6.831152438192493,
+          "observed_mean": 124.33606024490558,
+          "predicted_mean": 130.74637941479523
+        }
+      }
+    },
+    {
+      "layout": "tp2-local",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 384,
+        "predicted_count": 384,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.9068317369791677,
+        "bias_ms": 0.812684937500001,
+        "max_absolute_error_ms": 7.936436000000015,
+        "mape_percent": 4.154978774080639,
+        "relative_error_count": 384,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 1.9336457476979392,
+        "decode": 4.472312063563883
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 1.025644992010403,
+          "mae": 1.2022459399038876,
+          "p95_ape_percent": 2.7785162240983277,
+          "observed_mean": 199.30206645673073,
+          "predicted_mean": 198.31780542788462
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 1.7025848995237751,
+          "mae": 0.3850174488324394,
+          "p95_ape_percent": 4.577325347950894,
+          "observed_mean": 22.73301032486266,
+          "predicted_mean": 22.348072068681322
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 1.2720051555953935,
+          "mae": 3.68121552403852,
+          "p95_ape_percent": 2.747742893286273,
+          "observed_mean": 358.4331387307694,
+          "predicted_mean": 354.75430990865385
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 1.5580719609065528,
+          "mae": 3.8507925416666526,
+          "p95_ape_percent": 2.8995796390738566,
+          "observed_mean": 288.67015235416665,
+          "predicted_mean": 284.8193598125
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 1.5914847951722308,
+          "mae": 2.068745340933502,
+          "p95_ape_percent": 2.986165897424551,
+          "observed_mean": 126.88011679329958,
+          "predicted_mean": 128.94886213423308
+        }
+      }
+    },
+    {
+      "layout": "tp2-cross",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 384,
+        "predicted_count": 384,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.5415728268229162,
+        "bias_ms": -0.16508821354166603,
+        "max_absolute_error_ms": 9.29459149999991,
+        "mape_percent": 2.2695544186307126,
+        "relative_error_count": 384,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 0.9286835146990025,
+        "decode": 2.4611074049066715
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 2.2106773166151434,
+          "mae": 2.41870145913444,
+          "p95_ape_percent": 5.053088321115246,
+          "observed_mean": 199.30205143749976,
+          "predicted_mean": 196.98424096634616
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 5.628578311736036,
+          "mae": 1.2280492060439625,
+          "p95_ape_percent": 9.439461355948064,
+          "observed_mean": 23.031899243131875,
+          "predicted_mean": 21.803850037087912
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 3.885507848985186,
+          "mae": 10.914154913461338,
+          "p95_ape_percent": 8.384787740101329,
+          "observed_mean": 360.5253461394229,
+          "predicted_mean": 349.61119122596153
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 5.092468361529617,
+          "mae": 11.81837610416666,
+          "p95_ape_percent": 9.228812176403471,
+          "observed_mean": 292.1654740833333,
+          "predicted_mean": 280.3470979791667
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 5.4315149412803025,
+          "mae": 6.524956199812801,
+          "p95_ape_percent": 10.167116237741222,
+          "observed_mean": 124.81814136642454,
+          "predicted_mean": 131.34309756623736
+        }
+      }
+    },
+    {
+      "layout": "tp4",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 384,
+        "predicted_count": 384,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.48291071223958326,
+        "bias_ms": -0.2992214713541668,
+        "max_absolute_error_ms": 14.977599499999997,
+        "mape_percent": 1.8712361280116236,
+        "relative_error_count": 384,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 2.059790735231057,
+        "decode": 1.8442997555517044
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 3.4754930231285757,
+          "mae": 2.7568703509615062,
+          "p95_ape_percent": 9.054187082553334,
+          "observed_mean": 151.69362624519226,
+          "predicted_mean": 148.93675589423077
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 6.542505847098371,
+          "mae": 1.490121250000009,
+          "p95_ape_percent": 8.21258746221932,
+          "observed_mean": 22.781737828983523,
+          "predicted_mean": 21.291616578983515
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 4.8107946674855535,
+          "mae": 13.187719100961562,
+          "p95_ape_percent": 7.436642785940618,
+          "observed_mean": 311.1657910480769,
+          "predicted_mean": 297.9780719471154
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 5.602773479416162,
+          "mae": 12.702697895833346,
+          "p95_ape_percent": 9.449658452443243,
+          "observed_mean": 256.57106972916665,
+          "predicted_mean": 243.86837183333333
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 5.9814349400103115,
+          "mae": 8.018071862385083,
+          "p95_ape_percent": 10.435806525898437,
+          "observed_mean": 136.12530175040212,
+          "predicted_mean": 144.1433736127872
+        }
+      }
+    },
+    {
+      "layout": "tp8",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 384,
+        "predicted_count": 384,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.7763482747395835,
+        "bias_ms": 0.06044685937500047,
+        "max_absolute_error_ms": 6.838471999999999,
+        "mape_percent": 3.1613051793389126,
+        "relative_error_count": 384,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 2.2639426161510845,
+        "decode": 3.2894998312228876
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 1.7924441452770588,
+          "mae": 1.4302570360576874,
+          "p95_ape_percent": 4.854384170454117,
+          "observed_mean": 128.5733229663462,
+          "predicted_mean": 127.69302549038463
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 5.159341166321248,
+          "mae": 1.1894999526098724,
+          "p95_ape_percent": 9.121683118775469,
+          "observed_mean": 23.34054858173075,
+          "predicted_mean": 22.15104862912088
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 3.7283176370235522,
+          "mae": 9.206797144230697,
+          "p95_ape_percent": 6.941211342612057,
+          "observed_mean": 291.9571630384615,
+          "predicted_mean": 282.75036589423075
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 4.365697202822722,
+          "mae": 9.370718958333331,
+          "p95_ape_percent": 8.170760404470577,
+          "observed_mean": 244.36941129166667,
+          "predicted_mean": 234.99869233333334
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 4.6257934024800536,
+          "mae": 6.452435450045106,
+          "p95_ape_percent": 8.897776395034375,
+          "observed_mean": 139.0246680075571,
+          "predicted_mean": 145.4771034576022
+        }
+      }
+    },
+    {
+      "layout": "pp2-local",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 768,
+        "predicted_count": 768,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.15403440625000026,
+        "bias_ms": -0.04675895442708321,
+        "max_absolute_error_ms": 4.73328525,
+        "mape_percent": 1.3031911765514852,
+        "relative_error_count": 768,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 0.3380180205691705,
+        "decode": 1.44107305597753
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 2.8529866907281063,
+          "mae": 2.642949344230636,
+          "p95_ape_percent": 7.145237971446686,
+          "observed_mean": 292.7535814230768,
+          "predicted_mean": 290.11518712115384
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 11.215582975923132,
+          "mae": 2.6063206730769526,
+          "p95_ape_percent": 13.529530197840817,
+          "observed_mean": 23.346176240384654,
+          "predicted_mean": 20.739855567307703
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 6.518839966347695,
+          "mae": 20.88263901346161,
+          "p95_ape_percent": 10.943876430316653,
+          "observed_mean": 456.1768151057694,
+          "predicted_mean": 435.29417609230774
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 7.673897590224661,
+          "mae": 20.326233112499935,
+          "p95_ape_percent": 11.727753151396815,
+          "observed_mean": 361.0902228125,
+          "predicted_mean": 340.7639897000001
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 8.4402880950277,
+          "mae": 10.081598848624065,
+          "p95_ape_percent": 13.285889472725483,
+          "observed_mean": 109.46787973037024,
+          "predicted_mean": 119.5494785789943
+        }
+      }
+    },
+    {
+      "layout": "pp2-cross",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 768,
+        "predicted_count": 768,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.14470971419270817,
+        "bias_ms": 0.050490694010416816,
+        "max_absolute_error_ms": 6.37223775,
+        "mape_percent": 1.3153057080219417,
+        "relative_error_count": 768,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 0.3547739259975653,
+        "decode": 1.452524534025424
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 2.754259670504607,
+          "mae": 2.738685782692221,
+          "p95_ape_percent": 7.04031042822981,
+          "observed_mean": 291.87309035576914,
+          "predicted_mean": 289.13440457307695
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 10.372023440649478,
+          "mae": 2.437368581318671,
+          "p95_ape_percent": 12.671727859896196,
+          "observed_mean": 23.681264818681313,
+          "predicted_mean": 21.24389623736264
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 6.0365902665648035,
+          "mae": 19.800265851922923,
+          "p95_ape_percent": 10.601013779287294,
+          "observed_mean": 457.64194408653833,
+          "predicted_mean": 437.8416782346154
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 7.27832105729496,
+          "mae": 19.537653929166662,
+          "p95_ape_percent": 10.89329135124565,
+          "observed_mean": 362.074526625,
+          "predicted_mean": 342.5368726958333
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 7.959536308182891,
+          "mae": 9.184929617976794,
+          "p95_ape_percent": 12.224995756700459,
+          "observed_mean": 108.86881873489526,
+          "predicted_mean": 118.05374835287205
+        }
+      }
+    },
+    {
+      "layout": "pp4",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 1536,
+        "predicted_count": 1536,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.12899487304687499,
+        "bias_ms": 0.021045167968750028,
+        "max_absolute_error_ms": 5.402814,
+        "mape_percent": 2.0349488724315394,
+        "relative_error_count": 1536,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 0.6302964596879657,
+        "decode": 2.2356135028234787
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 4.273551473902495,
+          "mae": 4.0033623134618725,
+          "p95_ape_percent": 10.242344760625896,
+          "observed_mean": 301.71281847596197,
+          "predicted_mean": 297.7157462971154
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 15.147087874869099,
+          "mae": 4.624305947527397,
+          "p95_ape_percent": 16.98255172477032,
+          "observed_mean": 30.58352871978015,
+          "predicted_mean": 25.959222772252755
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 9.21714766333043,
+          "mae": 36.36721381153834,
+          "p95_ape_percent": 14.632950349559849,
+          "observed_mean": 515.797519514423,
+          "predicted_mean": 479.43030570288465
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 10.598478787447029,
+          "mae": 35.06686090416662,
+          "p95_ape_percent": 14.921150814446419,
+          "observed_mean": 416.9616825625,
+          "predicted_mean": 381.8948216583334
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 12.042513547158139,
+          "mae": 11.431428138443577,
+          "p95_ape_percent": 17.53802614549238,
+          "observed_mean": 90.02239777886614,
+          "predicted_mean": 101.4538259173097
+        }
+      }
+    },
+    {
+      "layout": "tp2-pp2",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 768,
+        "predicted_count": 768,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.29568883658854156,
+        "bias_ms": 0.08973541536458306,
+        "max_absolute_error_ms": 5.829073500000021,
+        "mape_percent": 2.3061898938236998,
+        "relative_error_count": 768,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 1.0543775103999988,
+        "decode": 2.4850202343128
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 3.474542015919429,
+          "mae": 2.838265013461692,
+          "p95_ape_percent": 7.7508390611908835,
+          "observed_mean": 204.464439283654,
+          "predicted_mean": 201.6261742701923
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 8.326120264836284,
+          "mae": 2.2105701924450507,
+          "p95_ape_percent": 11.188915370592268,
+          "observed_mean": 27.040849741071423,
+          "predicted_mean": 24.830279548626372
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 5.754577581763008,
+          "mae": 18.312256360577052,
+          "p95_ape_percent": 9.824598317802254,
+          "observed_mean": 393.750387471154,
+          "predicted_mean": 375.43813111057693
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 7.095009634375902,
+          "mae": 18.86471399583334,
+          "p95_ape_percent": 11.010394112622357,
+          "observed_mean": 322.94791364583335,
+          "predicted_mean": 304.08319965
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 7.7247141575696645,
+          "mae": 8.247677603941517,
+          "p95_ape_percent": 12.372674317219428,
+          "observed_mean": 110.4625328176037,
+          "predicted_mean": 118.71021042154523
+        }
+      }
+    },
+    {
+      "layout": "tp4-pp2",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 768,
+        "predicted_count": 768,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.4674559394531249,
+        "bias_ms": 0.15554173046874997,
+        "max_absolute_error_ms": 10.034526,
+        "mape_percent": 3.4386810459305055,
+        "relative_error_count": 768,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 1.7162835559476872,
+        "decode": 3.6847378302137654
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 3.516937184465488,
+          "mae": 2.4913756326922902,
+          "p95_ape_percent": 9.101263331273781,
+          "observed_mean": 157.04719785576918,
+          "predicted_mean": 154.5574779826923
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 8.826995822851329,
+          "mae": 2.4210230162087796,
+          "p95_ape_percent": 13.420680440961977,
+          "observed_mean": 27.69429100755494,
+          "predicted_mean": 25.273267991346163
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 6.654528899854249,
+          "mae": 19.436880986538334,
+          "p95_ape_percent": 12.037930689835704,
+          "observed_mean": 350.9072349086538,
+          "predicted_mean": 331.47035392211546
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 7.481269435288016,
+          "mae": 18.988248866666645,
+          "p95_ape_percent": 12.213703190157423,
+          "observed_mean": 293.74401075000003,
+          "predicted_mean": 274.7557618833334
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 8.196897443256265,
+          "mae": 9.92539354708328,
+          "p95_ape_percent": 13.912995118832761,
+          "observed_mean": 116.17377336536896,
+          "predicted_mean": 126.09916691245225
+        }
+      }
+    },
+    {
+      "layout": "tp2-pp4",
+      "status": "complete",
+      "coverage_percent": 100.0,
+      "stage": {
+        "sample_count": 1536,
+        "predicted_count": 1536,
+        "rejected_count": 0,
+        "coverage": 1.0,
+        "extrapolated_count": 0,
+        "mae_ms": 0.35759142903645824,
+        "bias_ms": 0.03133500195312501,
+        "max_absolute_error_ms": 6.7389107500000005,
+        "mape_percent": 4.648851593985301,
+        "relative_error_count": 1536,
+        "mape_reason": null
+      },
+      "stage_phase_mape_percent": {
+        "prefill": 2.2694280792810084,
+        "decode": 4.988769238943056
+      },
+      "end_to_end": {
+        "ttft_ms": {
+          "n": 208,
+          "mape_percent": 5.828992181237859,
+          "mae": 5.316011389423088,
+          "p95_ape_percent": 12.540785600571008,
+          "observed_mean": 215.65224473557694,
+          "predicted_mean": 210.33623334615385
+        },
+        "tpot_ms": {
+          "n": 208,
+          "mape_percent": 13.50210653820929,
+          "mae": 4.82672090618127,
+          "p95_ape_percent": 17.225317391332073,
+          "observed_mean": 36.01797788186807,
+          "predicted_mean": 31.1912569756868
+        },
+        "end_to_end_ms": {
+          "n": 208,
+          "mape_percent": 9.916748041184425,
+          "mae": 39.10305773269199,
+          "p95_ape_percent": 16.178950382360995,
+          "observed_mean": 467.77808990865344,
+          "predicted_mean": 428.67503217596146
+        },
+        "batch_wall_ms": {
+          "n": 48,
+          "mape_percent": 12.15213939523408,
+          "mae": 41.4150939583334,
+          "p95_ape_percent": 22.17539494346354,
+          "observed_mean": 397.90658710416665,
+          "predicted_mean": 356.49149314583326
+        },
+        "output_tokens_per_s": {
+          "n": 48,
+          "mape_percent": 14.308032221218976,
+          "mae": 11.458354409974351,
+          "p95_ape_percent": 28.494066789486443,
+          "observed_mean": 87.33584318261745,
+          "predicted_mean": 98.7941975925918
+        }
+      }
+    }
+  ],
+  "communication": {
+    "metrics": [
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.477743121195049,
+        "mae_ms": 0.018404938500000002
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.671805612465602,
+        "mae_ms": 0.010239990263157892
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 6.647804885909642,
+        "mae_ms": 0.012036613249999998
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 8.329251982656917,
+        "mae_ms": 0.030529857236842105
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 4.635959236536966,
+        "mae_ms": 0.05705999249999999
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 3.720207668433636,
+        "mae_ms": 0.00930364447368419
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 9.110362217927502,
+        "mae_ms": 0.034605745
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 7.649423077390153,
+        "mae_ms": 0.026521344210526307
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 4.770369543020058,
+        "mae_ms": 0.012453659000000002
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 4.118706421887012,
+        "mae_ms": 0.01628228250000001
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 5.6259223068380875,
+        "mae_ms": 0.011056433499999995
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.4517478990828865,
+        "mae_ms": 0.015481177500000009
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 1600,
+        "mape_percent": 10.973997546884288,
+        "mae_ms": 0.023889775037499998
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 1580,
+        "mape_percent": 10.881804172844898,
+        "mae_ms": 0.023915296917721516
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 1600,
+        "mape_percent": 9.876103138334644,
+        "mae_ms": 0.034713032224999996
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 1580,
+        "mape_percent": 9.80902973827357,
+        "mae_ms": 0.029002217791139238
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 8.761530055575227,
+        "mae_ms": 0.015825047249999995
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 7.6981429712328495,
+        "mae_ms": 0.014066218815789478
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 8.044383030168392,
+        "mae_ms": 0.0879405965
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 8.371214005197082,
+        "mae_ms": 0.08323749644736841
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 1600,
+        "mape_percent": 34.578885012818795,
+        "mae_ms": 0.1179922146375
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 1580,
+        "mape_percent": 35.47850984083898,
+        "mae_ms": 0.11616670482911393
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 1600,
+        "mape_percent": 19.788785521834928,
+        "mae_ms": 0.091049585925
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 1580,
+        "mape_percent": 19.73397524186729,
+        "mae_ms": 0.10246125480379747
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 8.523314616741004,
+        "mae_ms": 0.044420356999999994
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 8.907458223156462,
+        "mae_ms": 0.04574681026315788
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 3.5729509137030493,
+        "mae_ms": 0.006826365500000002
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 4.370924740441658,
+        "mae_ms": 0.03690288697368421
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.679610814573905,
+        "mae_ms": 0.052893875
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 7.082389911783178,
+        "mae_ms": 0.013231563947368429
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 5.695443834206005,
+        "mae_ms": 0.04425463699999999
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.537424183999259,
+        "mae_ms": 0.021223015263157893
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.640099768228129,
+        "mae_ms": 0.01330301625
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 6.613755887489802,
+        "mae_ms": 0.026275107236842118
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 5.758743033912012,
+        "mae_ms": 0.011794602500000006
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 4.992313309810422,
+        "mae_ms": 0.009626985789473689
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 8.299795583993015,
+        "mae_ms": 0.04167273125
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 6.866706793357892,
+        "mae_ms": 0.034892015789473686
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 3.901609662495931,
+        "mae_ms": 0.006670711749999993
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.2462981480659066,
+        "mae_ms": 0.025246024342105277
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 3.3362514240710834,
+        "mae_ms": 0.03972312425
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu6",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 3.043286757642423,
+        "mae_ms": 0.009618626184210518
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 9.097018009068583,
+        "mae_ms": 0.03114798525
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 8.345703812318334,
+        "mae_ms": 0.031062286710526313
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 5.898622327297027,
+        "mae_ms": 0.01116673075
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.424228201857893,
+        "mae_ms": 0.03052244473684211
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 4.043318224334569,
+        "mae_ms": 0.027655186749999998
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu0",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 3.229284389295205,
+        "mae_ms": 0.008639779473684208
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 9.293853395638603,
+        "mae_ms": 0.03185944075000001
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 9.787987691657657,
+        "mae_ms": 0.05247884657894737
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.338224724629032,
+        "mae_ms": 0.012102217999999998
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 7.234021539527777,
+        "mae_ms": 0.0207108152631579
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 6.37975483748404,
+        "mae_ms": 0.013018416000000001
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu3"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 6.495987819738062,
+        "mae_ms": 0.015382805263157882
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 10.795770782409551,
+        "mae_ms": 0.04281436875
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 10.69974664676556,
+        "mae_ms": 0.0454721577631579
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 6.703806677213912,
+        "mae_ms": 0.013063974750000004
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.518069011692024,
+        "mae_ms": 0.010125831973684201
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 6.808523304712692,
+        "mae_ms": 0.015100423749999984
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.9344889083611605,
+        "mae_ms": 0.038937552894736834
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 9.238003484028503,
+        "mae_ms": 0.04041797900000001
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 8.738270257988882,
+        "mae_ms": 0.041002686315789474
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 2.9237407054644464,
+        "mae_ms": 0.006238138000000008
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 3.106623374400661,
+        "mae_ms": 0.020337540789473686
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.035215119129267,
+        "mae_ms": 0.025354266249999997
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 6.031586455147367,
+        "mae_ms": 0.014463907236842105
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.33571628101914,
+        "mae_ms": 0.029583748749999996
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 6.755399256113674,
+        "mae_ms": 0.02628428276315789
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 3.6631237793334663,
+        "mae_ms": 0.008796531499999996
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 3.55941758175306,
+        "mae_ms": 0.021921588157894734
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 4.154546387631407,
+        "mae_ms": 0.02149227950000001
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 4.1355524900255345,
+        "mae_ms": 0.025646546315789477
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 9.405171300804781,
+        "mae_ms": 0.03421633350000001
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 8.520587160027203,
+        "mae_ms": 0.04154898644736842
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 4.91774799591699,
+        "mae_ms": 0.008325043250000004
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.424627239876905,
+        "mae_ms": 0.029018570789473678
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 4.730400881127844,
+        "mae_ms": 0.014227549500000006
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu2",
+          "wx-w7900d-gpu4"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 3.302801958902794,
+        "mae_ms": 0.0074853598684210465
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.474573148102848,
+        "mae_ms": 0.015595155750000004
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 7.235244606099824,
+        "mae_ms": 0.0334216302631579
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.237804732127728,
+        "mae_ms": 0.015133353750000004
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.830270993041094,
+        "mae_ms": 0.027372166447368427
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 6.510131011525041,
+        "mae_ms": 0.030962485000000012
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu3",
+          "wx-w7900d-gpu5"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 4.919444631079744,
+        "mae_ms": 0.012914525394736854
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 8.763931817790052,
+        "mae_ms": 0.03722049825
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 6.698955593415642,
+        "mae_ms": 0.018580583026315784
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 3.2567261482999266,
+        "mae_ms": 0.009142207999999992
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 3.93335247787458,
+        "mae_ms": 0.028705541578947374
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 3.8482918155686,
+        "mae_ms": 0.011019084499999996
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu4",
+          "wx-w7900d-gpu6"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 3.1865957808252676,
+        "mae_ms": 0.023939321578947376
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 4.372015762939698,
+        "mae_ms": 0.009161624000000005
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 4.128271189106644,
+        "mae_ms": 0.018884755921052637
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 5.1057075378507735,
+        "mae_ms": 0.009580153249999997
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 4.147155321317482,
+        "mae_ms": 0.018868754210526317
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.822196193536583,
+        "mae_ms": 0.013306314999999994
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu5",
+          "wx-w7900d-gpu7"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 8.181971553058126,
+        "mae_ms": 0.014562307368421038
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "allgather",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 7.1781309700459435,
+        "mae_ms": 0.027555274999999997
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "allgather",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 6.798024684619262,
+        "mae_ms": 0.027855915526315785
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "allreduce",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 5.411403928234788,
+        "mae_ms": 0.010138653499999999
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "allreduce",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.510243201057661,
+        "mae_ms": 0.025713852631578934
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "p2p",
+        "unseen_size": false,
+        "n": 400,
+        "mape_percent": 5.562731131955912,
+        "mae_ms": 0.05178847075000002
+      },
+      {
+        "group": [
+          "wx-w7900d-gpu1",
+          "wx-w7900d-gpu2"
+        ],
+        "operation": "p2p",
+        "unseen_size": true,
+        "n": 380,
+        "mape_percent": 5.21853362905963,
+        "mae_ms": 0.011634096315789497
+      }
+    ],
+    "validation_sources": [
+      {
+        "path": "/work/communication-study/0-1-validation.json",
+        "sha256": "98a0457412a2e1820c70d32a77f89ce339e8394ca750f8357dbb800fb034e5c3"
+      },
+      {
+        "path": "/work/communication-extension/0-1-validation.json",
+        "sha256": "c199a8eb5d4d6ac7e38c59f848789302f82949ec94667ccdbf2d39ef575fd258"
+      },
+      {
+        "path": "/work/communication-study/0-4-validation.json",
+        "sha256": "0140b55a1a27c9ea26e21c1ab0a14f5fbe5074205e88796d17f3f9cbb37fef7a"
+      },
+      {
+        "path": "/work/communication-extension/0-4-validation.json",
+        "sha256": "7eea0a5b8cc03e28dbe2fd77fede95f9e814402f1d44c34b42f7b092da0d3024"
+      },
+      {
+        "path": "/work/communication-refinement/0-1-2-3-validation.json",
+        "sha256": "83ff278234db411ac90e0a3e6037a4aff775e423b497b575886241f2dd30aff8"
+      },
+      {
+        "path": "/work/communication-extension/0-1-2-3-validation.json",
+        "sha256": "5ca2826cea6ad620a98a289daf1e8908fabae1d0e3dc43e738872cc80a54021c"
+      },
+      {
+        "path": "/work/communication-study/4-5-6-7-validation.json",
+        "sha256": "42435a30b12018c650d11031cc812d7347a1a22a1e2e329528c7fc9041e7d649"
+      },
+      {
+        "path": "/work/communication-extension/4-5-6-7-validation.json",
+        "sha256": "6b5a50768ae219c2ce00b9dfc3fe13c470eb9ee338d6ebd658f7daed3ec34545"
+      },
+      {
+        "path": "/work/communication-refinement/0-1-2-3-4-5-6-7-validation.json",
+        "sha256": "760aae4372aa42ea3ab1bda69da49cfa7d1cc0965aedc66785bf9dbc4880f75c"
+      },
+      {
+        "path": "/work/communication-extension/0-1-2-3-4-5-6-7-validation.json",
+        "sha256": "f553a09e71f520ae98507f8eb0a59cc6a9c15eb1f3359c30ccb8c73aeb253001"
+      },
+      {
+        "path": "/work/communication-study/2-3-validation.json",
+        "sha256": "a1ba2909211501bd3d0684239405c358add878f06b3ae1addee4c0585e5815c2"
+      },
+      {
+        "path": "/work/communication-extension/2-3-validation.json",
+        "sha256": "ad4eabbbb2edd5ca49d9a72609a9aeb26f173d95c6c3458a8b34cebc42e7fb01"
+      },
+      {
+        "path": "/work/communication-study/4-5-validation.json",
+        "sha256": "1258ee14daaa366e84f6d114a2467967e895fc003c4871cd4e92330f507ddb59"
+      },
+      {
+        "path": "/work/communication-extension/4-5-validation.json",
+        "sha256": "78f2de23ab5a08cbb58b21e487731ccae7ecc817edd111def3d7274215c93185"
+      },
+      {
+        "path": "/work/communication-study/6-7-validation.json",
+        "sha256": "136a985ae5c1338d150863892c154f752ebe365149580cf4ff31730f903da1c4"
+      },
+      {
+        "path": "/work/communication-extension/6-7-validation.json",
+        "sha256": "adb0623eb778785f411f7200b6f1b1e5f8bb767ad04d64472f19f3a1a00d8019"
+      },
+      {
+        "path": "/work/communication-study/0-2-validation.json",
+        "sha256": "8229f172f9377a82dc8394bd1fbc3a326b3cc0ed06036310f6771bb8cc30942c"
+      },
+      {
+        "path": "/work/communication-extension/0-2-validation.json",
+        "sha256": "c02f79ef5c81e531494bb3aee3c9a4a42090a1c0ad82269fb94b6d643b214895"
+      },
+      {
+        "path": "/work/communication-study/1-3-validation.json",
+        "sha256": "0488246ac05757c733a6c98b40e0c7098e20b56ff7a64b5042ff4f8bb3fe7d44"
+      },
+      {
+        "path": "/work/communication-extension/1-3-validation.json",
+        "sha256": "d6ee8559cc1f2ab7dd9c14d0a6afe6dc5fe08cc994aaac2ab7a3e94cd624ddcd"
+      },
+      {
+        "path": "/work/communication-study/1-5-validation.json",
+        "sha256": "e3529b668b3328d3ff16b465c4be0ab40c2aad763bfd06e61a9dabe58deac177"
+      },
+      {
+        "path": "/work/communication-extension/1-5-validation.json",
+        "sha256": "aea7be0a606c57a578d662d1e60e0707740fbf4c870322eb5e15b41dd8be4254"
+      },
+      {
+        "path": "/work/communication-study/2-6-validation.json",
+        "sha256": "a393195d01207233a8b9224365bb4d042a963c760c37c4bb95900ff8507e1cf5"
+      },
+      {
+        "path": "/work/communication-extension/2-6-validation.json",
+        "sha256": "2c1686c61a10779d5df92768aceffe28729ef83cf9d5a9ab8d6fb4639ef2a7c2"
+      },
+      {
+        "path": "/work/communication-study/3-7-validation.json",
+        "sha256": "59cabb541b8563a15eda0f0c76b9082cd697ca2e53d130d71c2057d89f89284c"
+      },
+      {
+        "path": "/work/communication-extension/3-7-validation.json",
+        "sha256": "993968eb1d1001ca9c38002fd9762b5f572f484d3f1538837b564b152a2ca935"
+      },
+      {
+        "path": "/work/communication-study/2-4-validation.json",
+        "sha256": "f87c74c0cd14e1ebcaa20eaddfea8defc25bf1e2a387a3f4aa2d66e2dcc8a295"
+      },
+      {
+        "path": "/work/communication-extension/2-4-validation.json",
+        "sha256": "d7fb40979078140253bb4f23dc7b45c3ff6112add94037b131a23ae39ac39111"
+      },
+      {
+        "path": "/work/communication-study/3-5-validation.json",
+        "sha256": "460ccf0dc1bb50f117fee4cd4758648be39c0471daac46c7a181fd3877890629"
+      },
+      {
+        "path": "/work/communication-extension/3-5-validation.json",
+        "sha256": "07b4bde46a6db0718567406765209b9be52115d2ea436c63dcc0f4162e7e9261"
+      },
+      {
+        "path": "/work/communication-study/4-6-validation.json",
+        "sha256": "d889447d45aadc4a8f87bd73f43a8c1dc7fdbb4eb90166c5319fc9837898c432"
+      },
+      {
+        "path": "/work/communication-extension/4-6-validation.json",
+        "sha256": "dd074111643fa5c47cf140b6b71b53a63ba6683cc1c24af6804038c75d68a40b"
+      },
+      {
+        "path": "/work/communication-study/5-7-validation.json",
+        "sha256": "2bc7b6c5767945d276f85c90abe8663c73274f7e226727ffd2ad09844b20b81b"
+      },
+      {
+        "path": "/work/communication-extension/5-7-validation.json",
+        "sha256": "00a59f4de3c8215e1582d82505ba61de3fd44f834ec97d25afdd1f8f8cb129e5"
+      },
+      {
+        "path": "/work/communication-study/1-2-validation.json",
+        "sha256": "f77a6b030f4cde7121f84b14935d8ba71bc77aa707815700bf574075528cd86c"
+      },
+      {
+        "path": "/work/communication-extension/1-2-validation.json",
+        "sha256": "b164516ba961c257a95a29007a1fddc1f84e558e222c3ce5a32dd5ab9d42f692"
+      }
+    ],
+    "profile_sha256": "14c0e89c7f46d2de9e915201815fc0e7221db3311c60372598453738961e6381",
+    "byte_domain": [
+      256,
+      67108864
+    ],
+    "composition_policy": "Predeclared small-message replication for groups 0-3/0-7; separate >=16MiB domain; no validation-driven knot selection"
+  },
+  "scope": {
+    "model": "Qwen3-4B BF16",
+    "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "batches": [
+      1,
+      4,
+      8
+    ],
+    "input_tokens": [
+      32,
+      128,
+      512,
+      1024
+    ],
+    "output_tokens": 8,
+    "train_repetitions": 4,
+    "validation_repetitions": 4,
+    "stage_validation": "Fresh process after frozen profile; retained exact shapes",
+    "communication_validation": "Fresh processes, repeated and unseen midpoint message sizes",
+    "serving": "Synchronous eager MRv1 homogeneous offline cohorts; not loaded-server SLA or general PP pipeline occupancy validation"
+  }
+}

@@ -68,6 +68,9 @@ class PipelineSimulation:
         if experiment.calibration.native_pp_communication_profile_path:
             from .pp_communication import PPCommunicationModel
             self.communication_model = PPCommunicationModel(experiment)
+        elif experiment.calibration.placement_communication_profile_path:
+            from .placement_communication import PlacementCommunicationModel
+            self.communication_model = PlacementCommunicationModel(experiment)
         self.requests = {r.request_id: RequestState(r.request_id, r.arrival_ms, r.input_tokens, r.priority)
                          for r in experiment.workload}
         self._active_requests: set[str] = set()

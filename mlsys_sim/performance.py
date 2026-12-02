@@ -78,6 +78,10 @@ class AnalyticalModel:
             raise SimulationError("UNSUPPORTED_MECHANISM",
                                   "Use create_performance_model for Runtime cost predictions")
         self.experiment = experiment
+        self.communication_model = None
+        if experiment.calibration.placement_communication_profile_path:
+            from .placement_communication import PlacementCommunicationModel
+            self.communication_model = PlacementCommunicationModel(experiment)
         self.provenance: dict | None = None
         if experiment.calibration.analytical_costs:
             from .analytical_cost import analytical_cost_provenance
@@ -208,6 +212,12 @@ class AnalyticalModel:
                 tp, batch * model.vocab_size * model.activation_bytes,
                 infra.link_bandwidth_gbps, infra.link_latency_us)
         framework_ms = profile.framework_overhead_us / 1000 if stage_index == 0 else 0.0
+        if self.communication_model is not None and tp > 1:
+            ids = [device.id for device in devices]
+            collective_ms = 2 * layers * self.communication_model.for_devices("allreduce", payload, ids)["duration_ms"]
+            if stage_index == len(counts) - 1:
+                logits_gather_ms = self.communication_model.for_devices(
+                    "allgather", batch * model.vocab_size * model.activation_bytes, ids)["duration_ms"]
         breakdown = {"linear": linear, "attention": attention, "misc": misc,
                      "embedding_and_output": output,
                      "communication": {"duration_ms": collective_ms + logits_gather_ms,
@@ -216,6 +226,8 @@ class AnalyticalModel:
                                        "allreduce_ms": collective_ms,
                                        "logits_allgather_ms": logits_gather_ms},
                      "framework": {"duration_ms": framework_ms}}
+        if self.communication_model is not None:
+            breakdown["communication"]["profile_provenance"] = self.communication_model.provenance
         if dequant is not None:
             breakdown["dequant"] = dequant
         duration = sum(part["duration_ms"] for part in breakdown.values())

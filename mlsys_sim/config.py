@@ -151,8 +151,8 @@ def validate_experiment(experiment: Experiment) -> None:
     if strategy.preemption == "swap" and memory.cpu_swap_bytes <= 0:
         _invalid("strategy.memory.cpu_swap_bytes", "swap requires a positive host capacity")
     tp, pp = strategy.tensor_parallel_size, strategy.pipeline_parallel_size
-    if tp not in (1, 2, 4):
-        raise SimulationError("UNSUPPORTED_MECHANISM", "supported TP degrees are 1, 2, and 4")
+    if tp not in (1, 2, 4, 8):
+        raise SimulationError("UNSUPPORTED_MECHANISM", "supported TP degrees are 1, 2, 4, and 8")
     for name in ("num_attention_heads", "hidden_size", "intermediate_size", "vocab_size"):
         if getattr(model, name) % tp:
             _invalid(f"strategy.model.{name}", "must be divisible by TP")
@@ -189,6 +189,13 @@ def validate_experiment(experiment: Experiment) -> None:
         _invalid("strategy.memory.gpu_memory_utilization", "must be in (0, 1]")
     if calibration.backend not in ("analytical", "synthetic", "profile", "runtime"):
         raise SimulationError("UNSUPPORTED_MECHANISM", "supported backends are analytical, synthetic, profile and runtime")
+    if calibration.placement_communication_profile_path is not None:
+        if not calibration.placement_communication_profile_path.strip() or strategy.replicas != 1:
+            _invalid("calibration.placement_communication_profile_path", "requires a nonempty path and one replica")
+        if calibration.native_pp_communication_profile_path or calibration.replica_native_pp_communication_profile_paths:
+            _invalid("calibration.placement_communication_profile_path", "cannot combine two communication profiles")
+        if strategy.pipeline_parallel_size > 1 and strategy.pipeline_transport != "vllm_native":
+            _invalid("calibration.placement_communication_profile_path", "PP requires explicit native tensor geometry")
     communication_selected = (calibration.native_pp_communication_profile_path is not None
                               or bool(calibration.replica_native_pp_communication_profile_paths))
     workspace_selected = (calibration.workspace_profile_path is not None
@@ -241,6 +248,7 @@ def validate_experiment(experiment: Experiment) -> None:
     elif (calibration.profile_path is not None or calibration.replica_profile_paths
           or calibration.allow_extrapolation
           or calibration.allow_test_fixture and not (communication_selected or workspace_selected
+                                                     or calibration.placement_communication_profile_path
                                                      or calibration.analytical_costs)):
         _invalid("calibration", "profile file and domain/source overrides require backend=profile")
     for name in ("runtime_name", "runtime_version", "driver_version", "rocm_version", "rccl_version",
@@ -396,7 +404,7 @@ def load_experiment(path: str | Path) -> Experiment:
         mapping["strategy"] = strategy
     if isinstance(mapping.get("calibration"), dict):
         calibration = dict(mapping["calibration"])
-        for name in ("profile_path", "native_pp_communication_profile_path", "workspace_profile_path"):
+        for name in ("profile_path", "native_pp_communication_profile_path", "placement_communication_profile_path", "workspace_profile_path"):
             if isinstance(calibration.get(name), str):
                 calibration[name] = str((calibration_root / calibration[name]).resolve())
         for name in ("replica_profile_paths", "replica_native_pp_communication_profile_paths", "replica_workspace_profile_paths"):

@@ -1,0 +1,772 @@
+[
+  {
+    "path": "/work/stage-study/tp1-train/raw-captures.json",
+    "bytes": 3808637,
+    "sha256": "5798b247a9802cff8b4e21b94f9ab30a4e7dca834e4a6b317985036475792e13"
+  },
+  {
+    "path": "/work/stage-study/tp1-train/formal-intervals.json",
+    "bytes": 40870,
+    "sha256": "232a21ebffe8da8697ba21d6dd8719b9a5b9ff2f7b092bd4dc2c191fd9dead35"
+  },
+  {
+    "path": "/work/stage-study/tp1-train/formal-dataset.json",
+    "bytes": 198333,
+    "sha256": "43918654a462b828ff28315a91d93e8bd2ec0788a2873d20357bad4d4a2eecfb"
+  },
+  {
+    "path": "/work/stage-study/tp1-train/generation-wall.json",
+    "bytes": 61303,
+    "sha256": "5faf8e38e18d1acbad0b0643714413105e998b984647f79d0eb0f17c56c6f3d5"
+  },
+  {
+    "path": "/work/stage-study/tp1-train/normalized.json",
+    "bytes": 6988681,
+    "sha256": "eacd84a542e3752debd72fbf1deb8ffe9a193770d840c5413c24edfd4a4c6bed"
+  },
+  {
+    "path": "/work/stage-study/tp1-train/experiment.json",
+    "bytes": 3736,
+    "sha256": "47b681f861c0f7e9044f93bba82bd00f4d51db2bf1fffd4569c0a491275f3653"
+  },
+  {
+    "path": "/work/stage-study/tp1-train/summary.json",
+    "bytes": 640,
+    "sha256": "1d5e30dc89833fe36c4d40e2850904a4def54f1890720bfb6670400d5f70c24b"
+  },
+  {
+    "path": "/work/stage-study/tp1-validation/raw-captures.json",
+    "bytes": 3808163,
+    "sha256": "849e91761b3e88ba179aff3457e310b738e0b26b88e7647a43f0b7c3345cc737"
+  },
+  {
+    "path": "/work/stage-study/tp1-validation/formal-intervals.json",
+    "bytes": 40874,
+    "sha256": "ce54d0d5c7aec5a90ff6e336f8c39be07fe318f036c5149108df184174aa04e7"
+  },
+  {
+    "path": "/work/stage-study/tp1-validation/formal-dataset.json",
+    "bytes": 203112,
+    "sha256": "2cf55319a91801fb306b351ab49f8d1c1f7494179229874bc3ca01e09a1a893f"
+  },
+  {
+    "path": "/work/stage-study/tp1-validation/generation-wall.json",
+    "bytes": 61308,
+    "sha256": "a4bcbe3e488438cca36cc7acb8d9186998663d6d2f1d41a32e835978cc28d907"
+  },
+  {
+    "path": "/work/stage-study/tp1-validation/normalized.json",
+    "bytes": 6999556,
+    "sha256": "765c02a92b72425bebf84e0a8a0811428f0c9b4a45ab0b72af1ea407d81168b0"
+  },
+  {
+    "path": "/work/stage-study/tp1-validation/experiment.json",
+    "bytes": 3736,
+    "sha256": "47b681f861c0f7e9044f93bba82bd00f4d51db2bf1fffd4569c0a491275f3653"
+  },
+  {
+    "path": "/work/stage-study/tp1-validation/summary.json",
+    "bytes": 654,
+    "sha256": "0eb58b0c2b067a8d94ff59785bfc66a45d4a36675943bef87054eee38113309a"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-train/raw-captures.json",
+    "bytes": 4906793,
+    "sha256": "1d2064b4f5f43dbdda4f7a272eb70c811fbcd3c3318ed61246b26f1adb6bba6c"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-train/formal-intervals.json",
+    "bytes": 40761,
+    "sha256": "69aee71393c67c41c6803dd32a562f2688c8f0617002f1e2a453c7942f91a218"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-train/formal-dataset.json",
+    "bytes": 204495,
+    "sha256": "3fe76d1605100f3d39c0a0ac3b2e3b2f02b964118cbf285713bc5d826febfc47"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-train/generation-wall.json",
+    "bytes": 61137,
+    "sha256": "4440c5bbbf5e338ed2c53179374825bead3115a0502659197c842bf6b3b08e89"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-train/normalized.json",
+    "bytes": 8189429,
+    "sha256": "0cd14f56cb114df4c9b873780b03b1d2463e03ebbee47a6af2e3b2a165d8f1c2"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-train/experiment.json",
+    "bytes": 3932,
+    "sha256": "ee02dbd828428935653439d23928ca4d33984077fe28ca3557409882c94bb291"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-train/summary.json",
+    "bytes": 668,
+    "sha256": "88b288c746e7fbfef260eea53ec7f7e400b14fecf1f79f349d957fbacac03819"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-validation/raw-captures.json",
+    "bytes": 4906320,
+    "sha256": "f9641556ba3b86dc8921a07626828630b53d37c0c5df8c94ad018f6705e107dc"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-validation/formal-intervals.json",
+    "bytes": 40759,
+    "sha256": "0795464b70f1d6768ec2c111af5b5c05abb118e5bce5a32bc5a995db8ae15687"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-validation/formal-dataset.json",
+    "bytes": 209304,
+    "sha256": "fa068d5049bd45fe859157bc58e1fc760f59c12c6d19dea45a838a719717fa33"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-validation/generation-wall.json",
+    "bytes": 61134,
+    "sha256": "c448922493ace83a65857421c077df45783f5a49e117e1d34ae14fb56f2b5d81"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-validation/normalized.json",
+    "bytes": 8200410,
+    "sha256": "3dfc738a9911e7d8247c08815e67fe69065178760c2063b6f8aea873fa73e6aa"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-validation/experiment.json",
+    "bytes": 3932,
+    "sha256": "ee02dbd828428935653439d23928ca4d33984077fe28ca3557409882c94bb291"
+  },
+  {
+    "path": "/work/stage-study/tp2-local-validation/summary.json",
+    "bytes": 683,
+    "sha256": "80937e35f196bb2fbf14e4ef20949092def81a69351589c90780e2570b8f2c69"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-train/raw-captures.json",
+    "bytes": 4906250,
+    "sha256": "74f25b0c0b7738100b2ca1e542ef954485b5f4ce2c4c6b298d2cece3c102c6a3"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-train/formal-intervals.json",
+    "bytes": 40767,
+    "sha256": "827ba04ef276bda843a0b01d70372244c2f2406a4da231b4388f1ecf0aa00aa2"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-train/formal-dataset.json",
+    "bytes": 204507,
+    "sha256": "a1da69aad1f4fcd837196ac1fe635bead6d13a13614dc89144e63c2c036c9996"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-train/generation-wall.json",
+    "bytes": 61142,
+    "sha256": "5fefe861d99da421a9fb2f686f63f201c202c9f69acf9e5281a8d4e1c761f45e"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-train/normalized.json",
+    "bytes": 8188755,
+    "sha256": "b684853703dc56e78af09fb5c37f4e639ca0dbeca81e9285c29a0626f1c3693e"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-train/experiment.json",
+    "bytes": 3932,
+    "sha256": "6041c12d4156355729ae02b027d159472f15986713d5d8270ef1873605fb2195"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-train/summary.json",
+    "bytes": 668,
+    "sha256": "0ac3a1147dad0505201bbe3fca0fcb4bcc2a7215034e569c2fcbada2ed12b338"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-validation/raw-captures.json",
+    "bytes": 4906220,
+    "sha256": "4bd6e1cdfb22903b79efe0a4446b6c68ad924298f297e7832fdc5c6dd0f46579"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-validation/formal-intervals.json",
+    "bytes": 40765,
+    "sha256": "53f789700a14a16d86473b7d136c88eb77c97f45ece70c706b654b420ed1ed1d"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-validation/formal-dataset.json",
+    "bytes": 209320,
+    "sha256": "5e5505f44ffb2a15aac84aa08be0413c32d461b7ea08aa25d3d886dd7e3794c2"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-validation/generation-wall.json",
+    "bytes": 61143,
+    "sha256": "c034ba207deb8d76175a2a4cd400adf75dbcaeb3fb1ddede7c2c37a4b7d75603"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-validation/normalized.json",
+    "bytes": 8200455,
+    "sha256": "30c2f5d4bf50289ce397c0a5f13d983711bd0310227255699e4f8c76f657fbd6"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-validation/experiment.json",
+    "bytes": 3932,
+    "sha256": "6041c12d4156355729ae02b027d159472f15986713d5d8270ef1873605fb2195"
+  },
+  {
+    "path": "/work/stage-study/tp2-cross-validation/summary.json",
+    "bytes": 683,
+    "sha256": "9210b8ea8ab81d32f0c4648992d2c180031f03ce7958c8ae8d507845a7e55332"
+  },
+  {
+    "path": "/work/stage-study/tp4-train/raw-captures.json",
+    "bytes": 7113826,
+    "sha256": "ff0bc32daa84566dce8a23c4dcf555d62e20b8621869e14ebbd96dd55b81639c"
+  },
+  {
+    "path": "/work/stage-study/tp4-train/formal-intervals.json",
+    "bytes": 40759,
+    "sha256": "0663887256e4e46b159289e8bd1e8087b0f1367febc521137c34ac52e5c7815e"
+  },
+  {
+    "path": "/work/stage-study/tp4-train/formal-dataset.json",
+    "bytes": 199534,
+    "sha256": "929936411f1bf8812af183b45db910e71faa4c7528ed461b0f4c4204fddbeea2"
+  },
+  {
+    "path": "/work/stage-study/tp4-train/generation-wall.json",
+    "bytes": 61133,
+    "sha256": "8dcf5687281abea8ca2e78e166c8d5097c644d2923a639c7992bc65bb98d1303"
+  },
+  {
+    "path": "/work/stage-study/tp4-train/normalized.json",
+    "bytes": 10560474,
+    "sha256": "6242e4df444cb04e793f2a86fec67a821abb460e08810887242619b97cfa9ab1"
+  },
+  {
+    "path": "/work/stage-study/tp4-train/experiment.json",
+    "bytes": 4324,
+    "sha256": "8828d2a15f8f435483c16c11a00a8f5aa4b48a18b7bcb3b4faa758c824b4b7f9"
+  },
+  {
+    "path": "/work/stage-study/tp4-train/summary.json",
+    "bytes": 686,
+    "sha256": "05506f745a9657842d3eb5c0d2bced6762a8a754e42da966fa8a7d6e2ac21b4a"
+  },
+  {
+    "path": "/work/stage-study/tp4-validation/raw-captures.json",
+    "bytes": 7113316,
+    "sha256": "80ab8e3c2076b28c04f0a127fd80ee913f82a78e038c7243d075d001415b793b"
+  },
+  {
+    "path": "/work/stage-study/tp4-validation/formal-intervals.json",
+    "bytes": 40757,
+    "sha256": "53c1816292d78c5c98b9809ca067bb566b708aa209202f65740b38dda4923488"
+  },
+  {
+    "path": "/work/stage-study/tp4-validation/formal-dataset.json",
+    "bytes": 204371,
+    "sha256": "c1e05abd74d9655c1415d4788be23d67c3d84efdc1c3ac89ddf948c9fa47e287"
+  },
+  {
+    "path": "/work/stage-study/tp4-validation/generation-wall.json",
+    "bytes": 61131,
+    "sha256": "7c473996154b8745f4b849edb735d16ee485c516a2d10e8b5eb54d375618c88b"
+  },
+  {
+    "path": "/work/stage-study/tp4-validation/normalized.json",
+    "bytes": 10571442,
+    "sha256": "a808c2f737ef5c4d13a94eb864d707004f0c44c4e45c2b2819f59c8a135d20d4"
+  },
+  {
+    "path": "/work/stage-study/tp4-validation/experiment.json",
+    "bytes": 4324,
+    "sha256": "8828d2a15f8f435483c16c11a00a8f5aa4b48a18b7bcb3b4faa758c824b4b7f9"
+  },
+  {
+    "path": "/work/stage-study/tp4-validation/summary.json",
+    "bytes": 701,
+    "sha256": "dcde78d856f01923c95c17f4e206d90432028f73c3d47c0c6bcee4e33e39ddb3"
+  },
+  {
+    "path": "/work/stage-retry/tp8-train/raw-captures.json",
+    "bytes": 11538833,
+    "sha256": "6a012be19fee2b1da75057ff72e0cab90bb9d04290351ccd91a2c8a330fb2b5b"
+  },
+  {
+    "path": "/work/stage-retry/tp8-train/formal-intervals.json",
+    "bytes": 40805,
+    "sha256": "3ba53542b8875a19f2387d76afae7f2f391940133f1b3515b324ed9db9f1870b"
+  },
+  {
+    "path": "/work/stage-retry/tp8-train/formal-dataset.json",
+    "bytes": 201177,
+    "sha256": "6f03a8b2cf90eba7524732ceac2dd6ec6c6e47a2e99133af09d0dd31c8a3855b"
+  },
+  {
+    "path": "/work/stage-retry/tp8-train/generation-wall.json",
+    "bytes": 61204,
+    "sha256": "20772c64c0e1c3718e17bf9145f264e53f0f2fd8aeb22d8284a5aaf5b7d96636"
+  },
+  {
+    "path": "/work/stage-retry/tp8-train/normalized.json",
+    "bytes": 15341667,
+    "sha256": "1a8119abb4fe14f3498bb873bbc58e4cbd62a4960523bc3044553feba8ed223c"
+  },
+  {
+    "path": "/work/stage-retry/tp8-train/experiment.json",
+    "bytes": 5108,
+    "sha256": "e8bc887879a1800d5817348c0f912a5c6b9d6cd2298a25d4a37fbf88fe9ecbd2"
+  },
+  {
+    "path": "/work/stage-retry/tp8-train/summary.json",
+    "bytes": 746,
+    "sha256": "a5e36c8353f85e4fa7b1169a0ae8466145f8f0e6b4446d717444010ab20da533"
+  },
+  {
+    "path": "/work/stage-retry/tp8-validation/raw-captures.json",
+    "bytes": 11538296,
+    "sha256": "f6f09b0d9d010088ed09b416bc5aec1429061600a832f44d0684ee2fb4d39262"
+  },
+  {
+    "path": "/work/stage-retry/tp8-validation/formal-intervals.json",
+    "bytes": 40810,
+    "sha256": "581f63445c515a708a1a022b0b68599f4c540bf206bd6240cb550487f75992b8"
+  },
+  {
+    "path": "/work/stage-retry/tp8-validation/formal-dataset.json",
+    "bytes": 206025,
+    "sha256": "d46e5450ce86c07c4db43e0926b3af512552ad736f8d13b6efad936ba0e1910f"
+  },
+  {
+    "path": "/work/stage-retry/tp8-validation/generation-wall.json",
+    "bytes": 61207,
+    "sha256": "78de5a4e726b8468352cc92e451586e80e01f030e0fb9f573806967d1fe7431e"
+  },
+  {
+    "path": "/work/stage-retry/tp8-validation/normalized.json",
+    "bytes": 15352721,
+    "sha256": "8b19d362c1ed2035e870def306c8f20342486e2f28f0f7972c550d78f5bbab05"
+  },
+  {
+    "path": "/work/stage-retry/tp8-validation/experiment.json",
+    "bytes": 5108,
+    "sha256": "e8bc887879a1800d5817348c0f912a5c6b9d6cd2298a25d4a37fbf88fe9ecbd2"
+  },
+  {
+    "path": "/work/stage-retry/tp8-validation/summary.json",
+    "bytes": 761,
+    "sha256": "65d9240d604f5b66f4c1a0af49a6577be72d8f84f53205e1e242d0aaf1bbafe4"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-train/raw-captures.json",
+    "bytes": 7330990,
+    "sha256": "06f1cdfe855b64072103bf79e057cc4d90a8cc61cf6dc1dea410107e41257793"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-train/formal-intervals.json",
+    "bytes": 40874,
+    "sha256": "6fc41806e4c332edbe02b403f84f23202167183d38d9c11598fe69d945d3f251"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-train/formal-dataset.json",
+    "bytes": 1218155,
+    "sha256": "c6485af3fd15e8a77a4dc4116892f5bce2ef4c3032683083af2a7516cda3cd5b"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-train/generation-wall.json",
+    "bytes": 61309,
+    "sha256": "253eabd165865ee7a3071e0e6e52dbd5a33a2aaef7ed40aaaf402b5362400b63"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-train/normalized.json",
+    "bytes": 14185403,
+    "sha256": "5be2a1e27432ab9635dc3a3dd5ec02e4b90822c45c0dc569e2c2f545a649da43"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-train/experiment.json",
+    "bytes": 3935,
+    "sha256": "5311c522aa124e00f17d4fbc09063a5beeb3156eb92e18874700407784e290dc"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-train/summary.json",
+    "bytes": 669,
+    "sha256": "b6aab57f3acb60b99bffe3fdde00b37a8fe08b181bc5c551fa5fa520df28f4ba"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-validation/raw-captures.json",
+    "bytes": 7331022,
+    "sha256": "8b9c9570c80c4776cd3128f8f1295cf0345e6062cd17d55ea4c8423988694404"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-validation/formal-intervals.json",
+    "bytes": 40871,
+    "sha256": "054b0e3a71dbbf2f6405c273d9b41adbd83a6b54bc08ebed508b345dea077a8a"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-validation/formal-dataset.json",
+    "bytes": 1227752,
+    "sha256": "5c663163f24d005bf91918c7e3b59c55abfacbb6b259bab747881b10d3ce420e"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-validation/generation-wall.json",
+    "bytes": 61307,
+    "sha256": "ea5090b51a556d733ff9ddda3916732d699b2c0286f6a27cdc994ba9e85555c6"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-validation/normalized.json",
+    "bytes": 14208410,
+    "sha256": "5d37625a77573757ecc8d50fcb5b794b2b515f86a77b5c89afa5c3a2ef152305"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-validation/experiment.json",
+    "bytes": 3935,
+    "sha256": "5311c522aa124e00f17d4fbc09063a5beeb3156eb92e18874700407784e290dc"
+  },
+  {
+    "path": "/work/stage-study/pp2-local-validation/summary.json",
+    "bytes": 683,
+    "sha256": "557fcc1dd232340a074f991f16e6c0c81878d7705d5d966a3a02c52ddc7f794d"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-train/raw-captures.json",
+    "bytes": 7330841,
+    "sha256": "39529a15e35a00e9ffc604b898cf40e014bf0b78525935c017a80757554bb971"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-train/formal-intervals.json",
+    "bytes": 40874,
+    "sha256": "68a4f9e819c3285b552e66a3f0a30718f6557aef4833991f865047720575af31"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-train/formal-dataset.json",
+    "bytes": 1218124,
+    "sha256": "3b56b84d19840955c03dd6d13d4c80b530982ccdbf8dd8ae52cbdb729914545d"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-train/generation-wall.json",
+    "bytes": 61310,
+    "sha256": "892865df22d26c5ae75d040d853dc8f966d2af89f86fab5f51ea0895963a14b8"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-train/normalized.json",
+    "bytes": 14185042,
+    "sha256": "e3afdf94d9a80bd82ff6da36d1dd41568af7397678359b88c3af5ee7bc1c0712"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-train/experiment.json",
+    "bytes": 3935,
+    "sha256": "fa61d07300ebfea9e5d160443e65beded17c5dd2cd4ee7540fb62788d44a3902"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-train/summary.json",
+    "bytes": 669,
+    "sha256": "df6facb76d9a8f874aa3328265e709af3f620a76933d9556cfadf9b658bba61d"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-validation/raw-captures.json",
+    "bytes": 7330912,
+    "sha256": "c2960426e305ca3b51f5dbaa3f7254f5c0c508ca0c77d83f01a312ebd93d1ba7"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-validation/formal-intervals.json",
+    "bytes": 40872,
+    "sha256": "359b6bfc4268c004adcbf87d1662fbcf15319bb3a5250df6b5433089e90f3113"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-validation/formal-dataset.json",
+    "bytes": 1227759,
+    "sha256": "8f85468ee75afe5c03cc7d737ca4e3e05a4c1298cf8b148b4ff9dac0882e2a59"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-validation/generation-wall.json",
+    "bytes": 61308,
+    "sha256": "280a7c0c786aa9b324f4ebf94bf51cc2f813024dddcaa91369aa418728b4a236"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-validation/normalized.json",
+    "bytes": 14208385,
+    "sha256": "65240467a675db22743d50625da81a91093a20f2f770a9ede4fc79bf07c7d4d4"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-validation/experiment.json",
+    "bytes": 3935,
+    "sha256": "fa61d07300ebfea9e5d160443e65beded17c5dd2cd4ee7540fb62788d44a3902"
+  },
+  {
+    "path": "/work/stage-study/pp2-cross-validation/summary.json",
+    "bytes": 684,
+    "sha256": "cf514f344d7b518a39374c43f84cc859006c42502f81deebf316b586f2e1dd3f"
+  },
+  {
+    "path": "/work/stage-study/pp4-train/raw-captures.json",
+    "bytes": 13947506,
+    "sha256": "d8390962fec927a2daf5cd9edbee0c3bd4734c016abfd68446f7b012e2d6c1ae"
+  },
+  {
+    "path": "/work/stage-study/pp4-train/formal-intervals.json",
+    "bytes": 40866,
+    "sha256": "f1dfb6342aa45be2e1279096ea167a87b0e66856c9afb69e364dbf8a850cd533"
+  },
+  {
+    "path": "/work/stage-study/pp4-train/formal-dataset.json",
+    "bytes": 3197740,
+    "sha256": "f61edf3e920699e250b2885de22f137315a87b57adff35d34470313c247742e9"
+  },
+  {
+    "path": "/work/stage-study/pp4-train/generation-wall.json",
+    "bytes": 61301,
+    "sha256": "4cdaacd776cbe78156dbe160378a39bac8f622187e7a786492a879b7644f973f"
+  },
+  {
+    "path": "/work/stage-study/pp4-train/normalized.json",
+    "bytes": 27950511,
+    "sha256": "e557ce53bdc77dc96b1a6be3f62ce3a507185bcf9570f0017f95519475301d0e"
+  },
+  {
+    "path": "/work/stage-study/pp4-train/experiment.json",
+    "bytes": 4327,
+    "sha256": "404a9253a49140bb6cf8363b3771bcaa0dfd5eb30ae6d9013886ea6c8cb5d812"
+  },
+  {
+    "path": "/work/stage-study/pp4-train/summary.json",
+    "bytes": 687,
+    "sha256": "6b3aa7e8ca867f1253293a77ff2b9c6d50ea8d61199164cf59b5a468dde9925a"
+  },
+  {
+    "path": "/work/stage-study/pp4-validation/raw-captures.json",
+    "bytes": 13947691,
+    "sha256": "c147bf714d8534d6382cd9bd4fb61adfb361351f624ef02772de681cb3e90056"
+  },
+  {
+    "path": "/work/stage-study/pp4-validation/formal-intervals.json",
+    "bytes": 40865,
+    "sha256": "e0fe295ad0c33f6dc9d53952f5d7395f22de9c114db136069cb7beea2f7a8d58"
+  },
+  {
+    "path": "/work/stage-study/pp4-validation/formal-dataset.json",
+    "bytes": 3216942,
+    "sha256": "8d684f93aebcdf3d0f839f9cdaf593182631f563c6ee3c5f31a63a021c1e138b"
+  },
+  {
+    "path": "/work/stage-study/pp4-validation/generation-wall.json",
+    "bytes": 61300,
+    "sha256": "ec0f5dbef02196b9694cb72335bc071f648b4e5542e1b5f1b1cdc50b8a31d343"
+  },
+  {
+    "path": "/work/stage-study/pp4-validation/normalized.json",
+    "bytes": 27996745,
+    "sha256": "0be23a5e4854b8b63418c03c6ded8525f9c585aa0d33cba1eacf641c0edfeea2"
+  },
+  {
+    "path": "/work/stage-study/pp4-validation/experiment.json",
+    "bytes": 4327,
+    "sha256": "404a9253a49140bb6cf8363b3771bcaa0dfd5eb30ae6d9013886ea6c8cb5d812"
+  },
+  {
+    "path": "/work/stage-study/pp4-validation/summary.json",
+    "bytes": 702,
+    "sha256": "be14e94643fb3c86c2263cb3d52645b6a5a739ec66fe751d0549e217d9763552"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-train/raw-captures.json",
+    "bytes": 11951783,
+    "sha256": "7251160a7d434726d4c66fd17891c2cc45dc00a8ce4f74ccecdf8769c17619a5"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-train/formal-intervals.json",
+    "bytes": 40762,
+    "sha256": "ef851b44922e3fa9b6a278424881d9f6fae4925875fc1aed7994bf408caa2a96"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-train/formal-dataset.json",
+    "bytes": 1211838,
+    "sha256": "4161a6268d1c3e93dc02c7ca788db2ffe4b4069beee5a9f02d05e6ead132351c"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-train/generation-wall.json",
+    "bytes": 61137,
+    "sha256": "4a2397a1daa079a0bb3a8ef099202a73fa09993c4fd647ffc2104d3231dca8d5"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-train/normalized.json",
+    "bytes": 19100357,
+    "sha256": "d22cc02785f664101465f5eb4d4c297ef861083b960b70f3e88a5be58e8f75f3"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-train/experiment.json",
+    "bytes": 4327,
+    "sha256": "ed6ad2e60a95f5168b9a7eb86d1849b9188d48be4931572c2fd9d0f57feeb95c"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-train/summary.json",
+    "bytes": 695,
+    "sha256": "065052b382ed30705804e28dc22371233d5d676eb42354ee9ff6804dd44e27c8"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-validation/raw-captures.json",
+    "bytes": 11951873,
+    "sha256": "0bf4229e9fee90aa5ee1ac1806fd092cd54de2d267b27a8de537af10c0708424"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-validation/formal-intervals.json",
+    "bytes": 40765,
+    "sha256": "4126317afc07cefe0396ccd0b3d262ad1206d1ab9a1d893182b5ddd8ccfa89e2"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-validation/formal-dataset.json",
+    "bytes": 1221425,
+    "sha256": "712688867b51ab5e620241c5138a35725b2044d6781b364bf0dd10e65a0ec60f"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-validation/generation-wall.json",
+    "bytes": 61144,
+    "sha256": "5e65d43688b471241597d0e5877fa1a524ef6c6c628a3731b419a4d97a0c2765"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-validation/normalized.json",
+    "bytes": 19123475,
+    "sha256": "afd03fe8f4a78b8681531e92787200d54db2f7dba5b258a119e0102f1c5722b0"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-validation/experiment.json",
+    "bytes": 4327,
+    "sha256": "ed6ad2e60a95f5168b9a7eb86d1849b9188d48be4931572c2fd9d0f57feeb95c"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp2-validation/summary.json",
+    "bytes": 710,
+    "sha256": "b656cf9e2a1e5c5a1d28f4bc2d752d22f69e46f7f52e56fe8fc76a83aa20ca14"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-train/raw-captures.json",
+    "bytes": 21211749,
+    "sha256": "0f25122a0af4c3070bf24361459d54c42242545ed11fe7bb66d4beb115696436"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-train/formal-intervals.json",
+    "bytes": 40754,
+    "sha256": "6580363c1f70ea184c6dff6155bf00e86a871c6a728a3570748e218b817830d7"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-train/formal-dataset.json",
+    "bytes": 1212952,
+    "sha256": "3b0abc91cc221660e2b8c213a3feee363cfe60e92d81fbcdf77d4f9ed4f6cc07"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-train/generation-wall.json",
+    "bytes": 61130,
+    "sha256": "ba6e97cbd39eab3d53177fcc26e8d3a82679c4281add6dc1e8e04988b69fa7b5"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-train/normalized.json",
+    "bytes": 28986103,
+    "sha256": "e87d9e450d84077570b3ca1502fb7ae2334f96a34cee501bbcda716305541e1e"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-train/experiment.json",
+    "bytes": 5111,
+    "sha256": "92936a0a7b5feacc9ec4bec7e445dcf598774f45a6dbb0f5bd0c6be19a75728b"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-train/summary.json",
+    "bytes": 755,
+    "sha256": "8f5eb667b1ad8f8e01fd9e515a6f9351a4c48c1ce3c7647e4910aab9844ad87b"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-validation/raw-captures.json",
+    "bytes": 21211445,
+    "sha256": "1df4dff96efc5780df45418b161ed1e92291809296d6e2d8b535b54fc3ed27de"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-validation/formal-intervals.json",
+    "bytes": 40757,
+    "sha256": "b7607088f49386480a9f95c4f057a2b6d5a5033d9f5878b70069f298af52bb4e"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-validation/formal-dataset.json",
+    "bytes": 1222563,
+    "sha256": "056ad6ef6ea1b79507007beca3c18eeef0895622a1d1a7bab09ddc17b2b123ca"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-validation/generation-wall.json",
+    "bytes": 61133,
+    "sha256": "9e9b8c3c83d51318b7e09b1d6d39474dbd1504d1191ccda50686820ee267fce0"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-validation/normalized.json",
+    "bytes": 29008837,
+    "sha256": "e6e4e3dd7f4cd8e44022dc016458c28c55101b6633dd7673fb2c6b0e9929a126"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-validation/experiment.json",
+    "bytes": 5111,
+    "sha256": "92936a0a7b5feacc9ec4bec7e445dcf598774f45a6dbb0f5bd0c6be19a75728b"
+  },
+  {
+    "path": "/work/stage-study/tp4-pp2-validation/summary.json",
+    "bytes": 770,
+    "sha256": "421d7f291a4b9d32124ca5567e65399a9dd16f7d9f6e1593d82eb8934513135f"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-train/raw-captures.json",
+    "bytes": 25171884,
+    "sha256": "361cde9b78ffbc10052e9cd33529011d762009541f1d956b97edf2922fc4fda8"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-train/formal-intervals.json",
+    "bytes": 40766,
+    "sha256": "c27b8add10e0f2833b672ddd41a08bffb545958d08d3ebc95ee15f8e318db354"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-train/formal-dataset.json",
+    "bytes": 3204561,
+    "sha256": "9fa12e65760e5ca0ecebccbed7ca1f364f63f3098d2a2ac2470c3a0128d274ec"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-train/generation-wall.json",
+    "bytes": 61143,
+    "sha256": "3f55eb85d8cb0b578832088413946158086a9dcaac3f3675c1632239a67bde15"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-train/normalized.json",
+    "bytes": 39920960,
+    "sha256": "0dc7b969e4b9b75998bf7116d84c0dcb05c7e8cc02a7adeb5c0461c7aaa172ba"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-train/experiment.json",
+    "bytes": 5111,
+    "sha256": "6779af48966a9abd1b1054f3e8827b5c57018e482196d56a35281d1945d7cdd9"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-train/summary.json",
+    "bytes": 755,
+    "sha256": "ec222ef1a597f848433cda99b22ac59986831c767fb57c50ed79013b0ae2fdef"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-validation/raw-captures.json",
+    "bytes": 25172569,
+    "sha256": "2e496c6b14d6ec5fc0bdf591db4dceb24e8e9dc53b5cf3d9c66f6973cacbfea2"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-validation/formal-intervals.json",
+    "bytes": 40762,
+    "sha256": "53da1f8e79cfe3585703571ab4b32a14e4f113c23e15b7ac76a831d0e080129a"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-validation/formal-dataset.json",
+    "bytes": 3223902,
+    "sha256": "4748bc7df749ace6dd4b3730303e296e086f8fb64ce317dcf8ac9e65461f47e2"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-validation/generation-wall.json",
+    "bytes": 61140,
+    "sha256": "12cdeb1ba789b7053cb69c546f3f5a91dee98a58b32748ffb6b69b30022936b3"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-validation/normalized.json",
+    "bytes": 39968179,
+    "sha256": "239d9e29678151e1202da3a8d8ea942b0389120c2087bb906e6d350dfe4523d0"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-validation/experiment.json",
+    "bytes": 5111,
+    "sha256": "6779af48966a9abd1b1054f3e8827b5c57018e482196d56a35281d1945d7cdd9"
+  },
+  {
+    "path": "/work/stage-study/tp2-pp4-validation/summary.json",
+    "bytes": 770,
+    "sha256": "c843136a31d9297e10a12d71a327863eef6c4e9d609fd759722803a3ba47ed2d"
+  }
+]

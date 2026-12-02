@@ -1,0 +1,326 @@
+[
+  {
+    "path": "/work/repo/mlsys_sim/runtime_cost_capture.py",
+    "sha256": "6859830da7edebe2a4c1b5ec1f841c7451fff889bfec25573a908719ec1005a0"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/communication_calibration.py",
+    "sha256": "f740e7157a3a8a7474887f842082cd29b6fe0e7ec176512a4befcfabd4158663"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/calibration.py",
+    "sha256": "3c091fe0324bf8c789cf554bf9e428de6ff815448dc650e4b077474966d58720"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/pp_transport.py",
+    "sha256": "f577a46ef4ef6c370fa96f40c29aaad0d28c4b2b46043a666de8f53935b39f31"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/runtime_cost.py",
+    "sha256": "917badea40f1c8c34d1096171a5e6c027a48bd4c30ee175801b71acebfd940c0"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/load_sweep.py",
+    "sha256": "f37fd4eb7a561410be60aef8b5f199d1883acce286850918e57562a487320642"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/schema.py",
+    "sha256": "1910bad546266204d2f29f9894969efafc1b7fd83506c1265950cee6bea833ae"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/event_driver.py",
+    "sha256": "3423bd739aa17b6273735ff6cfd1e88e4df5697ea18314911f6e4a65fdf1f022"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/memory.py",
+    "sha256": "ba1109d9575b2c0839a3304ddae8121c37d2e50901a457de58c132664adec20d"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/reporting.py",
+    "sha256": "0dcff00f4cd29a96ed65bcd071fe701b4e7db32720ba5201cc6fc7b51ababad3"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/vllm_hooks.py",
+    "sha256": "fe2c6a38e609f4e7ab95e6f931f2695e866a56465cf6ed93dc04b058909f9532"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/__init__.py",
+    "sha256": "6ddc76f252f6766a7d152514cca688e3617190a734ec09615d7bc61f9b1bb569"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/workload.py",
+    "sha256": "be96d4d8c0e6f18ff296db452b06d917588e1465631815de3e9a781561fef5e1"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/vllm_sla_worker.py",
+    "sha256": "5ec0c26a206a0bbf8b101ae2fe70f59f36b8fcbedc3b1441d70f21eb8314aa01"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/web_simulation.py",
+    "sha256": "f19c71bbd73e9bca7a3cf041b7db8d241db5e4383f7be3e68e6ed947fd855ae2"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/hardware.py",
+    "sha256": "7003e6f0de96e2b1389fe9447a522c25448778655ec913700e9b15e610a00bb4"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/layout.py",
+    "sha256": "e5cf44ec76789b2757dbafbb18fc809de2edd27f6c08ad0b4dbdcdf2483a3e30"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/capacity.py",
+    "sha256": "dc84e60f265078265c2d11b683849530f51e127126f7c5a36c0956b67f6cadeb"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/replicas.py",
+    "sha256": "fb33360057ab24aad3e6dc823b3ede0a74f72d681954208bfd502f163abea3c5"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/pp_communication.py",
+    "sha256": "1fa0b5a91c03bba86135ae4039b1e7dbd7bff6ff0204330ec3400b46a85d16e7"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/pp_benchmark.py",
+    "sha256": "c1218b9cb478e2be30d56cbdd17e5f6745942f2cf525481e1bbd982f9bae9bc2"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/cost_cli.py",
+    "sha256": "c2f6ce85e7fef85bc0e97838e0f1154fa0b233bafebd8aa321ca0cb0d5eaa812"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/vllm_capacity_adapter.py",
+    "sha256": "ab5db4c81adad702ad7f8a505092c55c22b238ec1d0bcc8e9c745f43e894916e"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/capacity_worker.py",
+    "sha256": "3bc52f9a0df8ba919dd55c87bf212bad2c7e9216619543e4248f1210012c6720"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/batching.py",
+    "sha256": "3f517c478b6caef62a56a8b39b750abc7fe689ef5fc4b0c7db3a0e5c6eff57a1"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/load_validation.py",
+    "sha256": "d8a0eb86f6058338f5842d7270411644b57e9e6323e252f9063a903d601bbe4f"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/profiles.py",
+    "sha256": "30ebcaf9479f56518c948246790342b555775e99ce050d27f5bacb221e1d72c1"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/serialization.py",
+    "sha256": "ae915394056d828d37cba4342415db3f582394a4d18c994a6e3745705aebec80"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/agent_adapter.py",
+    "sha256": "5101c45583ef016bb30f3b3d3d7c24521775166fc2920fed576f45e994ff2807"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/analytical_cost.py",
+    "sha256": "6206f135e37f28cdcdd661354c3b2698a68876988d2651136baba50e26033fa7"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/sequential.py",
+    "sha256": "a1a17e28b254fcce128ccc79c7200bc776107682a1470ccd61d617e351edaf97"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/agent_contract.py",
+    "sha256": "742e2014b8f74a628f9af9797f6c4e91e29f692c56b824110bc0039fddb9830d"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/short_prefill.py",
+    "sha256": "dc897591809ff996e0623ecf76e8684a796fd6bb20f6675eecf1baea2776b573"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/web.py",
+    "sha256": "72eeba9d68d677af8082793fa49724cefc5e0297d03106f304d1bac70f100f67"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/step_profile.py",
+    "sha256": "56c71f993c8f2266fd26419899f4e61c6e0d5867abdd4630ded8d22efe4a4d4b"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/performance.py",
+    "sha256": "008e5b76a68f0627b3f64a740a9f13c24bec569c1a1b5b38fb22b06a8fe39022"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/swap.py",
+    "sha256": "de5de637a8ff27ffb9aa86c47da887bec7055274984427b650daec1c0f16fc3e"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/comparison.py",
+    "sha256": "28e36b9315b8da0b657c0e147eb1e8b81bde8f87c7b89d7314263333128e3e43"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/workspace.py",
+    "sha256": "30bb96a8de08868dd959aa371decbe1d0a65c38d0ed6aa131c9240dfc206afda"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/pipeline.py",
+    "sha256": "09737d1495e8a87ad555a35e4a896fe9c05cfc8d2d0f1a99c9deaec90beedf36"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/runtime_adapter.py",
+    "sha256": "b5286d20a5e40418d46e12f5c6a173808c12fdfb2de10d867c1d71655e406520"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/dag.py",
+    "sha256": "86c5d0b4e9761e2eeed822c2dbb7a7d6bdf9fc4de6b0aa24bc02f4de11515c5a"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/__main__.py",
+    "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/cost_calibration.py",
+    "sha256": "88a40fef678de97af6750df07436476ee44711218559cab0a1dc5bd5a3bf74bd"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/step_cost_calibration.py",
+    "sha256": "66be5eee9fe01ae51f8e205f8224ff10ed1849648e3445e08c276bf3eff63a58"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/state.py",
+    "sha256": "21debcbcb4b9ae52b0b645b563f69dc53086b78794216df4367c8f8b5f8810e0"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/cost_report.py",
+    "sha256": "b2e7438967e2a56bb394bed991e7d7ecca6b380fbb60d34a32567e00e6880964"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/course_roofline.py",
+    "sha256": "f87c554fc21944c1c1e202be8f5352c5838f46f0969d1e03eaa575038d4a2ca0"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/release_adapter.py",
+    "sha256": "e01639f90696f4996b25e975ba657beaced756ae7911b120e6056345c0aeea01"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/cpu_contention.py",
+    "sha256": "86f60c69aebad1d51f86307bd0cb13281eb2fc2c422937f71fcb0763ace3fdfb"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/closed_loop_capture.py",
+    "sha256": "19895b384c2c8df2b124bb51eef67d9146a9a0a3b6bc619007e9840ae4e254aa"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/pp_benchmark_worker.py",
+    "sha256": "23530f3f732da8de6467d093e206d75b951ce5e630ede866889099f1b9428277"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/engine.py",
+    "sha256": "2d179c76db18e1884265c684a1a90cc0818c1e597126a4c2362428fa89af3017"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/rccl_adapter.py",
+    "sha256": "603c5763eebcf383b1ffb014667086e0aec1276e18e1b9d11f33184d231fbeb9"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/constraints.py",
+    "sha256": "a6b883c0b6799eb17cc9af390216f7b66668dc01d1e961e9e6e334569c3ba785"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/vllm_capture.py",
+    "sha256": "50bff73d5095aac5ffef7a9e07bc9cf07e556dc60b82d25d77fc9638ac9f8353"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/course_calibration.py",
+    "sha256": "8011fe66ccd4f27dae876dc9458bd868ac58c06fb81457c9d274a60bf4470f3f"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/rocm_steps.py",
+    "sha256": "04e5ebb588b7a8ab7c120219b93574f513a6fa259a0973bf69b05a74352fd4f5"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/load_validation_report.py",
+    "sha256": "32605941e02ae36addb4bc60142e7b8d86eaad06f01fd2416d841045babdadee"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/cli.py",
+    "sha256": "7dd79d48701736162d9809f71af13fd9a2a41f3430ea270f08a0909829e31c20"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/tpot_windows.py",
+    "sha256": "ecee46f2dd3deb0dfc6ac5f63107b1623e44b1b8950a9858b6e807812a17dd5d"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/screening.py",
+    "sha256": "02e6f17dff560d28eb77a9747426c28345c05c67a4c375b2adcfdf036bd00107"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/agent_catalog.py",
+    "sha256": "dae805646f8dda6f56fdc9306d9ab7a77f56d693d666a713f02d381a987aeb3b"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/config.py",
+    "sha256": "2326cb7d87969f707211b7e521904cf1807cec6925516dd8d59b791552a9054f"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/hardware_validation.py",
+    "sha256": "d58f1ca9ff7cce69ca70aae891d792c643abda6dc999832c952ace4cc543720f"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/placement_communication.py",
+    "sha256": "838a5155cda7fc71ad14e64266801fc32f8f78f7ce89be817333a268fdab902c"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/workspace_capture.py",
+    "sha256": "07a01ba08e20cb5eca6d101cca5a5d61afd3224c79cc7202c5ec2257224d31c6"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/agent_service.py",
+    "sha256": "e44105e019b0563b1bd85f098e35cf3efee04b8a3380b1fcad843d6bf32dac66"
+  },
+  {
+    "path": "/work/repo/mlsys_sim/qwen3.py",
+    "sha256": "ffe38d21de4025a6d6a6aa0f1fdf6a721fd3dade8f9cdbb0d3ecba703717d678"
+  },
+  {
+    "path": "/work/package_report.py",
+    "sha256": "5e70b93fbe364003eb01cd2961152def7e0c715e22282a448d6d800b420ed52e"
+  },
+  {
+    "path": "/work/merge_communication.py",
+    "sha256": "a1500e454aa290509b088305bf694de18e8ac99f2f851f35c07fabb8f032f590"
+  },
+  {
+    "path": "/work/replay_performance.py",
+    "sha256": "d1055bfd875a4ac3081ca4a169541bbb49c0591737e08afc76804e57194e9894"
+  },
+  {
+    "path": "/work/fetch_model.py",
+    "sha256": "38c0f5949a5b475494a1bfb730deb39c176acccc493233485a494bb8e1ca2676"
+  },
+  {
+    "path": "/work/extend_communication.py",
+    "sha256": "208e9bd94bc074b0345de5c9f8693168e46abab1a3be09fe28180fe36b27736f"
+  },
+  {
+    "path": "/work/refine_communication.py",
+    "sha256": "cd7cd1e3813875e77405b9f59db7fd179feb2dcb7e8cb7aa06f6de544f7f9e6d"
+  },
+  {
+    "path": "/work/stage_session.py",
+    "sha256": "9d69068c9124223e797c7a1bd39f7bd7c8a0a66fbbc697d4d58d2776d3f8c1f0"
+  },
+  {
+    "path": "/work/comm_study.py",
+    "sha256": "93ea2487ddae2f697bf8e2f22867a85838e116bd9634e0091cd26c67ad8726f2"
+  },
+  {
+    "path": "/work/comm_probe.py",
+    "sha256": "12d878ba2a60e068b151624cdb0519f3c084ca4f89e4fbe79e1770c92c9d84e1"
+  },
+  {
+    "path": "/work/package_report_final.py",
+    "sha256": "5dedcc41729318122828eeb885d5afad6ab98b5c9b2f93cdf918af4eb1bced6d"
+  },
+  {
+    "path": "/work/finalize_communication.py",
+    "sha256": "cae64ced3ffd84d6b10704864d0d558c49eec97f9055cf7dafc1f16c096d991f"
+  },
+  {
+    "path": "/work/stage_study.py",
+    "sha256": "709fee5c1c5d42f30baec9000b46ba850f974eccb3dc3e1d5b2f3765d39b58e5"
+  }
+]
