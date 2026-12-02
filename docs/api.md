@@ -155,6 +155,9 @@ machine; they are not a performance backend for the CPU simulator.
 `load_experiment(path)` reads strict JSON/TOML or optional YAML. Six top-level
 sections may reference files; references resolve relative to the experiment,
 and model references inside a referenced strategy resolve relative to that file.
+An optional [`hardware` reference](hardware-parameters.md) supplies reusable
+analytical `infra` and scalar `calibration` defaults, with explicit ordered
+device selection. It expands to the same existing inline experiment contract.
 `experiment_from_dict(mapping)` validates an inline mapping. Direct dataclass
 calls to simulation are also validated. Future output lengths remain confined
 to the replay execution oracle.

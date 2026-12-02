@@ -1,0 +1,161 @@
+{
+  "workload": [
+    {
+      "request_id": "request-0",
+      "arrival_ms": 0,
+      "input_tokens": 128,
+      "output_tokens": 8,
+      "priority": 0,
+      "timeout_ms": null,
+      "prompt_token_ids": [],
+      "cache_namespace": ""
+    },
+    {
+      "request_id": "request-1",
+      "arrival_ms": 0,
+      "input_tokens": 128,
+      "output_tokens": 8,
+      "priority": 0,
+      "timeout_ms": null,
+      "prompt_token_ids": [],
+      "cache_namespace": ""
+    },
+    {
+      "request_id": "request-2",
+      "arrival_ms": 0,
+      "input_tokens": 128,
+      "output_tokens": 8,
+      "priority": 0,
+      "timeout_ms": null,
+      "prompt_token_ids": [],
+      "cache_namespace": ""
+    },
+    {
+      "request_id": "request-3",
+      "arrival_ms": 0,
+      "input_tokens": 128,
+      "output_tokens": 8,
+      "priority": 0,
+      "timeout_ms": null,
+      "prompt_token_ids": [],
+      "cache_namespace": ""
+    },
+    {
+      "request_id": "request-4",
+      "arrival_ms": 0,
+      "input_tokens": 128,
+      "output_tokens": 8,
+      "priority": 0,
+      "timeout_ms": null,
+      "prompt_token_ids": [],
+      "cache_namespace": ""
+    },
+    {
+      "request_id": "request-5",
+      "arrival_ms": 0,
+      "input_tokens": 128,
+      "output_tokens": 8,
+      "priority": 0,
+      "timeout_ms": null,
+      "prompt_token_ids": [],
+      "cache_namespace": ""
+    },
+    {
+      "request_id": "request-6",
+      "arrival_ms": 0,
+      "input_tokens": 128,
+      "output_tokens": 8,
+      "priority": 0,
+      "timeout_ms": null,
+      "prompt_token_ids": [],
+      "cache_namespace": ""
+    },
+    {
+      "request_id": "request-7",
+      "arrival_ms": 0,
+      "input_tokens": 128,
+      "output_tokens": 8,
+      "priority": 0,
+      "timeout_ms": null,
+      "prompt_token_ids": [],
+      "cache_namespace": ""
+    }
+  ],
+  "strategy": {
+    "model": "model-qwen3-4b.json",
+    "tensor_parallel_size": 2,
+    "pipeline_parallel_size": 2,
+    "stage_layers": [],
+    "replicas": 1,
+    "scheduler": "continuous_batching",
+    "max_batch_size": 8,
+    "max_batch_tokens": 8192,
+    "preemption": "none",
+    "max_preemptions_per_request": 100,
+    "memory": {
+      "kv_block_tokens": 16,
+      "kv_pool_bytes": 2147483648,
+      "workspace_base_bytes": 1048576,
+      "workspace_bytes_per_token": 1024,
+      "graph_bytes": 0,
+      "runtime_bytes": 1048576,
+      "communication_buffer_bytes": 0,
+      "other_bytes": 0,
+      "safety_margin_bytes": 1048576,
+      "guard_blocks": 0,
+      "cpu_swap_bytes": 0,
+      "swap_d2h_bandwidth_gbps": 12.0,
+      "swap_h2d_bandwidth_gbps": 12.0,
+      "swap_latency_us": 10.0
+    },
+    "pipeline_microbatch_size": 8,
+    "pipeline_max_inflight_microbatches": 1,
+    "pipeline_feedback_latency_us": 0.0,
+    "pipeline_p2p": true,
+    "pipeline_transport": "vllm_native",
+    "pipeline_transport_max_tokens": 8192,
+    "swap_fallback": "none",
+    "prefix_cache": false,
+    "prefix_cache_max_blocks": 128,
+    "chunked_prefill": false,
+    "prefill_chunk_tokens": 512,
+    "mixed_batching": true,
+    "replica_routing": "least_loaded"
+  },
+  "calibration": {
+    "replica_profile_paths": [],
+    "runtime_name": "vllm",
+    "runtime_version": "0.29.1.dev0+g98dff2a81.d20261002",
+    "driver_version": "6.16.13",
+    "rocm_version": "10.1.0",
+    "rccl_version": "2.30.7",
+    "runtime_config_sha256": "6ab8b26f8dc98cccee9a612fc3b609e895fa8574b783d8a4bb4dffcc725da605",
+    "replica_native_pp_communication_profile_paths": [],
+    "replica_workspace_profile_paths": []
+  },
+  "evaluation": {
+    "ttft_sla_ms": null,
+    "tpot_sla_ms": null,
+    "measurement_window_ms": null,
+    "drain": true,
+    "max_drain_ms": null
+  },
+  "execution": {
+    "seed": 42,
+    "max_simulated_ms": 180000.0,
+    "max_events": 1000000,
+    "detailed_events": true,
+    "initial_state": "empty_cache",
+    "warmup": []
+  },
+  "schema_version": 1,
+  "hardware": {
+    "path": "hardware/w7900d.json",
+    "device_ids": [
+      "wx-w7900d-gpu0",
+      "wx-w7900d-gpu1",
+      "wx-w7900d-gpu2",
+      "wx-w7900d-gpu3"
+    ]
+  }
+}

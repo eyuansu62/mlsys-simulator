@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "kind": "analytical_hardware_parameters",
+  "hardware_id": "w7900d-original-main-parameters",
+  "infra": {
+    "devices": [
+      {
+        "id": "wx-w7900d-gpu0",
+        "memory_bytes": 51522830336,
+        "compute_tflops": 61.3,
+        "memory_bandwidth_gbps": 864,
+        "name": "AMD Radeon Pro W7900D"
+      },
+      {
+        "id": "wx-w7900d-gpu1",
+        "memory_bytes": 51522830336,
+        "compute_tflops": 61.3,
+        "memory_bandwidth_gbps": 864,
+        "name": "AMD Radeon Pro W7900D"
+      },
+      {
+        "id": "wx-w7900d-gpu2",
+        "memory_bytes": 51522830336,
+        "compute_tflops": 61.3,
+        "memory_bandwidth_gbps": 864,
+        "name": "AMD Radeon Pro W7900D"
+      },
+      {
+        "id": "wx-w7900d-gpu3",
+        "memory_bytes": 51522830336,
+        "compute_tflops": 61.3,
+        "memory_bandwidth_gbps": 864,
+        "name": "AMD Radeon Pro W7900D"
+      },
+      {
+        "id": "wx-w7900d-gpu4",
+        "memory_bytes": 51522830336,
+        "compute_tflops": 61.3,
+        "memory_bandwidth_gbps": 864,
+        "name": "AMD Radeon Pro W7900D"
+      },
+      {
+        "id": "wx-w7900d-gpu5",
+        "memory_bytes": 51522830336,
+        "compute_tflops": 61.3,
+        "memory_bandwidth_gbps": 864,
+        "name": "AMD Radeon Pro W7900D"
+      },
+      {
+        "id": "wx-w7900d-gpu6",
+        "memory_bytes": 51522830336,
+        "compute_tflops": 61.3,
+        "memory_bandwidth_gbps": 864,
+        "name": "AMD Radeon Pro W7900D"
+      },
+      {
+        "id": "wx-w7900d-gpu7",
+        "memory_bytes": 51522830336,
+        "compute_tflops": 61.3,
+        "memory_bandwidth_gbps": 864,
+        "name": "AMD Radeon Pro W7900D"
+      }
+    ],
+    "link_bandwidth_gbps": 20.0,
+    "link_latency_us": 5.0,
+    "topology": "wx-w7900d-pcie4x16-dual-numa"
+  },
+  "calibration": {
+    "backend": "analytical",
+    "compute_efficiency": 0.5,
+    "bandwidth_efficiency": 0.5,
+    "launch_overhead_us": 2.0,
+    "framework_overhead_us": 5.0,
+    "profile_version": "uncalibrated-v1"
+  },
+  "metadata": {
+    "status": "original_main_parameters_for_same_hardware",
+    "model": "Original main ring communication and serialized macro roofline equations",
+    "units": {
+      "link_bandwidth_gbps": "GB/s (decimal bytes, despite the field suffix)",
+      "memory_bandwidth_gbps": "GB/s",
+      "link_latency_us": "microseconds",
+      "compute_tflops": "TFLOP/s"
+    },
+    "fit_sha256": "12b882ca4423344bdfe3551699e4474c70c485e6e8c26ab97c509038cb9c5ec7",
+    "observations_sha256": "5e13b15dd67014b1652425479a0162200fb28e96e00815e3577b7fed08142bba",
+    "base_commit": "557a77598b679d73769b4b3fdbe6994cf6642ebd",
+    "validation_report": "../results/validation.json",
+    "acquired_model": "Qwen3-4B BF16",
+    "acquisition": "2026-11-28, eager synchronous MRv1",
+    "communication_runtime": {
+      "driver_version": "6.16.13",
+      "rccl_version": "2.30.7",
+      "rocm_version": "10.1.0",
+      "torch_version": "2.13.0+rocm10.1.0",
+      "hip_version": "7.16.26385",
+      "rccl_library_sha256": [
+        "77d5f37cc04837d93094a1c93487ec1c2ddbb294f8c94e3392a8e469af08b0cb"
+      ]
+    },
+    "limitations": [
+      "Single-model retrospective fit, no cross-model validation",
+      "Shared latency/bandwidth cannot represent all primitives and placements",
+      "Launch/framework values are effective fit coefficients, not physical measurements",
+      "Compute efficiency hit its upper bound; overheads hit their lower bounds",
+      "TP4 validation stage MAPE remains about 47%; not a universally accurate model"
+    ]
+  }
+}
