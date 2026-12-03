@@ -1,0 +1,70 @@
+{
+ "rows": [
+  {
+   "phase": "prefill",
+   "shape": "S=128",
+   "nominal_ms": 44.268193645714284,
+   "default_ms": 88.90538729142857,
+   "calibrated_ms": 65.06078504025933,
+   "measured_ms": 67.9089529439807,
+   "cal_over_meas": 0.9580590219662072,
+   "default_over_meas": 1.3091850696736291,
+   "nom_over_meas": 0.6518756618472958
+  },
+  {
+   "phase": "prefill",
+   "shape": "S=512",
+   "nominal_ms": 167.38502202514286,
+   "default_ms": 335.1390440502857,
+   "calibrated_ms": 179.9491220605266,
+   "measured_ms": 159.02436641044915,
+   "cal_over_meas": 1.131582072121386,
+   "default_over_meas": 2.1074697646351663,
+   "nom_over_meas": 1.0525746827571976
+  },
+  {
+   "phase": "prefill",
+   "shape": "S=2048",
+   "nominal_ms": 697.0770831359999,
+   "default_ms": 1394.5231662719998,
+   "calibrated_ms": 674.239308340475,
+   "measured_ms": 680.3641584701836,
+   "cal_over_meas": 0.990997688438673,
+   "default_over_meas": 2.0496717072921964,
+   "nom_over_meas": 1.0245646753400353
+  },
+  {
+   "phase": "decode",
+   "shape": "B=1,C=1024",
+   "nominal_ms": 39.04661577142857,
+   "default_ms": 78.46223154285715,
+   "calibrated_ms": 41.44406316831435,
+   "measured_ms": 37.698129657655954,
+   "cal_over_meas": 1.09936656127707,
+   "default_over_meas": 2.0813295581342612,
+   "nom_over_meas": 1.0357706370586148
+  },
+  {
+   "phase": "decode",
+   "shape": "B=4,C=1024",
+   "nominal_ms": 41.26406948571429,
+   "default_ms": 82.89713897142857,
+   "calibrated_ms": 43.79766769951462,
+   "measured_ms": 40.24137742817402,
+   "cal_over_meas": 1.0883739697451498,
+   "default_over_meas": 2.059997551510008,
+   "nom_over_meas": 1.0254139426356776
+  },
+  {
+   "phase": "decode",
+   "shape": "B=16,C=1024",
+   "nominal_ms": 50.133884342857144,
+   "default_ms": 100.63676868571429,
+   "calibrated_ms": 53.21208582431572,
+   "measured_ms": 56.89120385795832,
+   "cal_over_meas": 0.9353306348934303,
+   "default_over_meas": 1.7689337166599006,
+   "nom_over_meas": 0.8812238262355576
+  }
+ ]
+}

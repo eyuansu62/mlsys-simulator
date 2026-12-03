@@ -1,0 +1,13 @@
+device: AMD Radeon 8060S Graphics
+gcn arch: gfx1151
+total_global_mem_bytes: 125829120000 (117.19 GiB)
+num_cu: 20, clock_rate_khz: 2900, memory_clock_khz: 1000, mem_bus_width: 256
+l2_cache_kb: 2048
+gemm_fp32 n=2048 TFLOPS: 3.21 (best of 10)
+gemm_fp16 n=2048 TFLOPS: 40.13 (best of 10)
+gemm_fp32 n=4096 TFLOPS: 3.15 (best of 10)
+gemm_fp16 n=4096 TFLOPS: 30.44 (best of 10)
+gemm_fp32 n=8192 TFLOPS: 1.93 (best of 10)
+gemm_fp16 n=8192 TFLOPS: 25.18 (best of 10)
+gemm_fp32 n=16384 TFLOPS: 1.09 (best of 10)
+gemm_fp16 n=16384 TFLOPS: 16.26 (best of 10)

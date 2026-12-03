@@ -1,0 +1,111 @@
+{
+  "device": {
+    "id": "gpu0",
+    "name": "Ryzen AI MAX+ 395 (gfx1151, 20 CU, unified LPDDR5X)",
+    "memory_bytes": 125829120000,
+    "compute_tflops": 24.0,
+    "memory_bandwidth_gbps": 210.0
+  },
+  "rows": [
+    {
+      "phase": "decode",
+      "batch": 1,
+      "context": 1024,
+      "nominal_ms": 39.04661577142857,
+      "default_ms": 78.46223154285715,
+      "meas_tpot_ms": 36.90822777066996,
+      "meas_agg_tok_s": 26.929652786085267,
+      "meas_over_nominal": 0.9452349977453532
+    },
+    {
+      "phase": "decode",
+      "batch": 2,
+      "context": 1024,
+      "nominal_ms": 39.78576700952381,
+      "default_ms": 79.94053401904762,
+      "meas_tpot_ms": 37.00763680128835,
+      "meas_agg_tok_s": 52.427989842519175,
+      "meas_over_nominal": 0.9301727623456288
+    },
+    {
+      "phase": "decode",
+      "batch": 4,
+      "context": 1024,
+      "nominal_ms": 41.26406948571429,
+      "default_ms": 82.89713897142857,
+      "meas_tpot_ms": 37.446162049240606,
+      "meas_agg_tok_s": 104.65566579417006,
+      "meas_over_nominal": 0.9074762260713173
+    },
+    {
+      "phase": "decode",
+      "batch": 8,
+      "context": 1024,
+      "nominal_ms": 44.22067443809524,
+      "default_ms": 88.81034887619047,
+      "meas_tpot_ms": 41.89565095603172,
+      "meas_agg_tok_s": 186.57985135196375,
+      "meas_over_nominal": 0.9474222518854087
+    },
+    {
+      "phase": "decode",
+      "batch": 16,
+      "context": 1024,
+      "nominal_ms": 50.133884342857144,
+      "default_ms": 100.63676868571429,
+      "meas_tpot_ms": 44.8791340530179,
+      "meas_agg_tok_s": 343.7456130187229,
+      "meas_over_nominal": 0.8951856541994054
+    },
+    {
+      "phase": "decode",
+      "batch": 32,
+      "context": 1024,
+      "nominal_ms": 61.96030415238096,
+      "default_ms": 124.28960830476191,
+      "meas_tpot_ms": 52.46497754602946,
+      "meas_agg_tok_s": 580.5522388581356,
+      "meas_over_nominal": 0.8467514526236131
+    },
+    {
+      "phase": "prefill",
+      "batch": 1,
+      "query": 191,
+      "nominal_ms": 64.23244580571428,
+      "default_ms": 128.83389161142858,
+      "meas_ttft_ms": 105.05785886198282,
+      "meas_over_nominal": 1.6355886428449937,
+      "implied_tflops": 14.544366471501883
+    },
+    {
+      "phase": "prefill",
+      "batch": 1,
+      "query": 799,
+      "nominal_ms": 261.9526385371429,
+      "default_ms": 524.2742770742857,
+      "meas_ttft_ms": 180.90025195851922,
+      "meas_over_nominal": 0.6905838130462998,
+      "implied_tflops": 35.33438970259532
+    },
+    {
+      "phase": "prefill",
+      "batch": 1,
+      "query": 3231,
+      "nominal_ms": 1144.561826816,
+      "default_ms": 2289.492653632,
+      "meas_ttft_ms": 891.1029761657119,
+      "meas_over_nominal": 0.7785538144711914,
+      "implied_tflops": 29.006748592873333
+    },
+    {
+      "phase": "prefill",
+      "batch": 1,
+      "query": 6461,
+      "nominal_ms": 2541.503293878857,
+      "default_ms": 5083.375587757714,
+      "meas_ttft_ms": 1561.0115639865398,
+      "meas_over_nominal": 0.6142079641392535,
+      "implied_tflops": 33.11186232855203
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+=== sample 1796268199 ===
+        GFX_ACTIVITY: 63 %
+        APU_AVERAGE_GFX_ACTIVITY: 63 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [1 %, 31 %, 2 %, 0 %, 0 %, 0 %, 0 %, 17 %, 3 %, 0 %, 3 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 18455 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2695 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 67 W
+        APU_AVERAGE_SOCKET_POWER: 67.09 W
+        APU_AVERAGE_GFX_POWER: 36.61 W
+        APU_AVERAGE_CORE_POWER: [0.18 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 2.73 W, 5.25 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268205 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [0 %, 4 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 10 %, 1 %, 0 %, 1 %, 0 %, 3 %, 3 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 57058 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2936 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 90 W
+        APU_AVERAGE_SOCKET_POWER: 90.38 W
+        APU_AVERAGE_GFX_POWER: 29.17 W
+        APU_AVERAGE_CORE_POWER: [0.02 W, 0.27 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.02 W, 4.09 W, 0.01 W, 0.02 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268210 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [1 %, 5 %, 0 %, 0 %, 0 %, 0 %, 0 %, 32 %, 0 %, 0 %, 1 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54411 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2876 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 85.05 W
+        APU_AVERAGE_GFX_POWER: 28.49 W
+        APU_AVERAGE_CORE_POWER: [0.0 W, 0.1 W, 0.01 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.61 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268215 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [3 %, 5 %, 2 %, 0 %, 0 %, 0 %, 0 %, 26 %, 0 %, 0 %, 2 %, 1 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 56347 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2871 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.99 W
+        APU_AVERAGE_GFX_POWER: 28.58 W
+        APU_AVERAGE_CORE_POWER: [0.0 W, 0.1 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.6 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268221 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [3 %, 5 %, 0 %, 0 %, 0 %, 0 %, 0 %, 22 %, 5 %, 0 %, 1 %, 0 %, 1 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54170 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2885 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.99 W
+        APU_AVERAGE_GFX_POWER: 28.61 W
+        APU_AVERAGE_CORE_POWER: [0.0 W, 0.1 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.66 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268226 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [3 %, 5 %, 5 %, 0 %, 5 %, 0 %, 0 %, 18 %, 1 %, 0 %, 1 %, 0 %, 1 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54333 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2864 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.99 W
+        APU_AVERAGE_GFX_POWER: 28.68 W
+        APU_AVERAGE_CORE_POWER: [0.1 W, 0.11 W, 0.01 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.69 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268231 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [2 %, 5 %, 0 %, 0 %, 0 %, 0 %, 0 %, 29 %, 0 %, 0 %, 3 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54370 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2862 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.98 W
+        APU_AVERAGE_GFX_POWER: 28.86 W
+        APU_AVERAGE_CORE_POWER: [0.01 W, 0.11 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.63 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268237 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [0 %, 5 %, 0 %, 0 %, 0 %, 0 %, 0 %, 21 %, 9 %, 0 %, 0 %, 0 %, 0 %, 1 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54126 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2880 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 85.0 W
+        APU_AVERAGE_GFX_POWER: 28.72 W
+        APU_AVERAGE_CORE_POWER: [0.01 W, 0.11 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.63 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268242 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [1 %, 5 %, 5 %, 0 %, 2 %, 1 %, 0 %, 23 %, 1 %, 0 %, 0 %, 0 %, 0 %, 1 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54424 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2872 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.97 W
+        APU_AVERAGE_GFX_POWER: 28.92 W
+        APU_AVERAGE_CORE_POWER: [0.01 W, 0.11 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.62 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268248 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [3 %, 5 %, 5 %, 0 %, 0 %, 0 %, 0 %, 23 %, 2 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54281 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2863 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 85.02 W
+        APU_AVERAGE_GFX_POWER: 28.95 W
+        APU_AVERAGE_CORE_POWER: [0.01 W, 0.11 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.62 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268253 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [3 %, 5 %, 3 %, 0 %, 0 %, 0 %, 0 %, 17 %, 9 %, 0 %, 0 %, 0 %, 0 %, 0 %, 1 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54390 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2869 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.97 W
+        APU_AVERAGE_GFX_POWER: 28.81 W
+        APU_AVERAGE_CORE_POWER: [0.0 W, 0.11 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.65 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268259 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [3 %, 5 %, 2 %, 0 %, 0 %, 0 %, 0 %, 25 %, 2 %, 0 %, 0 %, 0 %, 0 %, 0 %, 1 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 53826 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2865 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 85.02 W
+        APU_AVERAGE_GFX_POWER: 28.97 W
+        APU_AVERAGE_CORE_POWER: [0.0 W, 0.11 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.63 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268264 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [2 %, 5 %, 4 %, 0 %, 0 %, 0 %, 0 %, 10 %, 9 %, 1 %, 0 %, 0 %, 0 %, 0 %, 0 %, 5 %]
+        APU_AVERAGE_DRAM_READS: 55327 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2897 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.98 W
+        APU_AVERAGE_GFX_POWER: 28.81 W
+        APU_AVERAGE_CORE_POWER: [0.0 W, 0.11 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.67 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268269 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [1 %, 6 %, 0 %, 0 %, 0 %, 0 %, 0 %, 24 %, 5 %, 0 %, 1 %, 0 %, 0 %, 0 %, 0 %, 1 %]
+        APU_AVERAGE_DRAM_READS: 54338 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2864 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 85.03 W
+        APU_AVERAGE_GFX_POWER: 30.97 W
+        APU_AVERAGE_CORE_POWER: [0.01 W, 0.12 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.0 W, 0.62 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268275 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [3 %, 6 %, 5 %, 0 %, 0 %, 0 %, 0 %, 17 %, 5 %, 0 %, 2 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 55845 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2868 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.96 W
+        APU_AVERAGE_GFX_POWER: 35.93 W
+        APU_AVERAGE_CORE_POWER: [0.01 W, 0.11 W, 0.0 W, 0.01 W, 0.0 W, 0.01 W, 0.0 W, 0.68 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268280 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [1 %, 28 %, 0 %, 0 %, 0 %, 0 %, 0 %, 2 %, 5 %, 0 %, 0 %, 0 %, 0 %, 2 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54215 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2863 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.95 W
+        APU_AVERAGE_GFX_POWER: 33.78 W
+        APU_AVERAGE_CORE_POWER: [0.01 W, 0.63 W, 0.0 W, 0.01 W, 0.0 W, 0.0 W, 0.0 W, 0.11 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268286 ===
+        GFX_ACTIVITY: 100 %
+        APU_AVERAGE_GFX_ACTIVITY: 100 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [3 %, 28 %, 0 %, 0 %, 0 %, 0 %, 0 %, 5 %, 2 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 54406 MB/s
+        APU_AVERAGE_DRAM_WRITES: 2843 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 85 W
+        APU_AVERAGE_SOCKET_POWER: 84.99 W
+        APU_AVERAGE_GFX_POWER: 28.9 W
+        APU_AVERAGE_CORE_POWER: [0.0 W, 0.66 W, 0.0 W, 0.01 W, 0.0 W, 0.0 W, 0.0 W, 0.11 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W
+=== sample 1796268291 ===
+        GFX_ACTIVITY: 50 %
+        APU_AVERAGE_GFX_ACTIVITY: 50 %
+        APU_AVERAGE_VCN_ACTIVITY: 0 %
+        APU_AVERAGE_IPU_ACTIVITY: [0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_CORE_C0_ACTIVITY: [1 %, 1 %, 0 %, 0 %, 0 %, 3 %, 0 %, 18 %, 1 %, 0 %, 0 %, 1 %, 0 %, 0 %, 0 %, 0 %]
+        APU_AVERAGE_DRAM_READS: 27021 MB/s
+        APU_AVERAGE_DRAM_WRITES: 1461 MB/s
+        APU_AVERAGE_IPU_READS: 0 MB/s
+        APU_AVERAGE_IPU_WRITES: 0 MB/s
+        SOCKET_POWER: 47 W
+        APU_AVERAGE_SOCKET_POWER: 46.77 W
+        APU_AVERAGE_GFX_POWER: 15.04 W
+        APU_AVERAGE_CORE_POWER: [0.02 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 0.01 W, 3.08 W, 0.02 W, 0.02 W, 0.02 W, 0.02 W, 0.02 W, 0.02 W, 0.02 W, 0.02 W]
+        APU_AVERAGE_IPU_POWER: 0.0 W

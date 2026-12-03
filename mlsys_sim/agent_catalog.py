@@ -1,7 +1,8 @@
-"""Versioned, explicit identities for the Agent service's first supported domain.
+"""Versioned, explicit identities for the Agent service's supported domain.
 
 This catalog copies already-shipped course geometry and nominal hardware
-declarations. It neither discovers physical devices nor invents aliases from a
+declarations, plus the measured Ryzen AI MAX+ 395 edge device added in
+catalog v2. It neither discovers physical devices nor invents aliases from a
 parameter count. Changing a declaration or support policy requires a new
 catalog version.
 """
@@ -12,7 +13,16 @@ from .qwen3 import model_from_qwen3_config
 from .schema import DeviceSpec, ModelSpec, SimulationError
 
 
-CATALOG_VERSION = "mlsys-agent-catalog-v1"
+# Published catalog versions in order. v2 is a strict superset of v1: it adds
+# the measured ryzen-ai-max-395 edge device and changes nothing about v1
+# semantics, so v1 requests (including frozen protocol evidence) keep
+# resolving identically. A request's catalog_version selects the device
+# domain of that version; it is a lineage declaration, not a negotiation.
+_CATALOG_VERSIONS = (
+    ("mlsys-agent-catalog-v1", 1),
+    ("mlsys-agent-catalog-v2", 2),
+)
+CATALOG_VERSION = "mlsys-agent-catalog-v2"
 MODEL_REVISION = "course-7df2dae493eb-geometry"
 MAX_CONTEXT_TOKENS = 40960
 MAX_REPLICAS_PER_DEPLOYMENT = 16
@@ -21,18 +31,45 @@ _MODEL_SOURCE = ("https://github.com/amdjiahangpan/hello-mlsys/blob/"
                  + _COURSE_COMMIT + "/docs/part0-intro/chapter0/index.md")
 _HARDWARE_SOURCE = ("https://github.com/amdjiahangpan/hello-mlsys/blob/"
                     + _COURSE_COMMIT + "/docs/part1-modeling/chapter1/index.md")
+_RYZEN395_PHASE0_SOURCE = "docs/ryzen-ai-max-395-20261202/phase0/README.md"
 _GEOMETRIES = (
     ("qwen3-0.6b", "Qwen3-0.6B", 28, 1024, 3072, 16, 8),
     ("qwen3-1.7b", "Qwen3-1.7B", 28, 2048, 6144, 16, 8),
     ("qwen3-4b", "Qwen3-4B", 36, 2560, 9728, 32, 8),
 )
 
+# (hardware_id, display name, memory_bytes, compute_tflops, memory_bandwidth_gbps,
+#  evidence, source, introduced_version). Order is part of the published
+# catalog: rx9070xt stays hardware[0] for v1 compatibility, and measured
+# devices carry their measurement provenance instead of a nominal
+# declaration. The device domain of version N is _HARDWARE[:N].
+# The Ryzen AI MAX+ 395 rates are the 2026-12-02 phase-0 microbenchmarks on
+# a 20-CU gfx1151 unit: 117.19 GiB iGPU-visible GTT over 128 GiB unified
+# LPDDR5X, 210 GB/s device-to-device copy, 24 TFLOPS sustained FP16.
+_HARDWARE = (
+    ("rx9070xt", "RX9070XT · course nominal", 16 * 1024**3, 195.0, 640.0,
+     "course_nominal",
+     {"kind": "course_nominal", "reference": _HARDWARE_SOURCE,
+      "capacity_declaration": "Existing single-GPU Web preset: 16 GiB"},
+     1),
+    ("ryzen-ai-max-395", "Ryzen AI MAX+ 395 (gfx1151, 20 CU, unified LPDDR5X)",
+     125829120000, 24.0, 210.0,
+     "measured_phase0_20261202",
+     {"kind": "phase0_microbenchmark", "reference": _RYZEN395_PHASE0_SOURCE,
+      "capacity_declaration": "amdgpu GTT 120000 MiB (117.19 GiB) visible to the iGPU"},
+     2),
+)
+
 
 def validate_agent_catalog_version(version: str) -> None:
-    """Require the published catalog version rather than a negotiation label."""
-    if not isinstance(version, str) or version != CATALOG_VERSION:
+    """Accept a published catalog version rather than a negotiation label.
+
+    Every published version remains valid: superseded versions keep their
+    original device domain instead of silently changing meaning.
+    """
+    if not isinstance(version, str) or version not in {name for name, _ in _CATALOG_VERSIONS}:
         raise SimulationError("CATALOG_VERSION_MISMATCH",
-                              f"catalog_version must be {CATALOG_VERSION!r}")
+                              f"catalog_version must be one of {[name for name, _ in _CATALOG_VERSIONS]}")
 
 
 def _model(model_id: str) -> ModelSpec:
@@ -67,16 +104,32 @@ def resolve_agent_model(model_id: str, weight_precision: str, kv_precision: str,
     return model
 
 
-def resolve_agent_device(hardware_id: str, device_id: str) -> DeviceSpec:
-    """Resolve a declared device without changing its true catalog capacity."""
-    if hardware_id != "rx9070xt":
+def resolve_agent_device(hardware_id: str, device_id: str,
+                         catalog_version: str | None = None) -> DeviceSpec:
+    """Resolve a declared device without changing its true catalog capacity.
+
+    ``catalog_version`` selects the device domain of that published version;
+    a device introduced later than the declared version is unknown to it.
+    Without a version, the current catalog applies.
+    """
+    if catalog_version is None:
+        domain = _HARDWARE
+    else:
+        try:
+            version_index = next(index for name, index in _CATALOG_VERSIONS if name == catalog_version)
+        except StopIteration:
+            raise SimulationError("CATALOG_VERSION_MISMATCH",
+                                  f"catalog_version must be one of {[name for name, _ in _CATALOG_VERSIONS]}")
+        domain = _HARDWARE[:version_index]
+    declaration = next((row for row in domain if row[0] == hardware_id), None)
+    if declaration is None:
         raise SimulationError("UNKNOWN_HARDWARE_ID", "infra device hardware must name a published catalog device")
     if (not isinstance(device_id, str) or not device_id.strip() or device_id != device_id.strip()
             or len(device_id) > 256 or any(ord(char) < 32 for char in device_id)):
         raise SimulationError("INVALID_DEVICE_ID", "infra device ID must be bounded nonempty text")
-    return DeviceSpec(id=device_id, name="RX9070XT · course nominal",
-                      memory_bytes=16 * 1024**3, compute_tflops=195.0,
-                      memory_bandwidth_gbps=640.0)
+    _, name, memory_bytes, compute_tflops, memory_bandwidth_gbps, *_ = declaration
+    return DeviceSpec(id=device_id, name=name, memory_bytes=memory_bytes,
+                      compute_tflops=compute_tflops, memory_bandwidth_gbps=memory_bandwidth_gbps)
 
 
 def get_agent_catalog() -> dict:
@@ -93,20 +146,18 @@ def get_agent_catalog() -> dict:
             "source": {"kind": "course_geometry", "reference": _MODEL_SOURCE,
                        "shipped_declaration": "examples/course/chapter1.plan.json"},
         })
-    device = resolve_agent_device("rx9070xt", "catalog-device")
     return {
-        "schema": "mlsys.agent.catalog.v1", "catalog_version": CATALOG_VERSION,
+        "schema": "mlsys.agent.catalog.v2", "catalog_version": CATALOG_VERSION,
         "evidence_level": "simulated", "hardware_validated": False,
         "calibration": {"kind": "uncalibrated", "version": "agent-analytical-v1", "in_domain": None,
                         "assumptions": ["Model geometry and device rates are declared inputs, not GPU measurements.",
                                         "No measured Profile or inter-device communication topology is selected."]},
         "models": models,
-        "hardware": [{"id": "rx9070xt", "name": "RX9070XT · course nominal",
-                      "capacity_bytes": device.memory_bytes, "compute_tflops": device.compute_tflops,
-                      "memory_bandwidth_gbps": device.memory_bandwidth_gbps,
-                      "evidence": "course_nominal",
-                      "source": {"kind": "course_nominal", "reference": _HARDWARE_SOURCE,
-                                 "capacity_declaration": "Existing single-GPU Web preset: 16 GiB"}}],
+        "hardware": [{"id": hardware_id, "name": name, "capacity_bytes": memory_bytes,
+                      "compute_tflops": compute_tflops, "memory_bandwidth_gbps": bandwidth,
+                      "evidence": evidence, "source": source, "catalog_version": f"mlsys-agent-catalog-v{introduced}"}
+                     for hardware_id, name, memory_bytes, compute_tflops, bandwidth, evidence, source, introduced
+                     in _HARDWARE],
         "communication": None,
         "unsupported_fields": {
             "communication": "No confirmed link topology or communication Profile is supplied; TP degree >1 "

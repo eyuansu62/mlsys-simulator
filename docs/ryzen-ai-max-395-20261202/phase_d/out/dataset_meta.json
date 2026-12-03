@@ -1,0 +1,39 @@
+{
+ "run_context": {
+  "environment": {
+   "vllm": "0.29.1.dev0+g98dff2a81.d20261002",
+   "torch": "2.13.0+rocm10.1.0",
+   "python": "3.14.8",
+   "device": "AMD Radeon 8060S Graphics"
+  },
+  "engine": {
+   "compilation_mode": "3",
+   "cudagraph_mode": "FULL_AND_PIECEWISE",
+   "async_scheduling": true,
+   "tensor_parallel_size": 1
+  },
+  "llm_kwargs": {
+   "max_num_batched_tokens": 16384,
+   "max_num_seqs": 64,
+   "gpu_memory_utilization": 0.9,
+   "enforce_eager": false,
+   "dtype": "bfloat16",
+   "enable_prefix_caching": false
+  }
+ },
+ "source": {
+  "kind": "measured",
+  "device_id": "gpu0",
+  "device_name": "Ryzen AI MAX+ 395 (gfx1151, 20 CU, unified LPDDR5X)",
+  "vllm": "0.29.1.dev0+g98dff2a81.d20261002",
+  "torch": "2.13.0+rocm10.1.0",
+  "study": "Ryzen AI MAX+ 395 iGPU step-hook wall collection (Phase D 20261203)"
+ },
+ "domain": {
+  "identity_sha256": "2248a10cff6d5e439693792c0fd0c42ba781adfdb6a5c330723afd59e634b5bf",
+  "execution_mode": "graph_full_and_piecewise_configured",
+  "attention_backend": "ROCM_ATTN",
+  "timing_boundary": "ryzen395_step_hook_wall_v1"
+ },
+ "identity_sha256": "2248a10cff6d5e439693792c0fd0c42ba781adfdb6a5c330723afd59e634b5bf"
+}

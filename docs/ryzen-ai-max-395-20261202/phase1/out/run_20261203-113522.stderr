@@ -1,0 +1,13 @@
+model=/models/qwen3-4b
+[A] TTFT vs prompt length (concurrency=1, max_tokens=1)
+    prompt~  128 actual=  191 ttft=0.105s
+    prompt~  512 actual=  799 ttft=0.181s
+    prompt~ 2048 actual= 3231 ttft=0.891s
+    prompt~ 4096 actual= 6461 ttft=1.561s
+[B] Decode TPOT vs concurrency (prompt~512, max_tokens=128)
+    C=  1 ok=1/1 agg=26.9 tok/s tpot=36.9ms
+    C=  2 ok=2/2 agg=52.4 tok/s tpot=37.0ms
+    C=  4 ok=4/4 agg=104.7 tok/s tpot=37.4ms
+    C=  8 ok=8/8 agg=186.6 tok/s tpot=41.9ms
+    C= 16 ok=16/16 agg=343.7 tok/s tpot=44.9ms
+    C= 32 ok=32/32 agg=580.6 tok/s tpot=52.5ms

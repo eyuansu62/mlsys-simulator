@@ -1,0 +1,6 @@
+device: AMD Radeon 8060S Graphics
+gcn arch: gfx1151
+total_global_mem_bytes: 125829120000 (117.19 GiB)
+num_cu: 20, clock_rate_khz: 2900, memory_clock_khz: 1000, mem_bus_width: 256
+l2_cache_kb: 2048
+sustained gemm_fp16 n=8192: 23.61 TFLOPS over 90.0 s (1933 ops, 0.0466 s/op)

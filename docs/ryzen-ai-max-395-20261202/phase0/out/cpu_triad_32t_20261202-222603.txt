@@ -1,0 +1,1 @@
+triad_best GB/s: 106.18 (threads=32, N=200000000, passes=20)

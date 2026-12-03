@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Agent catalog v2 adds the measured `ryzen-ai-max-395` edge device (gfx1151,
+  20 CU, 117.19 GiB iGPU-visible GTT over 128 GiB unified LPDDR5X, 210 GB/s
+  D2D, 24 TFLOPS sustained FP16; phase-0 microbenchmarks in
+  `docs/ryzen-ai-max-395-20261202/`). A request's `catalog_version` selects
+  that version's device domain: v2 is a strict superset of v1, so superseded
+  published versions stay valid and frozen v1 protocol evidence keeps
+  resolving unchanged. The Web hardware presets gain the same measured 395
+  entry next to the course nominal RX9070XT.
 - Portable CPU domain-gap analysis and an exclusive local-draft freezer with
   required output/study IDs, bounded smoke options and complete prediction
   payloads. New drafts do not regenerate historical byte commitments.
