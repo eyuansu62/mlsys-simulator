@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add a Web hardware preset for the measured Ryzen AI MAX+ 395 (gfx1151, 20 CU,
+  117.19 GiB iGPU-visible GTT, 210 GB/s D2D, 24 TFLOPS sustained FP16). The
+  course-nominal RX9070XT/teaching presets remain unchanged.
 - Portable CPU domain-gap analysis and an exclusive local-draft freezer with
   required output/study IDs, bounded smoke options and complete prediction
   payloads. New drafts do not regenerate historical byte commitments.
