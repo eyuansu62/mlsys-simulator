@@ -46,7 +46,10 @@ _GEOMETRIES = (
 # The Ryzen AI MAX+ 395 rates are the 2026-12-02 phase-0 microbenchmarks on
 # a 20-CU gfx1151 unit: 117.19 GiB iGPU-visible GTT over 128 GiB unified
 # LPDDR5X, 210 GB/s device-to-device copy, 24 TFLOPS sustained FP16.
-_HARDWARE = (
+# Explicitly an open-ended homogeneous tuple: a bare literal would let mypy
+# infer a fixed 2-tuple, making the _HARDWARE[:n] version-domain slice
+# (tuple[T, ...]) an incompatible reassignment in resolve_agent_device.
+_HARDWARE: tuple[tuple[str, str, int, float, float, str, dict[str, str], int], ...] = (
     ("rx9070xt", "RX9070XT · course nominal", 16 * 1024**3, 195.0, 640.0,
      "course_nominal",
      {"kind": "course_nominal", "reference": _HARDWARE_SOURCE,
