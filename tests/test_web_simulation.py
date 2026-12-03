@@ -32,6 +32,18 @@ class WebSimulationTests(unittest.TestCase):
         self.assertEqual(presets()["models"][0]["model"]["hidden_size"], 1024)
         self.assertEqual(presets()["precisions"]["kv"][0]["bytes"], 2.0)
 
+    def test_ryzen_ai_max_395_preset_is_measured_and_runnable(self):
+        preset = next(item for item in presets()["hardware"] if item["id"] == "ryzen-ai-max-395")
+        self.assertEqual(preset["label"], "Ryzen AI MAX+ 395 · 端侧实测参数 (gfx1151, 20 CU, 统一内存)")
+        self.assertEqual(preset["memory_gib"], 117.19)
+        self.assertEqual(preset["compute_tflops"], 24)
+        self.assertEqual(preset["bandwidth_gbps"], 210)
+        payload = self.configuration()
+        payload["hardware"] = {key: preset[key] for key in presets()["defaults"]["hardware"]}
+        response = run_web_simulation(payload)
+        self.assertTrue(response["ok"], response)
+        self.assertFalse(response["meta"]["hardware_validated"])
+
     def test_weight_kv_and_activation_precision_are_explicit(self):
         payload = self.configuration()
         payload["precision"].update({

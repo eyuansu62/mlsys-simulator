@@ -56,6 +56,8 @@ def presets() -> dict:
         "hardware": [
             {"id": "rx9070xt", "label": "RX9070XT · 课程名义参数", "memory_gib": 16,
              "compute_tflops": 195, "bandwidth_gbps": 640},
+            {"id": "ryzen-ai-max-395", "label": "Ryzen AI MAX+ 395 · 端侧实测参数 (gfx1151, 20 CU, 统一内存)",
+             "memory_gib": 117.19, "compute_tflops": 24, "bandwidth_gbps": 210},
             {"id": "teaching24", "label": "24 GiB · 教学配置", "memory_gib": 24,
              "compute_tflops": 195, "bandwidth_gbps": 640},
             {"id": "teaching48", "label": "48 GiB · 教学配置", "memory_gib": 48,
@@ -117,7 +119,10 @@ def presets() -> dict:
                    "max_simulated_ms": MAX_SIMULATED_MS, "wall_timeout_s": 20},
         "source": "analytical_uncalibrated", "hardware_validated": False,
         "precision_note": "Precision selects analytical storage bytes and dequant work; it does not model PPL, quantization error or numerical quality.",
-        "hardware_note": "Compute/bandwidth are course nominal assumptions, not measurements.",
+        "hardware_note": ("RX9070XT and teaching presets are course nominal assumptions, not measurements. "
+                          "The ryzen-ai-max-395 preset uses 2026-12-02 phase-0 microbenchmarks "
+                          "(docs/ryzen-ai-max-395-20261202/phase0/README.md): 117.19 GiB iGPU-visible GTT, "
+                          "210 GB/s D2D copy, 24 TFLOPS sustained FP16 on a 20-CU gfx1151 unit."),
     }
 
 
