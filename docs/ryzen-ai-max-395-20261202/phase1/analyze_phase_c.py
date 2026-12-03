@@ -6,7 +6,6 @@ Prints prefill (TTFT) table, decode/TPOT-vs-concurrency table, and the
 power/DRAM envelope seen during the run.
 """
 import json
-import statistics
 import sys
 
 

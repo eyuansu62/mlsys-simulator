@@ -4,7 +4,7 @@ import inspect
 import textwrap
 
 print("=== LLM.__init__ tail (how kwargs -> EngineArgs) ===")
-from vllm import LLM
+from vllm import LLM  # noqa: E402
 src = textwrap.dedent(inspect.getsource(LLM.__init__))
 lines = src.splitlines()
 # print the last ~30 lines (where EngineArgs is constructed)

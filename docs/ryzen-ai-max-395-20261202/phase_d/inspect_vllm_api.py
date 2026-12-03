@@ -60,7 +60,7 @@ def profiler():
         if "prof" in n.lower():
             cands.append(n)
     try:
-        from vllm.config import ProfilerConfig
+        from vllm.config import ProfilerConfig  # noqa: F401
         cands.append("vllm.config.ProfilerConfig")
     except Exception:
         pass

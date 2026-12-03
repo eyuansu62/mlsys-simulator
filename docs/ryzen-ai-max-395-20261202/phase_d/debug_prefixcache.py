@@ -5,9 +5,7 @@ import sys
 
 os.environ["VLLM_ENABLE_V1_MULTIPROCESSING"] = "0"
 
-import time
 
-import torch
 from vllm import LLM, SamplingParams
 from vllm.v1.core.sched import scheduler as sched_mod
 

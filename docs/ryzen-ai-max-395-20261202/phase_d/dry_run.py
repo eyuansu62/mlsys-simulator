@@ -6,8 +6,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent.parent.parent))
 
-from build_and_fit import build_experiment
-from mlsys_sim.analytical_cost import nominal_cost_features, analytical_cost_identity
+from build_and_fit import build_experiment  # noqa: E402
+from mlsys_sim.analytical_cost import nominal_cost_features, analytical_cost_identity  # noqa: E402
 
 exp, dev, exp_dict = build_experiment()
 print(f"395 DeviceSpec: {dev.memory_bytes/1024**3:.2f} GiB / {dev.compute_tflops} TFLOPS / {dev.memory_bandwidth_gbps} GB/s")

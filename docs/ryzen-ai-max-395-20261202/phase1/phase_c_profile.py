@@ -15,10 +15,8 @@ Output: one JSON document on stdout AND written to --out.
 """
 import argparse
 import json
-import os
 import statistics
 import sys
-import threading
 import time
 import urllib.request
 import urllib.error
@@ -126,7 +124,7 @@ def get_model(base):
 
 
 def run_prefill_sweep(base, model, prompt_lens, out):
-    print(f"[A] TTFT vs prompt length (concurrency=1, max_tokens=1)", file=sys.stderr)
+    print("[A] TTFT vs prompt length (concurrency=1, max_tokens=1)", file=sys.stderr)
     rows = []
     for n in prompt_lens:
         mem_before = gtt_gib()

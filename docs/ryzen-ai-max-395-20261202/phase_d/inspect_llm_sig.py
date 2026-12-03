@@ -4,7 +4,7 @@ import inspect
 import vllm
 
 print("vllm.__version__ =", vllm.__version__)
-from vllm import LLM
+from vllm import LLM  # noqa: E402
 
 sig = inspect.signature(LLM.__init__)
 print("LLM.__init__ params:")

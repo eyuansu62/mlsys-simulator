@@ -125,7 +125,6 @@ def main():
     # ---- summary ----
     print("\n=== whole-step fit ===")
     for cost, diag in zip(fit["cost_specs"], fit["diagnostics"]):
-        aff = diag["whole_step_affine"]
         print(f"{cost['phase']:8s} scale={cost['nonattention_scale']:.4f} "
               f"intercept={cost['runtime_fixed_us']:.1f}us "
               f"cells={len(diag['training_cells'])}")
